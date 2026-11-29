@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-11-28 22:31",
-  "total_digests": 60,
-  "total_papers_analyzed": 481,
+  "updated_at": "2026-11-29 09:42",
+  "total_digests": 61,
+  "total_papers_analyzed": 489,
   "total_gurus": 39,
   "total_periodicals": 50,
   "total_tracked_keywords": 20,
   "category_distribution": [
     {
       "category": "농생태·식량주권",
-      "count": 128
+      "count": 132
     },
     {
       "category": "공간사회·도시커먼즈",
@@ -16,7 +16,7 @@
     },
     {
       "category": "커먼즈·공유재",
-      "count": 81
+      "count": 85
     },
     {
       "category": "재난안전·공공인프라",
@@ -38,23 +38,23 @@
   "top_keywords": [
     {
       "keyword": "#동시대학술",
-      "count": 223
+      "count": 226
     },
     {
       "keyword": "#책임있는AI",
-      "count": 149
+      "count": 154
     },
     {
       "keyword": "#농생태",
-      "count": 128
+      "count": 132
     },
     {
       "keyword": "#커머닝",
-      "count": 94
+      "count": 98
     },
     {
       "keyword": "#도시공간",
-      "count": 91
+      "count": 92
     },
     {
       "keyword": "#공간사회",
@@ -62,7 +62,7 @@
     },
     {
       "keyword": "#커먼즈",
-      "count": 81
+      "count": 85
     },
     {
       "keyword": "#재난안전",
@@ -74,7 +74,7 @@
     },
     {
       "keyword": "#대지윤리",
-      "count": 45
+      "count": 46
     },
     {
       "keyword": "#시빅HCI",
@@ -82,7 +82,7 @@
     },
     {
       "keyword": "#소농협동",
-      "count": 25
+      "count": 28
     },
     {
       "keyword": "#다종공생",
