@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-02 23:45",
-  "total_digests": 68,
-  "total_papers_analyzed": 545,
+  "updated_at": "2026-12-03 11:12",
+  "total_digests": 69,
+  "total_papers_analyzed": 553,
   "total_gurus": 39,
   "total_periodicals": 50,
   "total_tracked_keywords": 20,
   "category_distribution": [
     {
       "category": "농생태·식량주권",
-      "count": 159
+      "count": 161
     },
     {
       "category": "커먼즈·공유재",
-      "count": 113
+      "count": 118
     },
     {
       "category": "공간사회·도시커먼즈",
-      "count": 89
+      "count": 90
     },
     {
       "category": "재난안전·공공인프라",
@@ -38,31 +38,31 @@
   "top_keywords": [
     {
       "keyword": "#동시대학술",
-      "count": 246
+      "count": 250
     },
     {
       "keyword": "#책임있는AI",
-      "count": 189
+      "count": 193
     },
     {
       "keyword": "#농생태",
-      "count": 159
+      "count": 161
     },
     {
       "keyword": "#커머닝",
-      "count": 126
+      "count": 130
     },
     {
       "keyword": "#커먼즈",
-      "count": 113
+      "count": 118
     },
     {
       "keyword": "#도시공간",
-      "count": 99
+      "count": 100
     },
     {
       "keyword": "#공간사회",
-      "count": 89
+      "count": 90
     },
     {
       "keyword": "#재난안전",
@@ -78,7 +78,7 @@
     },
     {
       "keyword": "#소농협동",
-      "count": 49
+      "count": 51
     },
     {
       "keyword": "#시빅HCI",
@@ -90,7 +90,7 @@
     },
     {
       "keyword": "#돌봄소통",
-      "count": 18
+      "count": 19
     },
     {
       "keyword": "#참여디자인",
