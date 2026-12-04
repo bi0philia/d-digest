@@ -1,19 +1,40 @@
 {
-  "id": "digest-20261204-morning",
+  "id": "digest-20261204-afternoon",
   "date": "2026-12-04",
-  "edition": "morning",
-  "edition_label": "오전",
-  "timestamp": "2026-12-04 09:55",
+  "edition": "afternoon",
+  "edition_label": "오후",
+  "timestamp": "2026-12-04 22:45",
   "daily_summary": {
-    "theme": "추출주의 농업 극복과 다종 공생 기반 대지 윤리의 회복",
-    "overview": "오늘의 연구들은 기후 붕괴와 토양 황폐화라는 복합 위기 속에서, 소농의 자치권과 흙·미생물·다종 생명 간의 유기적 얽힘을 회복하는 농생태학적 대안을 역설합니다.",
+    "theme": "복합 위기 시대의 대항 헤게모니와 자율적 커먼즈 인프라",
+    "overview": "오늘 수집된 연구들은 자본과 국가의 이분법을 넘어, 자립적인 1인 가구와 개인이 고립되지 않고 공동의 자원을 호혜적으로 관리하는 커머닝(Commoning) 실천에 주목합니다.",
     "key_takeaways": [
-      "생산주의 패러다임 탈피: 화학 비료와 거대 자본 중심의 녹색혁명을 넘어 생태적 지속가능성을 우선하는 패러다임 전환이 요구됩니다.",
-      "다종 공생의 대지 윤리: 인간뿐 아니라 흙과 생태계 구성원 전체의 상호 의존성을 인정하는 돌봄의 농업을 실천해야 합니다.",
-      "소농의 자치와 지역 식량 순환: 외부 공급망 충격에 흔들리지 않는 지역 중심의 자립적 식량 및 생태 네트워크를 복원해야 합니다."
+      "사유화(Enclosure)의 극복: 자원과 공간을 소유의 대상이 아닌 공동의 돌봄 대상으로 전환하는 커머닝 규약이 긴요합니다.",
+      "독립적 개인의 자치 연대: 지나친 집단주의적 강요 없이도 상호 신뢰와 규칙을 지켜낼 수 있는 자율 거버넌스 프로토콜이 요청됩니다.",
+      "비시장적 대안 인프라의 필요성: 시장에 종속되지 않고 최소한의 생활 안전을 영위할 수 있는 공통재(Commons)의 확충이 핵심 과제입니다."
     ]
   },
   "items": [
+    {
+      "id": "https://doi.org/10.1177/20539517261511244",
+      "title_kr": "From prediction markets to capability markets: Epistemic extractivism in generative AI",
+      "original_title": "From prediction markets to capability markets: Epistemic extractivism in generative AI",
+      "source": "Big Data & Society",
+      "authors": "Glen Berman, James Smithies",
+      "published": "2026-12-01",
+      "url": "https://doi.org/10.1177/20539517261511244",
+      "category": "과학기술학·STS",
+      "relevance_score": 9.8,
+      "summary_points": [
+        "연구 배경 및 문제의식: 'Big Data & Society'에 실린 Glen Berman, James Smithies의 본 연구는 종교적·제도적 감시에서 디지털 데이터 감시로 이어지는 '가시성(visibility)'의 역사와, 상시적 감시 체계가 인간의 번영(human flourishing)과 자율성에 미치는 윤리적 긴장을 핵심 문제로 제기하며 이론적·실천적 대안을 탐구합니다.",
+        "핵심 분석 및 이론적 발견: 신적 시선에서 디지털 알고리즘 감시로 이어지는 가시성의 역사적 변천을 추적하며, 감시를 단순한 프라이버시 침해가 아니라 인간의 존엄·신뢰·번영 조건을 재편하는 사회문화적 구조로 규명했습니다.",
+        "트윈 연구 시사점: 기술을 중립적 도구가 아닌 권력과 가치가 각인된 사회기술 체계로 읽어내며, 감시·알고리즘 통제 속에서 시민의 데이터 주권과 인간 번영을 지키는 비판적 준거가 됩니다."
+      ],
+      "keywords": [
+        "#과학기술학",
+        "#책임있는AI",
+        "#동시대학술"
+      ]
+    },
     {
       "id": "https://doi.org/10.5334/ijc.1673",
       "title_kr": "Between Rights and Reality: Gendered Access and Cooperative Governance in the Gayo Coffee Commons, Indonesia",
@@ -100,6 +121,28 @@
       ]
     },
     {
+      "id": "https://doi.org/10.2979/een.00028",
+      "title_kr": "“Holmes Rolston III: A Memoir and Appraisal”",
+      "original_title": "“Holmes Rolston III: A Memoir and Appraisal”",
+      "source": "Ethics and the Environment",
+      "authors": "Robin Attfield",
+      "published": "2026-09-01",
+      "url": "https://doi.org/10.2979/een.00028",
+      "category": "농생태·식량주권",
+      "relevance_score": 8.9,
+      "summary_points": [
+        "연구 배경 및 문제의식: 'Ethics and the Environment'에 실린 Robin Attfield의 본 연구는 기존 학술·제도적 패러다임이 드러내는 구조적 한계와 비판적 전환의 필요성을 핵심 문제로 제기하며 이론적·실천적 대안을 탐구합니다.",
+        "핵심 분석 및 이론적 발견: 자연환경에 대한 감각적·미적 경험과 과학적 탐구가 분리되지 않고 상호 보완될 때, 인간과 생태계 간의 지속가능한 돌봄 관계가 형성된다는 관계론적 분석 틀을 제시했습니다.",
+        "트윈 연구 시사점: 흙·나무·생태계를 추출 대상이 아닌 공생의 주체로 바라보는 농생태학적 관점을 심화시키며, 이론과 현장 실천(유기순환·생태복원)을 잇는 사유의 나침반이 됩니다."
+      ],
+      "keywords": [
+        "#농생태",
+        "#책임있는AI",
+        "#돌봄소통",
+        "#대지윤리"
+      ]
+    },
+    {
       "id": "https://doi.org/10.1007/s10460-026-10987-2",
       "title_kr": "Infrastructures of injury and inequity: harm, misrecognition and contestations in transnational agrifood circuits",
       "original_title": "Infrastructures of injury and inequity: harm, misrecognition and contestations in transnational agrifood circuits",
@@ -138,48 +181,6 @@
       "keywords": [
         "#농생태",
         "#소농협동",
-        "#동시대학술"
-      ]
-    },
-    {
-      "id": "https://doi.org/10.1215/22011919-12609611",
-      "title_kr": "Glossing Seabeds",
-      "original_title": "Glossing Seabeds",
-      "source": "Environmental Humanities",
-      "authors": "Kilian Quigley, Laurence Publicover, Charné Lavery",
-      "published": "2026-11-01",
-      "url": "https://doi.org/10.1215/22011919-12609611",
-      "category": "농생태·식량주권",
-      "relevance_score": 8.9,
-      "summary_points": [
-        "연구 배경 및 문제의식: 'Environmental Humanities'에 실린 Kilian Quigley, Laurence Publicover, Charné Lavery의 본 연구는 기존 학술·제도적 패러다임이 드러내는 구조적 한계와 비판적 전환의 필요성을 핵심 문제로 제기하며 이론적·실천적 대안을 탐구합니다.",
-        "핵심 분석 및 이론적 발견: 문헌 검토와 실증·사례 분석을 결합하여 기존 틀의 맹점을 짚고 대안적 거버넌스와 실천 경로를 체계화했습니다.",
-        "트윈 연구 시사점: 흙·나무·생태계를 추출 대상이 아닌 공생의 주체로 바라보는 농생태학적 관점을 심화시키며, 이론과 현장 실천(유기순환·생태복원)을 잇는 사유의 나침반이 됩니다."
-      ],
-      "keywords": [
-        "#농생태",
-        "#책임있는AI",
-        "#대지윤리"
-      ]
-    },
-    {
-      "id": "https://doi.org/10.2979/een.00024",
-      "title_kr": "Toward a Shared Telos: The Significance of Empathy with Animals in Husserl’s Ethics",
-      "original_title": "Toward a Shared Telos: The Significance of Empathy with Animals in Husserl’s Ethics",
-      "source": "Ethics and the Environment",
-      "authors": "Hossein Khodadadi",
-      "published": "2026-03-01",
-      "url": "https://doi.org/10.2979/een.00024",
-      "category": "농생태·식량주권",
-      "relevance_score": 8.9,
-      "summary_points": [
-        "연구 배경 및 문제의식: 'Ethics and the Environment'에 실린 Hossein Khodadadi의 본 연구는 기존 학술·제도적 패러다임이 드러내는 구조적 한계와 비판적 전환의 필요성을 핵심 문제로 제기하며 이론적·실천적 대안을 탐구합니다.",
-        "핵심 분석 및 이론적 발견: 자연환경에 대한 감각적·미적 경험과 과학적 탐구가 분리되지 않고 상호 보완될 때, 인간과 생태계 간의 지속가능한 돌봄 관계가 형성된다는 관계론적 분석 틀을 제시했습니다.",
-        "트윈 연구 시사점: 흙·나무·생태계를 추출 대상이 아닌 공생의 주체로 바라보는 농생태학적 관점을 심화시키며, 이론과 현장 실천(유기순환·생태복원)을 잇는 사유의 나침반이 됩니다."
-      ],
-      "keywords": [
-        "#농생태",
-        "#책임있는AI",
         "#동시대학술"
       ]
     }
