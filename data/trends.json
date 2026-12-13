@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-11 22:55",
-  "total_digests": 86,
-  "total_papers_analyzed": 689,
+  "updated_at": "2026-12-13 00:42",
+  "total_digests": 87,
+  "total_papers_analyzed": 697,
   "total_gurus": 39,
   "total_periodicals": 50,
   "total_tracked_keywords": 20,
   "category_distribution": [
     {
       "category": "농생태·식량주권",
-      "count": 222
+      "count": 224
     },
     {
       "category": "커먼즈·공유재",
-      "count": 186
+      "count": 190
     },
     {
       "category": "공간사회·도시커먼즈",
-      "count": 91
+      "count": 92
     },
     {
       "category": "재난안전·공공인프라",
@@ -24,7 +24,7 @@
     },
     {
       "category": "과학기술학·STS",
-      "count": 68
+      "count": 69
     },
     {
       "category": "시빅HCI·UXR",
@@ -38,35 +38,35 @@
   "top_keywords": [
     {
       "keyword": "#동시대학술",
-      "count": 300
+      "count": 304
     },
     {
       "keyword": "#책임있는AI",
-      "count": 279
+      "count": 283
     },
     {
       "keyword": "#농생태",
-      "count": 222
+      "count": 224
     },
     {
       "keyword": "#커먼즈",
-      "count": 186
+      "count": 190
     },
     {
       "keyword": "#커머닝",
-      "count": 186
+      "count": 189
     },
     {
       "keyword": "#도시공간",
-      "count": 120
+      "count": 123
     },
     {
       "keyword": "#공간사회",
-      "count": 91
+      "count": 92
     },
     {
       "keyword": "#소농협동",
-      "count": 87
+      "count": 88
     },
     {
       "keyword": "#재난안전",
@@ -78,11 +78,11 @@
     },
     {
       "keyword": "#과학기술학",
-      "count": 68
+      "count": 69
     },
     {
       "keyword": "#돌봄소통",
-      "count": 42
+      "count": 43
     },
     {
       "keyword": "#시빅HCI",
@@ -114,7 +114,7 @@
     },
     {
       "keyword": "#자원추출주의",
-      "count": 4
+      "count": 5
     }
   ],
   "timeline_series": [
