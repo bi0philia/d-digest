@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 14:37",
+  "updated_at": "2026-12-14 18:48",
   "total_digests": 89,
   "total_papers_analyzed": 713,
   "total_gurus": 39,
@@ -8,11 +8,11 @@
   "category_distribution": [
     {
       "category": "농생태·식량주권",
-      "count": 235
+      "count": 234
     },
     {
       "category": "커먼즈·공유재",
-      "count": 194
+      "count": 196
     },
     {
       "category": "공간사회·도시커먼즈",
@@ -24,11 +24,11 @@
     },
     {
       "category": "과학기술학·STS",
-      "count": 70
+      "count": 68
     },
     {
       "category": "시빅HCI·UXR",
-      "count": 38
+      "count": 39
     },
     {
       "category": "돌봄·상호부조",
@@ -38,27 +38,27 @@
   "top_keywords": [
     {
       "keyword": "#동시대학술",
-      "count": 312
+      "count": 310
     },
     {
       "keyword": "#책임있는AI",
-      "count": 295
+      "count": 297
     },
     {
       "keyword": "#농생태",
-      "count": 235
+      "count": 234
     },
     {
       "keyword": "#커먼즈",
-      "count": 194
+      "count": 196
     },
     {
       "keyword": "#커머닝",
-      "count": 193
+      "count": 195
     },
     {
       "keyword": "#도시공간",
-      "count": 123
+      "count": 124
     },
     {
       "keyword": "#공간사회",
@@ -74,11 +74,11 @@
     },
     {
       "keyword": "#대지윤리",
-      "count": 76
+      "count": 75
     },
     {
       "keyword": "#과학기술학",
-      "count": 70
+      "count": 68
     },
     {
       "keyword": "#돌봄소통",
@@ -86,7 +86,7 @@
     },
     {
       "keyword": "#시빅HCI",
-      "count": 38
+      "count": 39
     },
     {
       "keyword": "#다종공생",
@@ -94,11 +94,7 @@
     },
     {
       "keyword": "#참여디자인",
-      "count": 11
-    },
-    {
-      "keyword": "#알고리즘정의",
-      "count": 9
+      "count": 12
     },
     {
       "keyword": "#위기안전망",
@@ -109,11 +105,15 @@
       "count": 9
     },
     {
+      "keyword": "#알고리즘정의",
+      "count": 8
+    },
+    {
       "keyword": "#돌봄",
       "count": 8
     },
     {
-      "keyword": "#시빅테크",
+      "keyword": "#자원추출주의",
       "count": 4
     }
   ],
