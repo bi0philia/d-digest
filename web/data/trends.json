@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-14 11:25",
-  "total_digests": 88,
-  "total_papers_analyzed": 705,
+  "updated_at": "2026-12-14 13:57",
+  "total_digests": 89,
+  "total_papers_analyzed": 713,
   "total_gurus": 39,
   "total_periodicals": 50,
   "total_tracked_keywords": 20,
   "category_distribution": [
     {
       "category": "농생태·식량주권",
-      "count": 230
+      "count": 234
     },
     {
       "category": "커먼즈·공유재",
-      "count": 193
+      "count": 196
     },
     {
       "category": "공간사회·도시커먼즈",
@@ -28,7 +28,7 @@
     },
     {
       "category": "시빅HCI·UXR",
-      "count": 38
+      "count": 39
     },
     {
       "category": "돌봄·상호부조",
@@ -38,27 +38,27 @@
   "top_keywords": [
     {
       "keyword": "#동시대학술",
-      "count": 308
+      "count": 310
     },
     {
       "keyword": "#책임있는AI",
-      "count": 290
+      "count": 297
     },
     {
       "keyword": "#농생태",
-      "count": 230
+      "count": 234
     },
     {
       "keyword": "#커먼즈",
-      "count": 193
+      "count": 196
     },
     {
       "keyword": "#커머닝",
-      "count": 192
+      "count": 195
     },
     {
       "keyword": "#도시공간",
-      "count": 122
+      "count": 124
     },
     {
       "keyword": "#공간사회",
@@ -86,7 +86,7 @@
     },
     {
       "keyword": "#시빅HCI",
-      "count": 38
+      "count": 39
     },
     {
       "keyword": "#다종공생",
@@ -94,7 +94,7 @@
     },
     {
       "keyword": "#참여디자인",
-      "count": 11
+      "count": 12
     },
     {
       "keyword": "#위기안전망",
