@@ -7,12 +7,16 @@ from config import GEMINI_API_KEY, GEMINI_MODEL, CURATOR_SYSTEM_PROMPT
 
 
 def call_gemini_api(prompt, api_key=None):
-    """Google Gemini 2.0 Flash / 1.5 Flash 무료 REST API 호출"""
+    """Google Gemini 무료 REST API 호출 (모델 폴백 체인 지원)"""
     key = api_key or os.environ.get("GEMINI_API_KEY") or GEMINI_API_KEY
     if not key:
         return None
 
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent?key={key}"
+    models_to_try = []
+    for m in [GEMINI_MODEL, "gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash"]:
+        if m and m not in models_to_try:
+            models_to_try.append(m)
+
     payload = {
         "contents": [
             {
@@ -28,18 +32,22 @@ def call_gemini_api(prompt, api_key=None):
         }
     }
 
-    try:
-        res = requests.post(url, json=payload, timeout=35)
-        if res.status_code == 200:
-            data = res.json()
-            candidates = data.get("candidates", [])
-            if candidates:
-                content = candidates[0].get("content", {}).get("parts", [])[0].get("text", "")
-                return json.loads(content)
-        else:
-            print(f"Gemini API returned status {res.status_code}: {res.text}", file=sys.stderr)
-    except Exception as e:
-        print(f"Gemini API invocation error: {e}", file=sys.stderr)
+    for model_name in models_to_try:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={key}"
+        try:
+            res = requests.post(url, json=payload, timeout=45)
+            if res.status_code == 200:
+                data = res.json()
+                candidates = data.get("candidates", [])
+                if candidates:
+                    content = candidates[0].get("content", {}).get("parts", [])[0].get("text", "")
+                    parsed = json.loads(content)
+                    print(f"Gemini API succeeded with model: {model_name}", file=sys.stderr)
+                    return parsed
+            else:
+                print(f"Gemini API ({model_name}) returned status {res.status_code}: {res.text[:240]}", file=sys.stderr)
+        except Exception as e:
+            print(f"Gemini API ({model_name}) invocation error: {e}", file=sys.stderr)
     return None
 
 

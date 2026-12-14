@@ -292,20 +292,20 @@ def fetch_all(exclude_archived=True):
     raw_candidates = []
     archived_seen = get_archived_identifiers() if exclude_archived else set()
 
-    # 1. 핵심 학술 저널 (OpenAlex) - 최우선 순위
+    # 1. 핵심 학술 저널 (OpenAlex) - 최우선 순위 (충분한 미수집 풀 확보를 위해 저널당 25편 조회)
     for j in TARGET_JOURNALS:
-        raw_candidates.extend(fetch_openalex_journal(j, limit=5))
+        raw_candidates.extend(fetch_openalex_journal(j, limit=25))
 
     # 2. 학술 쿼리 (OpenAlex & arXiv)
     for q in SCHOLARLY_QUERIES:
         if q["type"] == "openalex_search":
-            raw_candidates.extend(fetch_openalex_search(q, limit=4))
+            raw_candidates.extend(fetch_openalex_search(q, limit=20))
         elif q["type"] == "arxiv":
-            raw_candidates.extend(fetch_arxiv(q, limit=4))
+            raw_candidates.extend(fetch_arxiv(q, limit=15))
 
     # 3. 뉴스 및 비판 담론 RSS
     for r in RSS_FEEDS:
-        raw_candidates.extend(fetch_rss(r, limit=3))
+        raw_candidates.extend(fetch_rss(r, limit=8))
 
     # 중복 제거 (세션 내 중복 및 기존 아카이브 중복 제외)
     seen_urls = set()
@@ -328,13 +328,13 @@ def fetch_all(exclude_archived=True):
         else:
             archived_fallback.append(item)
 
-    # 신선한 미수집 후보가 충분하면 신선한 후보만 반환, 부족하면 폴백 결합
+    # 신선한 미수집 후보가 충분하면 신선한 후보만 반환, 부족하면 역순(오래된 순) 폴백 결합
     if len(fresh_candidates) >= 8:
         print(f"      [Fetcher] Fresh candidate pool: {len(fresh_candidates)} items (Filtered out {len(archived_fallback)} previously archived).")
         return fresh_candidates
     else:
-        print(f"      [Fetcher] Fresh candidates: {len(fresh_candidates)}, supplementing with fallback.")
-        return fresh_candidates + archived_fallback[:(12 - len(fresh_candidates))]
+        print(f"      [Fetcher] Fresh candidates: {len(fresh_candidates)}, supplementing with least-recent fallback.")
+        return fresh_candidates + list(reversed(archived_fallback))[:(12 - len(fresh_candidates))]
 
 
 if __name__ == "__main__":

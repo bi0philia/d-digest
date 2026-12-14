@@ -2,7 +2,9 @@ import json
 import os
 import re
 from collections import Counter
-from datetime import datetime
+from datetime import datetime, timezone, timedelta
+
+KST = timezone(timedelta(hours=9))
 
 try:
     from researcher_engine import update_gurus_file
@@ -72,7 +74,7 @@ def compute_trends(archive):
             pass
 
     trends_data = {
-        "updated_at": datetime.now().strftime("%Y-%m-%d %H:%M"),
+        "updated_at": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
         "total_digests": len(archive),
         "total_papers_analyzed": sum(len(d.get("items", [])) for d in archive),
         "total_gurus": total_gurus,
@@ -92,9 +94,10 @@ def compute_trends(archive):
 def export_digest(curated_items, daily_summary=None, edition="morning"):
     """큐레이션 결과를 웹앱 데이터(JSON) 및 옵시디언 볼트에 저장"""
     os.makedirs(WEB_DATA_DIR, exist_ok=True)
-    os.makedirs(OBSIDIAN_DIGEST_DIR, exist_ok=True)
+    if os.name == "nt":
+        os.makedirs(OBSIDIAN_DIGEST_DIR, exist_ok=True)
 
-    now = datetime.now()
+    now = datetime.now(KST)
     timestamp_str = now.strftime("%Y-%m-%d %H:%M")
     date_str = now.strftime("%Y-%m-%d")
     edition_label = "오전" if edition == "morning" else "오후"
@@ -139,25 +142,34 @@ def export_digest(curated_items, daily_summary=None, edition="morning"):
     with open(TRENDS_FILE, "w", encoding="utf-8") as f:
         json.dump(trends, f, ensure_ascii=False, indent=2)
 
-    # 4. 동시대 핫한 연구자 및 올타임 레전드 인덱스 동적 갱신
+    # 4. 동시대 핫한 연구자 및 올타임 레전드 인덱스 동적 갱신 (주 1회만 갱신해 OpenAlex 타임아웃 방지)
     if update_gurus_file:
-        try:
-            update_gurus_file(archive)
-        except Exception as ge:
-            print(f"Notice: Failed to update gurus dynamically: {ge}")
+        need_guru_refresh = True
+        if os.path.exists(GURUS_FILE):
+            try:
+                age_days = (datetime.now().timestamp() - os.path.getmtime(GURUS_FILE)) / 86400.0
+                if age_days < 7.0:
+                    need_guru_refresh = False
+            except Exception:
+                pass
+        if need_guru_refresh:
+            try:
+                update_gurus_file(archive)
+            except Exception as ge:
+                print(f"Notice: Failed to update gurus dynamically: {ge}")
 
     print(f"Exported web digest to {LATEST_FILE} & {ARCHIVE_FILE}")
 
-    # 4. 옵시디언 볼트에 마크다운 리포트 저장
-    obsidian_filename = f"{date_str}-{edition_label}-리서치_다이제스트.md"
-    obsidian_filepath = os.path.join(OBSIDIAN_DIGEST_DIR, obsidian_filename)
-
-    md_content = generate_obsidian_markdown(new_entry)
-    with open(obsidian_filepath, "w", encoding="utf-8") as f:
-        f.write(md_content)
-
-    print(f"Exported Obsidian digest to {obsidian_filepath}")
-    return obsidian_filepath
+    # 4. 옵시디언 볼트에 마크다운 리포트 저장 (Windows 로컬 환경에서만 실행)
+    if os.name == "nt" and os.path.isdir(OBSIDIAN_DIGEST_DIR):
+        obsidian_filename = f"{date_str}-{edition_label}-리서치_다이제스트.md"
+        obsidian_filepath = os.path.join(OBSIDIAN_DIGEST_DIR, obsidian_filename)
+        md_content = generate_obsidian_markdown(new_entry)
+        with open(obsidian_filepath, "w", encoding="utf-8") as f:
+            f.write(md_content)
+        print(f"Exported Obsidian digest to {obsidian_filepath}")
+        return obsidian_filepath
+    return LATEST_FILE
 
 
 def generate_obsidian_markdown(entry):

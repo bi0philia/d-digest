@@ -1,9 +1,11 @@
 import argparse
 import sys
-from datetime import datetime
+from datetime import datetime, timezone, timedelta
 from fetcher import fetch_all
 from curator import curate_items
 from exporter import export_digest
+
+KST = timezone(timedelta(hours=9))
 
 # Windows 콘솔 인코딩 대응
 if sys.platform == "win32":
@@ -24,15 +26,15 @@ def main():
     )
     args = parser.parse_args()
 
-    # 에디션 자동 판별 (13시 이전이면 morning, 이후면 afternoon)
+    # 에디션 자동 판별 (한국 시간 KST 기준 13시 이전이면 morning, 이후면 afternoon)
+    now_kst = datetime.now(KST)
     edition = args.edition
     if edition == "auto":
-        current_hour = datetime.now().hour
-        edition = "morning" if current_hour < 13 else "afternoon"
+        edition = "morning" if now_kst.hour < 13 else "afternoon"
 
     print(f"==================================================")
     print(f"🚀 Research Digest Pipeline Started [{edition.upper()} EDITION]")
-    print(f"   Time: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
+    print(f"   Time (KST): {now_kst.strftime('%Y-%m-%d %H:%M:%S')}")
     print(f"==================================================")
 
     # 1. 정보 수집 (학술 저널, arXiv, RSS)
