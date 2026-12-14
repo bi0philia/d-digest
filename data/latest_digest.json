@@ -3,184 +3,185 @@
   "date": "2026-12-14",
   "edition": "morning",
   "edition_label": "오전",
-  "timestamp": "2026-12-14 11:18",
+  "timestamp": "2026-12-14 11:25",
   "daily_summary": {
-    "theme": "복합 위기 시대의 대항 헤게모니와 자율적 커먼즈 인프라",
-    "overview": "오늘 수집된 연구들은 자본과 국가의 이분법을 넘어, 자립적인 1인 가구와 개인이 고립되지 않고 공동의 자원을 호혜적으로 관리하는 커머닝(Commoning) 실천에 주목합니다.",
+    "theme": "추출주의 농업 극복과 다종 공생 기반 대지 윤리의 회복",
+    "overview": "오늘의 연구들은 기후 붕괴와 토양 황폐화라는 복합 위기 속에서, 소농의 자치권과 흙·미생물·다종 생명 간의 유기적 얽힘을 회복하는 농생태학적 대안을 역설합니다.",
     "key_takeaways": [
-      "사유화(Enclosure)의 극복: 자원과 공간을 소유의 대상이 아닌 공동의 돌봄 대상으로 전환하는 커머닝 규약이 긴요합니다.",
-      "독립적 개인의 자치 연대: 지나친 집단주의적 강요 없이도 상호 신뢰와 규칙을 지켜낼 수 있는 자율 거버넌스 프로토콜이 요청됩니다.",
-      "비시장적 대안 인프라의 필요성: 시장에 종속되지 않고 최소한의 생활 안전을 영위할 수 있는 공통재(Commons)의 확충이 핵심 과제입니다."
+      "생산주의 패러다임 탈피: 화학 비료와 거대 자본 중심의 녹색혁명을 넘어 생태적 지속가능성을 우선하는 패러다임 전환이 요구됩니다.",
+      "다종 공생의 대지 윤리: 인간뿐 아니라 흙과 생태계 구성원 전체의 상호 의존성을 인정하는 돌봄의 농업을 실천해야 합니다.",
+      "소농의 자치와 지역 식량 순환: 외부 공급망 충격에 흔들리지 않는 지역 중심의 자립적 식량 및 생태 네트워크를 복원해야 합니다."
     ]
   },
   "items": [
     {
-      "id": "https://doi.org/10.5334/ijc.1608",
-      "title_kr": "Can Spatial Planning Be Transformative? Regenerating the Commons and Commoning Regeneration: The Case of the Ex-Isotta Fraschini Factory in Saronno, Italy",
-      "original_title": "Can Spatial Planning Be Transformative? Regenerating the Commons and Commoning Regeneration: The Case of the Ex-Isotta Fraschini Factory in Saronno, Italy",
-      "source": "International Journal of the Commons (IJC)",
-      "authors": "Elena Ferri, Sara Lorenzini",
-      "published": "2026-09-08",
-      "url": "https://doi.org/10.5334/ijc.1608",
-      "category": "커먼즈·공유재",
-      "relevance_score": 9.8,
-      "summary_points": [
-        "출처 및 분류: 'International Journal of the Commons (IJC)'(Elena Ferri, Sara Lorenzini)에 게재된 [커먼즈·공유재] 분야 연구입니다.",
-        "원문 초록 발췌: Challenges such as growing inequalities, environmental degradation, gentrification, and housing crises demand renewed approaches to spatial planning and urban regeneration models. Yet, conventional spatial planning instruments often remain technocratic and reflect neoliberal paradigms, prioritising spatial efficiency and private interests over socio-spatial relationships and public interests...",
-        "안내: Gemini API 키가 설정되지 않았거나 호출에 실패해 원문 초록 그대로 표시했습니다. (가짜 요약 방지 모드)"
-      ],
-      "keywords": [
-        "#커먼즈",
-        "#커머닝",
-        "#책임있는AI",
-        "#영토커먼즈"
-      ]
-    },
-    {
-      "id": "https://doi.org/10.5334/ijc.1691",
-      "title_kr": "Are Digital Knowledge Commons Real Commons?",
-      "original_title": "Are Digital Knowledge Commons Real Commons?",
-      "source": "International Journal of the Commons (IJC)",
-      "authors": "Nicolas Jullien, Karine Roudaut",
-      "published": "2026-09-08",
-      "url": "https://doi.org/10.5334/ijc.1691",
-      "category": "커먼즈·공유재",
-      "relevance_score": 9.8,
-      "summary_points": [
-        "출처 및 분류: 'International Journal of the Commons (IJC)'(Nicolas Jullien, Karine Roudaut)에 게재된 [커먼즈·공유재] 분야 연구입니다.",
-        "원문 초록 발췌: This article examines whether collective and voluntary practices of online knowledge production, such as Wikipedia and free/open-source software (FOSS) projects, can genuinely be considered commons in Elinor Ostrom’s sense. It argues that it is contributions, rather than access to knowledge, that function as the regulated, subtractive resource, in the projects developed and managed by a collective...",
-        "안내: Gemini API 키가 설정되지 않았거나 호출에 실패해 원문 초록 그대로 표시했습니다. (가짜 요약 방지 모드)"
-      ],
-      "keywords": [
-        "#커먼즈",
-        "#커머닝",
-        "#책임있는AI"
-      ]
-    },
-    {
-      "id": "https://doi.org/10.5334/ijc.1616",
-      "title_kr": "Legal Pluralism in the Commons: The Case of Toyooka, Japan",
-      "original_title": "Legal Pluralism in the Commons: The Case of Toyooka, Japan",
-      "source": "International Journal of the Commons (IJC)",
-      "authors": "David McKeown, Margherita Pieraccini",
-      "published": "2026-08-11",
-      "url": "https://doi.org/10.5334/ijc.1616",
-      "category": "커먼즈·공유재",
-      "relevance_score": 9.8,
-      "summary_points": [
-        "출처 및 분류: 'International Journal of the Commons (IJC)'(David McKeown, Margherita Pieraccini)에 게재된 [커먼즈·공유재] 분야 연구입니다.",
-        "원문 초록 발췌: This paper examines the role of law in contemporary commons revitalisation projects through a case study of satoyama restoration in Toyooka City, Japan...",
-        "안내: Gemini API 키가 설정되지 않았거나 호출에 실패해 원문 초록 그대로 표시했습니다. (가짜 요약 방지 모드)"
-      ],
-      "keywords": [
-        "#커먼즈",
-        "#커머닝",
-        "#책임있는AI"
-      ]
-    },
-    {
-      "id": "https://doi.org/10.1080/03066150.2026.2710181",
-      "title_kr": "The politics of the poor: class, identity and struggle in Thailand's Assembly of the Poor",
-      "original_title": "The politics of the poor: class, identity and struggle in Thailand's Assembly of the Poor",
-      "source": "The Journal of Peasant Studies",
-      "authors": "Baramee Chaiyarat, Peter Rosset, Sayamol Charoenratana",
-      "published": "2026-08-26",
-      "url": "https://doi.org/10.1080/03066150.2026.2710181",
-      "category": "농생태·식량주권",
-      "relevance_score": 9.8,
-      "summary_points": [
-        "출처 및 분류: 'The Journal of Peasant Studies'(Baramee Chaiyarat, Peter Rosset, Sayamol Charoenratana)에 게재된 [농생태·식량주권] 분야 연구입니다.",
-        "원문 초록 발췌: The Assembly of the Poor (AoP) is an emblematic national poor people's and peasant movement in Thailand, and a long-standing member of La Via Campesina. Organized as a horizontal assembly of local struggles in rural and urban Thailand, AoP mobilizes around a transversal identity as ‘the poor,’ confronting land and a constitutional order shaped by repeated coups...",
-        "안내: Gemini API 키가 설정되지 않았거나 호출에 실패해 원문 초록 그대로 표시했습니다. (가짜 요약 방지 모드)"
-      ],
-      "keywords": [
-        "#농생태",
-        "#책임있는AI",
-        "#도시공간"
-      ]
-    },
-    {
-      "id": "https://doi.org/10.1080/03066150.2026.2692534",
-      "title_kr": "Food sovereignty, capitalism and migrant workers",
-      "original_title": "Food sovereignty, capitalism and migrant workers",
-      "source": "The Journal of Peasant Studies",
-      "authors": "Sinem Kavak, Lorenza Arango Vásquez, Doi Ra",
-      "published": "2026-07-12",
-      "url": "https://doi.org/10.1080/03066150.2026.2692534",
-      "category": "농생태·식량주권",
-      "relevance_score": 9.8,
-      "summary_points": [
-        "출처 및 분류: 'The Journal of Peasant Studies'(Sinem Kavak, Lorenza Arango Vásquez, Doi Ra)에 게재된 [농생태·식량주권] 분야 연구입니다.",
-        "원문 초록 발췌: Migrant workers have long played a central role in the global food system, yet they often remain marginal in food sovereignty discourse and practice. In this paper, we discuss why and how migrant labour is overlooked and explore ways to more effectively integrate migrant workers into food sovereignty frameworks, including debates, discourse, mobilisations, and practices...",
-        "안내: Gemini API 키가 설정되지 않았거나 호출에 실패해 원문 초록 그대로 표시했습니다. (가짜 요약 방지 모드)"
-      ],
-      "keywords": [
-        "#농생태",
-        "#책임있는AI",
-        "#도시공간"
-      ]
-    },
-    {
-      "id": "https://doi.org/10.5840/enviroethics2026482117",
-      "title_kr": "Eva Meijer. Multispecies Dialogues: Doing Philosophy with Animals, Children, the Sea and Others",
-      "original_title": "Eva Meijer. Multispecies Dialogues: Doing Philosophy with Animals, Children, the Sea and Others",
-      "source": "Environmental Ethics",
-      "authors": "Friderike Spang",
-      "published": "2026-01-01",
-      "url": "https://doi.org/10.5840/enviroethics2026482117",
-      "category": "농생태·식량주권",
-      "relevance_score": 9.8,
-      "summary_points": [
-        "출처 및 분류: 'Environmental Ethics'(Friderike Spang)에 게재된 [농생태·식량주권] 분야 연구입니다.",
-        "원문 초록 발췌: This invited review of Eva Meijer’s Multispecies Dialogues: Doing Philosophy with Animals, Children, the Sea and Others (Amsterdam University Press, 2025) offers an in-depth engagement with Meijer’s exploration of communication across species...",
-        "안내: Gemini API 키가 설정되지 않았거나 호출에 실패해 원문 초록 그대로 표시했습니다. (가짜 요약 방지 모드)"
-      ],
-      "keywords": [
-        "#농생태",
-        "#책임있는AI",
-        "#종간윤리"
-      ]
-    },
-    {
-      "id": "http://arxiv.org/abs/2609.24706v1",
-      "title_kr": "\"MeBo Leaves a Piece of You Behind\": Designing a Relational Voice-Based Memory Companion for Older Adults",
-      "original_title": "\"MeBo Leaves a Piece of You Behind\": Designing a Relational Voice-Based Memory Companion for Older Adults",
-      "source": "arXiv cs.HC / cs.CY",
-      "authors": "Hasibur Rahman, Mahsa Nasri, Manasi Vaidya",
-      "published": "2026-09-21",
-      "url": "http://arxiv.org/abs/2609.24706v1",
+      "id": "https://doi.org/10.4018/ijepr",
+      "title_kr": "International Journal of E-Planning Research",
+      "original_title": "International Journal of E-Planning Research",
+      "source": "International Journal of E-Planning Research",
+      "authors": "Carlos Nunes Silva",
+      "published": "2026-12-11",
+      "url": "https://doi.org/10.4018/ijepr",
       "category": "시빅HCI·UXR",
       "relevance_score": 9.8,
       "summary_points": [
-        "출처 및 분류: 'arXiv cs.HC / cs.CY'(Hasibur Rahman, Mahsa Nasri, Manasi Vaidya)에 게재된 [시빅HCI·UXR] 분야 연구입니다.",
-        "원문 초록 발췌: Autobiographical remembering supports identity, well-being, and social connection in later life, yet voice-based memory technologies largely rely on isolated prompts. We designed and built MeBo, a fully functional relational voice-based memory companion, through participatory design with 11 older adults. Their accounts shaped four Design Strategies that guided MeBo's interaction design and multi-agent implementation...",
+        "출처 및 분류: 'International Journal of E-Planning Research'(Carlos Nunes Silva)에 게재된 [시빅HCI·UXR] 분야 연구입니다.",
+        "원문 초록 발췌: In this article, the gap between participatory design of services and planning processes is identified. This means that any innovations in service design – whether technological, social, or locality-based – are not fully developed. The authors address the relationship between operational design and strategic planning...",
         "안내: Gemini API 키가 설정되지 않았거나 호출에 실패해 원문 초록 그대로 표시했습니다. (가짜 요약 방지 모드)"
       ],
       "keywords": [
         "#시빅HCI",
+        "#책임있는AI",
         "#참여디자인",
-        "#동시대학술"
+        "#도시공간"
       ]
     },
     {
-      "id": "https://doi.org/10.5334/ijc.1592",
-      "title_kr": "Practical Knowledge Commons: A Study of the Maker Community in Delft",
-      "original_title": "Practical Knowledge Commons: A Study of the Maker Community in Delft",
+      "id": "https://doi.org/10.5334/ijc.1672",
+      "title_kr": "Radical Relationality from the Periphery: Water Movements and Liminal Commons in Southeast and Central Europe",
+      "original_title": "Radical Relationality from the Periphery: Water Movements and Liminal Commons in Southeast and Central Europe",
       "source": "International Journal of the Commons (IJC)",
-      "authors": "Prokop Novák, Valeria Morea",
-      "published": "2026-08-07",
-      "url": "https://doi.org/10.5334/ijc.1592",
+      "authors": "Milica Kočović De Santo, Lydia Karazarifi, Inga B. Kuźma",
+      "published": "2026-08-06",
+      "url": "https://doi.org/10.5334/ijc.1672",
       "category": "커먼즈·공유재",
       "relevance_score": 9.4,
       "summary_points": [
-        "출처 및 분류: 'International Journal of the Commons (IJC)'(Prokop Novák, Valeria Morea)에 게재된 [커먼즈·공유재] 분야 연구입니다.",
-        "원문 초록 발췌: This research explores how practical knowledge commons in makerspaces are developed, challenged, and sustained. Adopting the Governing Knowledge Commons framework, the study focuses on Makerspace Delft, a community of makers and hobbyists in Delft, the Netherlands. Data were collected through semi-structured interviews (N = 15), triangulated with six months of weekly participant observation...",
+        "출처 및 분류: 'International Journal of the Commons (IJC)'(Milica Kočović De Santo, Lydia Karazarifi, Inga B. Kuźma)에 게재된 [커먼즈·공유재] 분야 연구입니다.",
+        "원문 초록 발췌: This article examines how water movements in European semi-peripheries enact radical relationality through concrete struggles over water, infrastructure, and governance...",
         "안내: Gemini API 키가 설정되지 않았거나 호출에 실패해 원문 초록 그대로 표시했습니다. (가짜 요약 방지 모드)"
       ],
       "keywords": [
         "#커먼즈",
         "#커머닝",
-        "#책임있는AI"
+        "#책임있는AI",
+        "#위기안전망"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.5334/ijc.1752",
+      "title_kr": "Re-Enchanting the Commons through Community-Based Governance to Grow Civic Virtue for Social-Ecological Sustainability",
+      "original_title": "Re-Enchanting the Commons through Community-Based Governance to Grow Civic Virtue for Social-Ecological Sustainability",
+      "source": "International Journal of the Commons (IJC)",
+      "authors": "Graham R. Marshall",
+      "published": "2026-08-06",
+      "url": "https://doi.org/10.5334/ijc.1752",
+      "category": "커먼즈·공유재",
+      "relevance_score": 9.4,
+      "summary_points": [
+        "출처 및 분류: 'International Journal of the Commons (IJC)'(Graham R. Marshall)에 게재된 [커먼즈·공유재] 분야 연구입니다.",
+        "원문 초록 발췌: Given limited institutional capacities to externally motivate collective action (CA) for social-ecological sustainability, this article considers how organisation of this CA affects internal or autonomous motivation (civic virtue) for this action...",
+        "안내: Gemini API 키가 설정되지 않았거나 호출에 실패해 원문 초록 그대로 표시했습니다. (가짜 요약 방지 모드)"
+      ],
+      "keywords": [
+        "#커먼즈",
+        "#커머닝",
+        "#책임있는AI",
+        "#시빅테크"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.5334/ijc.1671",
+      "title_kr": "Jaguars in the Commons: Napo Runa Perspectives on Human-Jaguar Conviviality",
+      "original_title": "Jaguars in the Commons: Napo Runa Perspectives on Human-Jaguar Conviviality",
+      "source": "International Journal of the Commons (IJC)",
+      "authors": "Lisa Alvarado",
+      "published": "2026-08-06",
+      "url": "https://doi.org/10.5334/ijc.1671",
+      "category": "커먼즈·공유재",
+      "relevance_score": 9.4,
+      "summary_points": [
+        "출처 및 분류: 'International Journal of the Commons (IJC)'(Lisa Alvarado)에 게재된 [커먼즈·공유재] 분야 연구입니다.",
+        "원문 초록 발췌: Neoliberal conservation practices are increasingly contested, with calls for more convivial ways of preserving the natural environment, which move beyond capitalist and naturalistic logics. Discussions of conviviality shed light on the importance of the Commons and existing institutions that shape human-nonhuman interactions...",
+        "안내: Gemini API 키가 설정되지 않았거나 호출에 실패해 원문 초록 그대로 표시했습니다. (가짜 요약 방지 모드)"
+      ],
+      "keywords": [
+        "#커먼즈",
+        "#커머닝",
+        "#동시대학술"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.1080/03066150.2026.2766200",
+      "title_kr": "Globalizing hope: agroecology and internationalism from Cuba to Mozambique [Globalizando la esperanza: agroecología e internacionalismo campesino de Cuba a Mozambique]",
+      "original_title": "Globalizing hope: agroecology and internationalism from Cuba to Mozambique [Globalizando la esperanza: agroecología e internacionalismo campesino de Cuba a Mozambique]",
+      "source": "The Journal of Peasant Studies",
+      "authors": "Peter Michael Rosset",
+      "published": "2026-12-12",
+      "url": "https://doi.org/10.1080/03066150.2026.2766200",
+      "category": "농생태·식량주권",
+      "relevance_score": 9.4,
+      "summary_points": [
+        "출처 및 분류: 'The Journal of Peasant Studies'(Peter Michael Rosset)에 게재된 [농생태·식량주권] 분야 연구입니다.",
+        "원문 초록 발췌: 'Globalizing hope: agroecology and internationalism from Cuba to Mozambique [Globalizando la esperanza: agroecología e internacionalismo campesino de Cuba a Mozambique]' (OpenAlex/RSS에 공개 초록이 제공되지 않아 원문 링크에서 전문을 확인하세요.)",
+        "안내: Gemini API 키가 설정되지 않았거나 호출에 실패해 원문 초록 그대로 표시했습니다. (가짜 요약 방지 모드)"
+      ],
+      "keywords": [
+        "#농생태",
+        "#책임있는AI",
+        "#동시대학술"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.1215/22011919-12620936",
+      "title_kr": "Environmental Humanities in Unraveling Times",
+      "original_title": "Environmental Humanities in Unraveling Times",
+      "source": "Environmental Humanities",
+      "authors": "Marianna Dudley, Colin Hoag",
+      "published": "2026-11-01",
+      "url": "https://doi.org/10.1215/22011919-12620936",
+      "category": "농생태·식량주권",
+      "relevance_score": 9.4,
+      "summary_points": [
+        "출처 및 분류: 'Environmental Humanities'(Marianna Dudley, Colin Hoag)에 게재된 [농생태·식량주권] 분야 연구입니다.",
+        "원문 초록 발췌: S ix years after Franklin Ginn and Dolly Jørgensen took over as coeditors of Environmental Humanities, we are honored to follow in their footsteps. Thanks to their vision and hard work, the journal has grown and evolved with the times. In their 2020 editorial comment, 1 penned under the cloud of a novel coronavirus, Dolly and Franklin described a burgeoning environmental humanities. This pattern still holds...",
+        "안내: Gemini API 키가 설정되지 않았거나 호출에 실패해 원문 초록 그대로 표시했습니다. (가짜 요약 방지 모드)"
+      ],
+      "keywords": [
+        "#농생태",
+        "#동시대학술"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.1215/22011919-12609683",
+      "title_kr": "Critiquing Indigenous Relationships with Non-Human Animals",
+      "original_title": "Critiquing Indigenous Relationships with Non-Human Animals",
+      "source": "Environmental Humanities",
+      "authors": "Philip (Piripi) McKibbin",
+      "published": "2026-11-01",
+      "url": "https://doi.org/10.1215/22011919-12609683",
+      "category": "농생태·식량주권",
+      "relevance_score": 9.4,
+      "summary_points": [
+        "출처 및 분류: 'Environmental Humanities'(Philip (Piripi) McKibbin)에 게재된 [농생태·식량주권] 분야 연구입니다.",
+        "원문 초록 발췌: Kāi Tahu, the author’s iwi (Māori tribe), maintains a special relationship with tītī—Ardenna grisea (formerly Puffinus griseus), a species of seabird also known as sooty shearwaters and muttonbirds. Traditionally, juvenile tītī have been harvested for food, a custom still maintained by Rakiura Māori (Māori from Stewart Island) today...",
+        "안내: Gemini API 키가 설정되지 않았거나 호출에 실패해 원문 초록 그대로 표시했습니다. (가짜 요약 방지 모드)"
+      ],
+      "keywords": [
+        "#농생태",
+        "#책임있는AI",
+        "#동시대학술"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.1215/22011919-12609643",
+      "title_kr": "Environmental Justice, Green Sacrifice, and Masculinity Crisis",
+      "original_title": "Environmental Justice, Green Sacrifice, and Masculinity Crisis",
+      "source": "Environmental Humanities",
+      "authors": "Camil Ungureanu, Christos Zografos",
+      "published": "2026-11-01",
+      "url": "https://doi.org/10.1215/22011919-12609643",
+      "category": "농생태·식량주권",
+      "relevance_score": 9.4,
+      "summary_points": [
+        "출처 및 분류: 'Environmental Humanities'(Camil Ungureanu, Christos Zografos)에 게재된 [농생태·식량주권] 분야 연구입니다.",
+        "원문 초록 발췌: The surge of renewable energy projects in rural Spain, spurred by the European Green Deal and national energy plans, has sparked socio-environmental debates regarding the true costs of transitioning to green energy. Drawing from two much-acclaimed recent Spanish films, Alcarràs (dir. Carla Simón, 2022) and The Beasts (dir...",
+        "안내: Gemini API 키가 설정되지 않았거나 호출에 실패해 원문 초록 그대로 표시했습니다. (가짜 요약 방지 모드)"
+      ],
+      "keywords": [
+        "#농생태",
+        "#책임있는AI",
+        "#동시대학술"
       ]
     }
   ]

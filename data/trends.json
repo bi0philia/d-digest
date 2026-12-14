@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 11:18",
+  "updated_at": "2026-12-14 11:25",
   "total_digests": 88,
   "total_papers_analyzed": 705,
   "total_gurus": 39,
@@ -8,11 +8,11 @@
   "category_distribution": [
     {
       "category": "농생태·식량주권",
-      "count": 229
+      "count": 230
     },
     {
       "category": "커먼즈·공유재",
-      "count": 194
+      "count": 193
     },
     {
       "category": "공간사회·도시커먼즈",
@@ -38,27 +38,27 @@
   "top_keywords": [
     {
       "keyword": "#동시대학술",
-      "count": 304
+      "count": 308
     },
     {
       "keyword": "#책임있는AI",
-      "count": 291
+      "count": 290
     },
     {
       "keyword": "#농생태",
-      "count": 229
+      "count": 230
     },
     {
       "keyword": "#커먼즈",
-      "count": 194
-    },
-    {
-      "keyword": "#커머닝",
       "count": 193
     },
     {
+      "keyword": "#커머닝",
+      "count": 192
+    },
+    {
       "keyword": "#도시공간",
-      "count": 123
+      "count": 122
     },
     {
       "keyword": "#공간사회",
@@ -97,15 +97,15 @@
       "count": 11
     },
     {
+      "keyword": "#위기안전망",
+      "count": 9
+    },
+    {
       "keyword": "#존중의수사학",
       "count": 9
     },
     {
       "keyword": "#알고리즘정의",
-      "count": 8
-    },
-    {
-      "keyword": "#위기안전망",
       "count": 8
     },
     {
