@@ -6,10 +6,15 @@ import requests
 from config import GEMINI_API_KEY, GEMINI_MODEL, CURATOR_SYSTEM_PROMPT
 
 
+LAST_GEMINI_ERROR = ""
+
+
 def call_gemini_api(prompt, api_key=None):
-    """Google Gemini 무료 REST API 호출 (모델 폴백 체인 지원)"""
-    key = api_key or os.environ.get("GEMINI_API_KEY") or GEMINI_API_KEY
+    """Google Gemini 무료 REST API 호출 (모델 폴백 체인 + 2.5 thinkingConfig/JSON 안전 파싱)"""
+    global LAST_GEMINI_ERROR
+    key = (api_key or os.environ.get("GEMINI_API_KEY") or GEMINI_API_KEY or "").strip()
     if not key:
+        LAST_GEMINI_ERROR = "NO_KEY (환경변수 GEMINI_API_KEY 비어있음)"
         return None
 
     models_to_try = []
@@ -17,37 +22,57 @@ def call_gemini_api(prompt, api_key=None):
         if m and m not in models_to_try:
             models_to_try.append(m)
 
-    payload = {
-        "contents": [
-            {
-                "parts": [
-                    {"text": prompt}
-                ]
-            }
-        ],
-        "generationConfig": {
+    errors = []
+    for model_name in models_to_try:
+        gen_cfg = {
             "temperature": 0.25,
-            "maxOutputTokens": 4096,
+            "maxOutputTokens": 8192,
             "responseMimeType": "application/json"
         }
-    }
+        # gemini-2.5 시리즈는 기본 thinking 토큰이 maxOutputTokens를 소진해 JSON을 잘라먹는 문제가 있어 비활성화
+        if model_name.startswith("gemini-2.5"):
+            gen_cfg["thinkingConfig"] = {"thinkingBudget": 0}
 
-    for model_name in models_to_try:
+        payload = {
+            "contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": gen_cfg
+        }
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={key}"
         try:
-            res = requests.post(url, json=payload, timeout=45)
+            res = requests.post(url, json=payload, timeout=55)
             if res.status_code == 200:
                 data = res.json()
                 candidates = data.get("candidates", [])
                 if candidates:
-                    content = candidates[0].get("content", {}).get("parts", [])[0].get("text", "")
-                    parsed = json.loads(content)
+                    parts = candidates[0].get("content", {}).get("parts", [])
+                    text_chunks = [p.get("text", "") for p in parts if not p.get("thought") and p.get("text")]
+                    content = "\n".join(text_chunks).strip()
+                    # 혹시 코드블록(```json ... ```)으로 감싸져 있으면 제거
+                    if content.startswith("```"):
+                        content = re.sub(r"^```(?:json)?\s*", "", content)
+                        content = re.sub(r"\s*```$", "", content).strip()
+                    try:
+                        parsed = json.loads(content)
+                    except json.JSONDecodeError:
+                        m_json = re.search(r"\{.*\}", content, re.DOTALL)
+                        if not m_json:
+                            raise
+                        parsed = json.loads(m_json.group(0))
+                    LAST_GEMINI_ERROR = ""
                     print(f"Gemini API succeeded with model: {model_name}", file=sys.stderr)
                     return parsed
+                errors.append(f"{model_name}: empty candidates")
             else:
-                print(f"Gemini API ({model_name}) returned status {res.status_code}: {res.text[:240]}", file=sys.stderr)
+                short_err = res.text[:160].replace("\n", " ")
+                msg = f"{model_name}: HTTP {res.status_code}"
+                errors.append(msg)
+                print(f"Gemini API ({model_name}) returned status {res.status_code}: {short_err}", file=sys.stderr)
         except Exception as e:
+            msg = f"{model_name}: {type(e).__name__}"
+            errors.append(msg)
             print(f"Gemini API ({model_name}) invocation error: {e}", file=sys.stderr)
+
+    LAST_GEMINI_ERROR = " / ".join(errors) if errors else "UNKNOWN_ERROR"
     return None
 
 
@@ -410,7 +435,8 @@ def generate_deep_heuristic_summary(item, category, title_kr):
     else:
         p2 = f"원문 초록 발췌: '{orig_title}' (OpenAlex/RSS에 공개 초록이 제공되지 않아 원문 링크에서 전문을 확인하세요.)"
 
-    p3 = "안내: Gemini API 키가 설정되지 않았거나 호출에 실패해 원문 초록 그대로 표시했습니다. (가짜 요약 방지 모드)"
+    reason_note = f" [{LAST_GEMINI_ERROR}]" if LAST_GEMINI_ERROR else ""
+    p3 = f"안내: Gemini AI 요약을 건너뛰고 원문 초록 그대로 표시했습니다.{reason_note}"
     return [p1, p2, p3]
 
 
@@ -628,14 +654,14 @@ def curate_items(raw_items, api_key=None):
 영문 원문 문장을 절대 그대로 노출하지 마시고, 100% 한국어 문장으로 학술적 맥락을 구성하십시오.
 각 논문의 'title_kr'은 해당 논문의 구체적 제목을 학술적으로 번역한 고유한 제목이어야 하며, 결코 일반적인 범주명을 중복해서 부여하지 마십시오.
 
-[후보 목록 (총 {len(raw_items)}건)]
+[후보 목록 (총 {len(raw_items[:20])}건)]
 {json.dumps([{
     'idx': i,
     'title': item['title'],
-    'abstract': item['abstract'][:600],
+    'abstract': (item.get('abstract') or '')[:350],
     'source': item['source'],
     'category': item['category']
-} for i, item in enumerate(raw_items[:30])], ensure_ascii=False, indent=1)}
+} for i, item in enumerate(raw_items[:20])], ensure_ascii=False, indent=1)}
 
 [응답 JSON 스키마]
 {{
