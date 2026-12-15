@@ -9,8 +9,49 @@ from config import GEMINI_API_KEY, GEMINI_MODEL, CURATOR_SYSTEM_PROMPT
 LAST_GEMINI_ERROR = ""
 
 
+def discover_active_gemini_models(key):
+    """v1beta/models 엔드포인트에서 현재 API 키로 호출 가능한 최신 텍스트 Flash 모델을 자동 탐색"""
+    url = f"https://generativelanguage.googleapis.com/v1beta/models?key={key}&pageSize=100"
+    try:
+        res = requests.get(url, timeout=20)
+        if res.status_code != 200:
+            print(f"Gemini ListModels returned HTTP {res.status_code}", file=sys.stderr)
+            return []
+        models = res.json().get("models", [])
+        exclude_tokens = ("image", "tts", "audio", "embed", "robotics", "computer", "live", "native", "aqa", "vision", "veo", "imagen", "gemma", "learnlm")
+        candidates = []
+        for m in models:
+            name = (m.get("name") or "").replace("models/", "")
+            methods = m.get("supportedGenerationMethods") or []
+            if not name.startswith("gemini-") or "generateContent" not in methods:
+                continue
+            low = name.lower()
+            if any(tok in low for tok in exclude_tokens):
+                continue
+            # 버전 번호 추출 (예: gemini-3.8-flash -> (3, 8))
+            ver_m = re.search(r"gemini-(\d+)(?:\.(\d+))?", low)
+            major = int(ver_m.group(1)) if ver_m else 0
+            minor = int(ver_m.group(2)) if (ver_m and ver_m.group(2)) else 0
+            is_flash = 1 if "flash" in low else 0
+            is_lite = 1 if "lite" in low else 0
+            is_latest = 1 if "latest" in low else 0
+            is_exp = 1 if ("exp" in low or "preview" in low) else 0
+            # 우선순위: flash(비-lite 안정판 우선) > 최신 버전 > latest alias > 일반 gemini
+            score = (is_flash, -is_lite, major, minor, -is_exp, is_latest)
+            candidates.append((score, name))
+
+        candidates.sort(key=lambda x: x[0], reverse=True)
+        discovered = [name for _, name in candidates]
+        if discovered:
+            print(f"Discovered active Gemini models: {discovered[:6]}", file=sys.stderr)
+        return discovered[:6]
+    except Exception as e:
+        print(f"Gemini ListModels error: {e}", file=sys.stderr)
+        return []
+
+
 def call_gemini_api(prompt, api_key=None):
-    """Google Gemini 무료 REST API 호출 (모델 폴백 체인 + 2.5 thinkingConfig/JSON 안전 파싱)"""
+    """Google Gemini 무료 REST API 호출 (활성 모델 자동 탐색 + 폴백 체인 + JSON 안전 파싱)"""
     global LAST_GEMINI_ERROR
     key = (api_key or os.environ.get("GEMINI_API_KEY") or GEMINI_API_KEY or "").strip()
     if not key:
@@ -18,20 +59,26 @@ def call_gemini_api(prompt, api_key=None):
         return None
 
     models_to_try = []
-    for m in [GEMINI_MODEL, "gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash"]:
-        if m and m not in models_to_try:
+    if GEMINI_MODEL and GEMINI_MODEL != "auto":
+        models_to_try.append(GEMINI_MODEL)
+
+    # 현재 계정/시점에서 실제 활성화된 모델을 API로 자동 탐색 (모델 단종 404 원천 방지)
+    for m in discover_active_gemini_models(key):
+        if m not in models_to_try:
+            models_to_try.append(m)
+
+    # ListModels가 실패했을 때의 최후 폴백 목록
+    for m in ["gemini-flash-latest", "gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash"]:
+        if m not in models_to_try:
             models_to_try.append(m)
 
     errors = []
-    for model_name in models_to_try:
+    for model_name in models_to_try[:6]:
         gen_cfg = {
             "temperature": 0.25,
             "maxOutputTokens": 8192,
             "responseMimeType": "application/json"
         }
-        # gemini-2.5 시리즈는 기본 thinking 토큰이 maxOutputTokens를 소진해 JSON을 잘라먹는 문제가 있어 비활성화
-        if model_name.startswith("gemini-2.5"):
-            gen_cfg["thinkingConfig"] = {"thinkingBudget": 0}
 
         payload = {
             "contents": [{"parts": [{"text": prompt}]}],
@@ -47,7 +94,6 @@ def call_gemini_api(prompt, api_key=None):
                     parts = candidates[0].get("content", {}).get("parts", [])
                     text_chunks = [p.get("text", "") for p in parts if not p.get("thought") and p.get("text")]
                     content = "\n".join(text_chunks).strip()
-                    # 혹시 코드블록(```json ... ```)으로 감싸져 있으면 제거
                     if content.startswith("```"):
                         content = re.sub(r"^```(?:json)?\s*", "", content)
                         content = re.sub(r"\s*```$", "", content).strip()

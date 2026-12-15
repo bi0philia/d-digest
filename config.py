@@ -8,8 +8,8 @@ import os
 # Gemini 무료 API 키 (환경변수 GEMINI_API_KEY 또는 기본값)
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
 
-# Gemini 모델명 (무료 티어 지원 최신 모델 — curator.py에서 폴백 체인 지원)
-GEMINI_MODEL = "gemini-2.5-flash"
+# Gemini 모델명 ("auto" 설정 시 v1beta/models API에서 현재 활성화된 최신 Flash 모델을 자동 탐색)
+GEMINI_MODEL = "auto"
 
 # 수집 대상 학술 저널 (OpenAlex ISSN 기준 - 전 세계 최신 논문 실시간 추적)
 TARGET_JOURNALS = [
