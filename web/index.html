@@ -133,6 +133,10 @@
             <i data-lucide="book-open" class="w-4 h-4 text-sand-700"></i>
             <span>비판 저널 & 서가</span>
           </button>
+          <button class="nav-btn-mobile w-full text-left px-3 py-2 rounded-lg font-medium text-sand-700 hover:bg-sand-100 flex items-center space-x-2" data-view="cfp">
+            <i data-lucide="calendar-clock" class="w-4 h-4 text-sand-700"></i>
+            <span>학회·투고 캘린더</span>
+          </button>
           <button class="nav-btn-mobile w-full text-left px-3 py-2 rounded-lg font-medium text-sand-700 hover:bg-sand-100 flex items-center space-x-2" data-view="trends">
             <i data-lucide="bar-chart-2" class="w-4 h-4 text-sand-700"></i>
             <span>연구 동향 대시보드</span>
@@ -229,6 +233,14 @@
             <span>비판 저널 & 서가</span>
           </div>
           <span class="px-1.5 py-0.2 rounded-full bg-sand-200 text-sand-700 text-[10px] font-mono font-semibold">50</span>
+        </button>
+
+        <button class="nav-item w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-medium text-sand-700 hover:bg-sand-100 hover:text-sand-900 transition" data-view="cfp">
+          <div class="flex items-center space-x-2.5">
+            <i data-lucide="calendar-clock" class="w-4 h-4"></i>
+            <span>학회·투고 캘린더</span>
+          </div>
+          <span id="badge-cfp-count" class="px-1.5 py-0.2 rounded-full bg-sage-100 text-sage-800 text-[10px] font-mono font-semibold">18</span>
         </button>
 
         <button class="nav-item w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-medium text-sand-700 hover:bg-sand-100 hover:text-sand-900 transition" data-view="trends">
@@ -526,6 +538,71 @@
         </div>
       </section>
 
+      <!-- ================================================================= -->
+      <!-- VIEW 5: CONFERENCES & JOURNAL SUBMISSION CALENDAR (CFP)           -->
+      <!-- ================================================================= -->
+      <section id="view-cfp" class="hidden space-y-6">
+        <!-- Header & Upcoming Banner -->
+        <div class="p-6 bg-gradient-to-br from-sage-50 via-white to-sand-50 rounded-2xl card-border shadow-2xs space-y-4">
+          <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+            <div class="space-y-1">
+              <div class="inline-flex items-center space-x-1.5 px-2.5 py-0.5 rounded-full bg-sage-100 text-sage-800 text-[11px] font-semibold">
+                <i data-lucide="feather" class="w-3.5 h-3.5"></i>
+                <span>언젠가 나의 첫 투고를 위하여</span>
+              </div>
+              <h2 class="text-xl font-bold serif-title text-sand-900">학회 · 저널 투고 캘린더 (2026~2027)</h2>
+              <p class="text-xs text-sand-700 leading-relaxed">
+                트윈의 관심 지형(시빅 HCI · 커먼즈 · STS · 농생태 · 생태예술)에 맞춰 엄선한 국내외 학회 CFP와 상시·정기 투고 저널 일정입니다. 별표(★)로 나의 목표 투고처를 고정해 두세요.
+              </p>
+            </div>
+            <div id="cfp-upcoming-summary" class="shrink-0 p-3.5 bg-white/90 rounded-xl card-border text-xs space-y-1 min-w-[210px]">
+              <div class="text-[10px] font-bold text-sand-400 uppercase tracking-wider">가장 가까운 확정 마감</div>
+              <div id="cfp-next-deadline" class="font-bold text-sand-900">계산 중...</div>
+            </div>
+          </div>
+
+          <!-- 12-Month Timeline Bar -->
+          <div class="pt-2 border-t border-sand-200/70 space-y-2">
+            <div class="flex items-center justify-between text-[11px] text-sand-700">
+              <span class="font-semibold flex items-center gap-1">
+                <i data-lucide="calendar" class="w-3.5 h-3.5 text-sage-700"></i>
+                <span>월별 주요 마감·발간 분포 (월 클릭 시 필터)</span>
+              </span>
+              <button id="cfp-month-reset" class="hidden text-[11px] text-sage-700 hover:underline font-medium">전체 월 보기</button>
+            </div>
+            <div id="cfp-month-bar" class="grid grid-cols-6 sm:grid-cols-12 gap-1.5"></div>
+          </div>
+        </div>
+
+        <!-- Filters -->
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="flex flex-wrap items-center gap-1.5">
+            <button class="cfp-type-pill px-3 py-1.5 rounded-full text-xs font-semibold bg-sand-900 text-white transition" data-cfptype="all">전체</button>
+            <button class="cfp-type-pill px-3 py-1.5 rounded-full text-xs font-medium bg-white text-sand-700 card-border hover:bg-sand-100 transition" data-cfptype="conference">🎤 학회 (CFP)</button>
+            <button class="cfp-type-pill px-3 py-1.5 rounded-full text-xs font-medium bg-white text-sand-700 card-border hover:bg-sand-100 transition" data-cfptype="journal">📚 저널 (상시·정기)</button>
+            <span class="mx-1 text-sand-300">|</span>
+            <button class="cfp-cat-pill px-2.5 py-1.5 rounded-full text-xs font-semibold bg-sage-700 text-white transition" data-cfpcat="all">전 분야</button>
+            <button class="cfp-cat-pill px-2.5 py-1.5 rounded-full text-xs font-medium bg-white text-sand-700 card-border hover:bg-sand-100 transition" data-cfpcat="시빅HCI·UXR">시빅HCI·UXR</button>
+            <button class="cfp-cat-pill px-2.5 py-1.5 rounded-full text-xs font-medium bg-white text-sand-700 card-border hover:bg-sand-100 transition" data-cfpcat="커먼즈·STS">커먼즈·STS</button>
+            <button class="cfp-cat-pill px-2.5 py-1.5 rounded-full text-xs font-medium bg-white text-sand-700 card-border hover:bg-sand-100 transition" data-cfpcat="농생태·환경보건">농생태·환경보건</button>
+            <button class="cfp-cat-pill px-2.5 py-1.5 rounded-full text-xs font-medium bg-white text-sand-700 card-border hover:bg-sand-100 transition" data-cfpcat="생태예술·디자인">생태예술·디자인</button>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <button id="cfp-toggle-beginner" class="px-3 py-1.5 rounded-full text-xs font-medium bg-white text-sand-700 card-border hover:bg-sage-50 transition flex items-center gap-1">
+              <span>🌱 첫 투고 입문 추천</span>
+            </button>
+            <button id="cfp-toggle-saved" class="px-3 py-1.5 rounded-full text-xs font-medium bg-white text-sand-700 card-border hover:bg-amber-50 transition flex items-center gap-1">
+              <span>★ 관심 목록</span>
+              <span id="cfp-saved-count" class="font-mono text-[10px] px-1.5 rounded-full bg-sand-100">0</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- CFP Cards Grid -->
+        <div id="cfp-container" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      </section>
+
     </main>
   </div>
 
@@ -544,7 +621,7 @@
   <footer class="border-t border-sand-200/80 py-6 text-center text-xs text-sand-700 bg-sand-50/50">
     <div class="max-w-5xl mx-auto px-4 space-y-1">
       <p>고요한 자율적 개인을 위한 비영리 학술 연구 다이제스트 & 아카이브 인프라</p>
-      <p class="text-[11px] text-sand-700">OpenAlex · arXiv · IJC · Gemini 2.0 Flash · GitHub Pages</p>
+      <p class="text-[11px] text-sand-700">OpenAlex · arXiv · IJC · Gemini Flash (Auto) · GitHub Pages</p>
     </div>
   </footer>
 
@@ -554,13 +631,20 @@
     let archiveDigests = [];
     let gurusList = [];
     let periodicalsList = [];
+    let cfpList = [];
     let trendsData = null;
 
-    let currentView = 'latest'; // 'latest', 'gurus', 'periodicals', 'trends', 'archive'
+    let currentView = 'latest'; // 'latest', 'gurus', 'periodicals', 'cfp', 'trends', 'archive'
     let currentCategory = 'all';
     let currentGuruCat = 'all';
     let currentGuruTier = 'trending'; // 'trending', 'legend', 'all'
     let currentShelf = 'all';
+    let currentCfpType = 'all';
+    let currentCfpCat = 'all';
+    let currentCfpMonth = null;
+    let cfpOnlyBeginner = false;
+    let cfpOnlySaved = false;
+    let savedCfpIds = new Set(JSON.parse(localStorage.getItem('salon_saved_cfp') || '[]'));
     let searchQuery = '';
 
     let categoryChartInstance = null;
@@ -584,12 +668,13 @@
     // Load Data
     async function loadData() {
       try {
-        const [latestRes, archiveRes, gurusRes, periodicalsRes, trendsRes] = await Promise.all([
+        const [latestRes, archiveRes, gurusRes, periodicalsRes, trendsRes, cfpRes] = await Promise.all([
           fetch('data/latest_digest.json'),
           fetch('data/archive.json').catch(() => null),
           fetch('data/gurus.json').catch(() => null),
           fetch('data/periodicals.json').catch(() => null),
-          fetch('data/trends.json').catch(() => null)
+          fetch('data/trends.json').catch(() => null),
+          fetch('data/cfp_calendar.json').catch(() => null)
         ]);
 
         if (latestRes.ok) latestDigest = await latestRes.json();
@@ -610,12 +695,18 @@
         }
         if (periodicalsRes && periodicalsRes.ok) periodicalsList = await periodicalsRes.json();
         if (trendsRes && trendsRes.ok) trendsData = await trendsRes.json();
+        if (cfpRes && cfpRes.ok) {
+          cfpList = await cfpRes.json();
+          const cfpBadge = document.getElementById('badge-cfp-count');
+          if (cfpBadge) cfpBadge.textContent = cfpList.length;
+        }
 
         renderLNBInfo();
         renderDailySummary();
         renderFeed();
         renderGurus();
         renderPeriodicals();
+        renderCfp();
         renderTrends();
       } catch (err) {
         console.error('Failed to load salon data:', err);
@@ -1319,6 +1410,7 @@
       document.getElementById('view-feed').classList.add('hidden');
       document.getElementById('view-gurus').classList.add('hidden');
       document.getElementById('view-periodicals').classList.add('hidden');
+      document.getElementById('view-cfp').classList.add('hidden');
       document.getElementById('view-trends').classList.add('hidden');
 
       if (viewName === 'latest' || viewName === 'archive') {
@@ -1330,6 +1422,9 @@
       } else if (viewName === 'periodicals') {
         document.getElementById('view-periodicals').classList.remove('hidden');
         renderPeriodicals();
+      } else if (viewName === 'cfp') {
+        document.getElementById('view-cfp').classList.remove('hidden');
+        renderCfp();
       } else if (viewName === 'trends') {
         document.getElementById('view-trends').classList.remove('hidden');
         renderTrends();
@@ -1450,6 +1545,7 @@
 
       if (currentView === 'gurus') renderGurus();
       else if (currentView === 'periodicals') renderPeriodicals();
+      else if (currentView === 'cfp') renderCfp();
       else renderFeed();
     });
 
@@ -1459,8 +1555,252 @@
       searchClearBtn.classList.add('hidden');
       if (currentView === 'gurus') renderGurus();
       else if (currentView === 'periodicals') renderPeriodicals();
+      else if (currentView === 'cfp') renderCfp();
       else renderFeed();
     });
+
+    // =========================================================================
+    // CONFERENCES & JOURNAL SUBMISSION CALENDAR (CFP) RENDERING
+    // =========================================================================
+    window.toggleSaveCfp = function(id) {
+      if (savedCfpIds.has(id)) {
+        savedCfpIds.delete(id);
+        showToast('관심 투고처에서 제거했습니다.');
+      } else {
+        savedCfpIds.add(id);
+        showToast('★ 관심 투고처에 고정했습니다.');
+      }
+      localStorage.setItem('salon_saved_cfp', JSON.stringify(Array.from(savedCfpIds)));
+      renderCfp();
+    };
+
+    window.selectCfpMonth = function(m) {
+      currentCfpMonth = (currentCfpMonth === m) ? null : m;
+      renderCfp();
+    };
+
+    function getDdayInfo(deadlineStr) {
+      if (!deadlineStr) return null;
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+      const target = new Date(deadlineStr + 'T00:00:00');
+      const diff = Math.round((target - today) / (1000 * 60 * 60 * 24));
+      if (diff > 0) return { diff, label: `D-${diff}`, urgent: diff <= 30 };
+      if (diff === 0) return { diff: 0, label: 'D-Day', urgent: true };
+      return { diff, label: `마감 (${deadlineStr})`, urgent: false, passed: true };
+    }
+
+    function renderCfp() {
+      const container = document.getElementById('cfp-container');
+      const monthBar = document.getElementById('cfp-month-bar');
+      const nextBox = document.getElementById('cfp-next-deadline');
+      const savedCountEl = document.getElementById('cfp-saved-count');
+      const monthResetBtn = document.getElementById('cfp-month-reset');
+      if (!container) return;
+
+      if (savedCountEl) savedCountEl.textContent = savedCfpIds.size;
+      if (monthResetBtn) monthResetBtn.classList.toggle('hidden', currentCfpMonth === null);
+
+      // 1. Upcoming nearest confirmed deadline
+      const upcoming = cfpList
+        .map(it => ({ it, dday: getDdayInfo(it.deadline) }))
+        .filter(x => x.dday && !x.dday.passed)
+        .sort((a, b) => a.dday.diff - b.dday.diff);
+
+      if (nextBox) {
+        if (upcoming.length > 0) {
+          const u = upcoming[0];
+          nextBox.innerHTML = `<span class="text-rose-700 font-mono mr-1">${u.dday.label}</span>${u.it.short_name}<div class="text-[11px] font-normal text-sand-700 mt-0.5">${u.it.deadline} 마감</div>`;
+        } else {
+          nextBox.innerHTML = `<span class="text-sage-700">상시 투고 저널 접수 중</span>`;
+        }
+      }
+
+      // 2. 12-Month Timeline Heatmap
+      if (monthBar) {
+        const monthCounts = Array(13).fill(0);
+        cfpList.forEach(it => (it.months || []).forEach(m => { if (m >= 1 && m <= 12) monthCounts[m]++; }));
+        monthBar.innerHTML = Array.from({ length: 12 }, (_, i) => {
+          const m = i + 1;
+          const cnt = monthCounts[m];
+          const isSelected = currentCfpMonth === m;
+          const bg = isSelected
+            ? 'bg-sand-900 text-white border-sand-900'
+            : cnt >= 4
+              ? 'bg-sage-100 text-sage-800 border-sage-200 hover:bg-sage-200/70'
+              : cnt >= 1
+                ? 'bg-white text-sand-800 border-sand-200 hover:bg-sand-100'
+                : 'bg-sand-50 text-sand-400 border-sand-100';
+          return `
+            <button onclick="selectCfpMonth(${m})" class="py-1.5 px-1 rounded-lg border text-center transition ${bg}">
+              <div class="text-[11px] font-bold">${m}월</div>
+              <div class="text-[10px] font-mono opacity-80">${cnt > 0 ? cnt + '건' : '—'}</div>
+            </button>
+          `;
+        }).join('');
+      }
+
+      // 3. Filter items
+      const filtered = cfpList.filter(it => {
+        if (currentCfpType !== 'all' && it.type !== currentCfpType) return false;
+        if (currentCfpCat !== 'all' && it.category !== currentCfpCat) return false;
+        if (currentCfpMonth !== null && !(it.months || []).includes(currentCfpMonth)) return false;
+        if (cfpOnlyBeginner && !it.beginner_friendly) return false;
+        if (cfpOnlySaved && !savedCfpIds.has(it.id)) return false;
+        if (searchQuery) {
+          const q = searchQuery.toLowerCase();
+          const hay = `${it.name} ${it.category} ${it.deadline_label} ${it.why_twin} ${(it.tracks || []).join(' ')} ${(it.fit_projects || []).join(' ')}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      // Sort: saved first, then nearest upcoming confirmed deadline, then conferences before journals
+      filtered.sort((a, b) => {
+        const sa = savedCfpIds.has(a.id) ? 0 : 1;
+        const sb = savedCfpIds.has(b.id) ? 0 : 1;
+        if (sa !== sb) return sa - sb;
+        const da = getDdayInfo(a.deadline);
+        const db = getDdayInfo(b.deadline);
+        const va = (da && !da.passed) ? da.diff : 9999;
+        const vb = (db && !db.passed) ? db.diff : 9999;
+        if (va !== vb) return va - vb;
+        if (a.type !== b.type) return a.type === 'conference' ? -1 : 1;
+        return 0;
+      });
+
+      if (!filtered.length) {
+        container.innerHTML = `<div class="col-span-full py-12 text-center text-xs text-sand-700 bg-white rounded-xl card-border">조건에 맞는 학회·저널 일정이 없습니다. 필터를 완화해 보세요.</div>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map(it => {
+        const dday = getDdayInfo(it.deadline);
+        const isSaved = savedCfpIds.has(it.id);
+        let statusBadge = '';
+        if (dday && !dday.passed) {
+          statusBadge = `<span class="px-2 py-0.5 rounded-full text-[11px] font-bold font-mono ${dday.urgent ? 'bg-rose-100 text-rose-800 border border-rose-200' : 'bg-amber-50 text-amber-800 border border-amber-200'}">${dday.label}</span>`;
+        } else if (it.type === 'journal') {
+          statusBadge = `<span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-sage-100 text-sage-800">상시 투고</span>`;
+        } else {
+          statusBadge = `<span class="px-2 py-0.5 rounded-full text-[11px] font-medium bg-sand-100 text-sand-700">정기 사이클</span>`;
+        }
+
+        const typeIcon = it.type === 'conference' ? '🎤 학회' : '📚 저널';
+        const beginnerBadge = it.beginner_friendly
+          ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200/70">🌱 첫 투고 추천</span>`
+          : '';
+
+        return `
+          <article class="p-5 bg-white rounded-xl card-border shadow-2xs flex flex-col justify-between space-y-3.5 transition">
+            <div class="space-y-3">
+              <div class="flex items-start justify-between gap-2">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  ${statusBadge}
+                  <span class="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-sand-100 text-sand-800">${typeIcon} · ${it.scope}</span>
+                  <span class="px-2 py-0.5 rounded-full text-[10px] font-medium bg-sand-50 text-sand-700 border border-sand-200/70">${it.category}</span>
+                  ${beginnerBadge}
+                </div>
+                <button onclick="toggleSaveCfp('${it.id}')" class="p-1.5 rounded-lg hover:bg-sand-100 transition shrink-0 ${isSaved ? 'text-amber-500' : 'text-sand-400'}" title="관심 투고처 고정">
+                  <i data-lucide="star" class="w-4 h-4 ${isSaved ? 'fill-amber-400' : ''}"></i>
+                </button>
+              </div>
+
+              <div>
+                <h3 class="text-sm font-bold serif-title text-sand-900 leading-snug">${it.name}</h3>
+                <p class="text-xs text-sand-800 font-medium mt-1.5 flex items-start gap-1.5">
+                  <i data-lucide="clock" class="w-3.5 h-3.5 text-sage-700 shrink-0 mt-0.5"></i>
+                  <span>${it.deadline_label}</span>
+                </p>
+                <p class="text-[11px] text-sand-700 mt-0.5 pl-5">${it.fee_note}</p>
+              </div>
+
+              <div class="flex flex-wrap gap-1">
+                ${(it.tracks || []).map(tr => `<span class="px-2 py-0.5 rounded bg-sand-50 border border-sand-200/70 text-[10px] text-sand-800">${tr}</span>`).join('')}
+              </div>
+
+              <p class="text-xs text-sand-800 leading-relaxed bg-sand-50/80 p-3 rounded-lg border border-sand-200/50">
+                ${it.why_twin}
+              </p>
+
+              <div class="space-y-1">
+                <div class="text-[10px] font-bold text-sage-700 uppercase tracking-wider">연결 가능한 내 프로젝트</div>
+                <div class="flex flex-wrap gap-1.5">
+                  ${(it.fit_projects || []).map(p => `<span class="px-2 py-0.5 rounded-full bg-sage-50 text-sage-800 border border-sage-200/70 text-[10px] font-medium">✦ ${p}</span>`).join('')}
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-3 border-t border-sand-100 flex items-center justify-between text-xs">
+              <span class="text-[11px] text-sand-700">행사/발간: ${it.event_date}</span>
+              <a href="${it.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-semibold text-sage-700 hover:text-sand-900 transition">
+                <span>공식 CFP · 투고 안내</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      updateIcons();
+    }
+
+    // CFP Filter Listeners
+    document.querySelectorAll('.cfp-type-pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.cfp-type-pill').forEach(b => {
+          b.classList.remove('bg-sand-900', 'text-white', 'font-semibold');
+          b.classList.add('bg-white', 'text-sand-700', 'card-border', 'font-medium');
+        });
+        btn.classList.add('bg-sand-900', 'text-white', 'font-semibold');
+        btn.classList.remove('bg-white', 'text-sand-700', 'card-border', 'font-medium');
+        currentCfpType = btn.dataset.cfptype;
+        renderCfp();
+      });
+    });
+
+    document.querySelectorAll('.cfp-cat-pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.cfp-cat-pill').forEach(b => {
+          b.classList.remove('bg-sage-700', 'text-white', 'font-semibold');
+          b.classList.add('bg-white', 'text-sand-700', 'card-border', 'font-medium');
+        });
+        btn.classList.add('bg-sage-700', 'text-white', 'font-semibold');
+        btn.classList.remove('bg-white', 'text-sand-700', 'card-border', 'font-medium');
+        currentCfpCat = btn.dataset.cfpcat;
+        renderCfp();
+      });
+    });
+
+    const cfpBeginnerBtn = document.getElementById('cfp-toggle-beginner');
+    if (cfpBeginnerBtn) {
+      cfpBeginnerBtn.addEventListener('click', () => {
+        cfpOnlyBeginner = !cfpOnlyBeginner;
+        cfpBeginnerBtn.className = cfpOnlyBeginner
+          ? 'px-3 py-1.5 rounded-full text-xs font-semibold bg-emerald-700 text-white transition flex items-center gap-1'
+          : 'px-3 py-1.5 rounded-full text-xs font-medium bg-white text-sand-700 card-border hover:bg-sage-50 transition flex items-center gap-1';
+        renderCfp();
+      });
+    }
+
+    const cfpSavedBtn = document.getElementById('cfp-toggle-saved');
+    if (cfpSavedBtn) {
+      cfpSavedBtn.addEventListener('click', () => {
+        cfpOnlySaved = !cfpOnlySaved;
+        cfpSavedBtn.className = cfpOnlySaved
+          ? 'px-3 py-1.5 rounded-full text-xs font-semibold bg-amber-600 text-white transition flex items-center gap-1'
+          : 'px-3 py-1.5 rounded-full text-xs font-medium bg-white text-sand-700 card-border hover:bg-amber-50 transition flex items-center gap-1';
+        renderCfp();
+      });
+    }
+
+    const cfpMonthReset = document.getElementById('cfp-month-reset');
+    if (cfpMonthReset) {
+      cfpMonthReset.addEventListener('click', () => {
+        currentCfpMonth = null;
+        renderCfp();
+      });
+    }
 
     // Copy Single Item Markdown
     window.copySingleItemMarkdown = function(idx) {
