@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-16 18:41",
-  "total_digests": 92,
-  "total_papers_analyzed": 737,
+  "updated_at": "2026-12-17 04:15",
+  "total_digests": 93,
+  "total_papers_analyzed": 745,
   "total_gurus": 39,
   "total_periodicals": 50,
   "total_tracked_keywords": 20,
   "category_distribution": [
     {
       "category": "농생태·식량주권",
-      "count": 245
+      "count": 248
     },
     {
       "category": "커먼즈·공유재",
@@ -16,15 +16,15 @@
     },
     {
       "category": "공간사회·도시커먼즈",
-      "count": 92
+      "count": 94
     },
     {
       "category": "재난안전·공공인프라",
-      "count": 77
+      "count": 78
     },
     {
       "category": "과학기술학·STS",
-      "count": 76
+      "count": 77
     },
     {
       "category": "시빅HCI·UXR",
@@ -32,7 +32,7 @@
     },
     {
       "category": "돌봄·상호부조",
-      "count": 8
+      "count": 9
     }
   ],
   "top_keywords": [
@@ -78,7 +78,7 @@
     },
     {
       "keyword": "#과학기술학",
-      "count": 73
+      "count": 74
     },
     {
       "keyword": "#돌봄소통",
@@ -113,8 +113,8 @@
       "count": 8
     },
     {
-      "keyword": "#시빅테크",
-      "count": 4
+      "keyword": "#토지개간미술",
+      "count": 5
     }
   ],
   "timeline_series": [

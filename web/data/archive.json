@@ -1,5 +1,191 @@
 [
   {
+    "id": "digest-20261217-morning",
+    "date": "2026-12-17",
+    "edition": "morning",
+    "edition_label": "오전",
+    "timestamp": "2026-12-17 04:15",
+    "daily_summary": {
+      "theme": "지질학적·기술적 재난의 시대, 인간중심적 통제와 추출주의를 넘어 신체·대지·기술이 호혜적으로 얽히는 자치적 커머닝 재구성",
+      "overview": "오늘 수집된 논문들은 가부장제-자본주의의 생태적 수탈과 인간 중심의 기계론적 관리를 통렬히 비판하며, 신체-영토의 일치성, 비인간 종과의 호혜적 연대, 지역적 실천 지혜(Mētis)에 기반한 공유재 구축의 필요성을 다각도로 제시합니다. 특히 예술행동주의의 신체적 실천부터 기술의 정치성을 묻는 과학기술학적 분과, 탈식민 에코페미니즘과 다중 스케일 자치 거버넌스에 이르기까지, 시장화에 저항하는 비비시장적 공공 인프라와 돌봄 커먼즈를 구체화하는 지적 이정표를 제공합니다.",
+      "key_takeaways": [
+        "1. 신체와 영토의 미학적·행동주의적 얽힘은 신유물론적 에코페미니즘이 지향하는 대지 치유 및 커머닝의 강력한 실천적 동력이 된다.",
+        "2. 유전자 공학 및 국가 중심의 일률적 정책은 인간 중심적 디자인의 폭력성을 드러내므로, 지역의 맥락적 지혜(Mētis)와 비침해적 기술윤리로 재설계되어야 한다.",
+        "3. 재난과 생태적 이주 사태는 가부장적 자본주의가 부과한 감정 구조와 인종·젠더 격차를 드러내며, 이에 맞선 호혜적 돌봄과 자율적 정당방위 네트워크가 비시장적 안보를 형성한다."
+      ]
+    },
+    "items": [
+      {
+        "id": "https://doi.org/10.5965/19847246272026e0114",
+        "title_kr": "영혼·영토·운동으로서의 신체: 실천적 예술행동주의와 에코페미니즘적 몸-땅 미학",
+        "original_title": "Corpo de alma, corpo de terra, corpo de movimento: deambulações sociológicas acerca do corpo, da arte e do artivismo",
+        "source": "PerCursos",
+        "authors": "Paula Gomes Guerra",
+        "published": "2026-12-10",
+        "url": "https://doi.org/10.5965/19847246272026e0114",
+        "category": "공간사회·도시커먼즈",
+        "relevance_score": 9.6,
+        "summary_points": [
+          "연구 배경 및 문제의식: 브라질 아마존 연안의 생태적 수탈 현장에서 예술가 루시아나 마그뇨(Luciana Magno)의 장기 퍼포먼스 프로젝트를 통해 신체와 토지, 환경 간의 경계가 어떻게 해체되고 재구성되는지 탐구한다.",
+          "핵심 분석 및 이론적 발견: 신유물론 및 에코페미니즘 시각에서 여성의 신체를 자본의 추출 대상이 아닌 영토와 호혜적으로 반응하는 감각적 주체로 설정하고, 대지미술의 가부장적 거대 서사를 탈피해 신체-땅의 물질-기호적 얽힘을 입증한다.",
+          "트윈 연구 시사점: 고립된 1인 가구 및 지역 공동체가 자신의 신체적 경험을 바탕으로 오염된 지역 환경을 치유하고 커먼즈화하는 '대지 치유 미학' 및 자치적 아카이빙 프로토콜 설계에 직결된다."
+        ],
+        "keywords": [
+          "#에코페미니즘",
+          "#신유물론",
+          "#토지개간미술"
+        ]
+      },
+      {
+        "id": "https://doi.org/10.5840/enviroethics2026483121",
+        "title_kr": "인종적 기후 정치와 생태적 무관심: 낸시 투아나의 교차성 에코페미니즘 분석",
+        "original_title": "Nancy Tuana, Racial Climates, Ecological Indifference: An Ecointersectional Analysis",
+        "source": "Environmental Ethics",
+        "authors": "Kirstin Waldkoenig",
+        "published": "2026-01-01",
+        "url": "https://doi.org/10.5840/enviroethics2026483121",
+        "category": "농생태·식량주권",
+        "relevance_score": 9.4,
+        "summary_points": [
+          "연구 배경 및 문제의식: 기후 위기가 차별적으로 작용하는 사회적 불평등 구조 속에서 계급, 인종, 젠더가 생태적 무관심 및 취약성과 어떻게 교차하는지 철학적으로 규명한다.",
+          "핵심 분석 및 이론적 발견: 낸시 투아나(Nancy Tuana)의 교차성 에코페미니즘 이론을 확장하여, 기후 재난의 피해가 인구학적 약자에게 집중되는 정당화 메커니즘을 해부하고 환경적 정의의 부재를 비판한다.",
+          "트윈 연구 시사점: 돌봄의 사회화 및 재난 취약계층(고립 1인 가구, 사회적 약자)을 위해 비시장적 안전망을 구축할 때 교차성 관점을 필수 프로토콜로 통합해야 함을 입증한다."
+        ],
+        "keywords": [
+          "#교차성에코페미니즘",
+          "#환경정의",
+          "#기후취약성"
+        ]
+      },
+      {
+        "id": "https://doi.org/10.1086/741608",
+        "title_kr": "저항적 감정과 자발적 연대: 터키 여성 운동의 분노와 정당방위 실천",
+        "original_title": "Dissident Emotions, Emergent Solidarities: Women’s Activism Around Anger and Self-Defense in Turkey",
+        "source": "Signs: Journal of Women in Culture and Society",
+        "authors": "Nisa Göksel",
+        "published": "2026-09-01",
+        "url": "https://doi.org/10.1086/741608",
+        "category": "돌봄·상호부조",
+        "relevance_score": 9.2,
+        "summary_points": [
+          "연구 배경 및 문제의식: 터키 내 가부장적 체제 폭력과 전쟁 상태에 맞서 여성들이 분노라는 정치적 감정을 바탕으로 자발적 연대 및 정당방위 네트워크를 조직한 과정을 분석한다.",
+          "핵심 분석 및 이론적 발견: 정당방위와 분노를 단순한 반응적 폭력이 아닌, 가부장제-자본주의 복합체의 규율을 거부하고 생존과 존엄을 자치적으로 수호하는 호혜적 돌봄 커먼즈의 동력으로 재해석한다.",
+          "트윈 연구 시사점: 국가나 시장에 의존하지 않고 여성 및 고립 개인들이 자치적 안전망을 형성하는 상호부조 커머닝과 돌봄 의제의 구체적 실천 모델을 제공한다."
+        ],
+        "keywords": [
+          "#호혜적돌봄",
+          "#저항적연대",
+          "#자율성"
+        ]
+      },
+      {
+        "id": "https://doi.org/10.5840/enviroethics2026917122",
+        "title_kr": "자연의 공학화와 탈공학화: 유전자 드라이브와 복원 가치의 기술철학적 재구성",
+        "original_title": "Engineering and Un-Engineering Nature: Gene Drives, Reversal Drives, and the Value of Restoration",
+        "source": "Environmental Ethics",
+        "authors": "Monika Piotrowska",
+        "published": "2026-01-01",
+        "url": "https://doi.org/10.5840/enviroethics2026917122",
+        "category": "과학기술학·STS",
+        "relevance_score": 9.1,
+        "summary_points": [
+          "연구 배경 및 문제의식: 멸종 위기 산호초 등 생태계 복원을 명목으로 도입되는 유전자 드라이브(Gene Drives) 기술의 기술적 통제주의와 인간 중심적 설계 의도를 비판한다.",
+          "핵심 분석 및 이론적 발견: 자연을 인간의 설계에 맞춰 재공학화하는 접근법과 반대로 기술적 개입을 철회하는 탈공학화의 윤리적 가치를 비교하며, 진정한 복원은 기술적 개입이 아닌 자율적 생태계의 회복력 보장에 있음을 규명한다.",
+          "트윈 연구 시사점: 시빅 HCI 및 디지털 기술 도입 시 인간의 통제 욕구를 투영하는 자본주의적 기술관을 배제하고, 비침해적이고 생태 친화적인 공공 기술 프로토콜을 구축해야 함을 시사한다."
+        ],
+        "keywords": [
+          "#과학기술학",
+          "#비침해적기술",
+          "#생태복원"
+        ]
+      },
+      {
+        "id": "https://doi.org/10.17811/jaclr.24997",
+        "title_kr": "탈식민주의와 에코페미니즘의 접점: 생태 난민 서사 속 이주와 물질적 얽힘",
+        "original_title": "Postcolonialism, Ecofeminism and Eco-refugeeism in Amitav Ghosh's Gun Island",
+        "source": "Journal of Artistic Creation and Literary Research",
+        "authors": "Aixa Montero-Ferreiro",
+        "published": "2026-12-13",
+        "url": "https://doi.org/10.17811/jaclr.24997",
+        "category": "농생태·식량주권",
+        "relevance_score": 9.0,
+        "summary_points": [
+          "연구 배경 및 문제의식: 아미타브 고시의 소설 《총 섬(Gun Island)》을 매개로, 기후 재난으로 촉발된 강제 이주와 생태 난민 사태를 탈식민적 에코페미니즘 시각에서 분석한다.",
+          "핵심 분석 및 이론적 발견: 인간 이주민의 비자발적 이동과 비인간 생물종의 생태적 서식지 이동이 자본주의적 사유화 및 지질학적 변동이라는 동일한 근원적 수탈 구조에서 비롯됨을 밝혀낸다.",
+          "트윈 연구 시사점: 이주민과 비인간 주체, 생태적 난민을 포섭하는 다종 서식처 복원 및 무경계적 돌봄 인프라의 필요성을 이론적으로 뒷받침한다."
+        ],
+        "keywords": [
+          "#생태난민",
+          "#탈식민에코페미니즘",
+          "#다종서식처"
+        ]
+      },
+      {
+        "id": "https://doi.org/10.1017/aee.2026.10231",
+        "title_kr": "대지-우선주의와 관계적 실천: 장소 기반 탈식민적 재생 인프라 구축",
+        "original_title": "Country First: Relational Practice and Right Stories for Culturally Regenerative Universities",
+        "source": "Australian Journal of Environmental Education",
+        "authors": "Marianne Jago, Vennessa Poelina, Laurie Guimond",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1017/aee.2026.10231",
+        "category": "공간사회·도시커먼즈",
+        "relevance_score": 8.9,
+        "summary_points": [
+          "연구 배경 및 문제의식: 기존 고등교육 및 연구 기관이 지식을 장소와 관계로부터 분리하여 추상화하는 추출적 합리주의 전통을 따르고 있음을 비판한다.",
+          "핵심 분석 및 이론적 발견: 특정 장소의 역사적·생태적 맥락과 얽힌 '대지-우선(Country First)' 관계적 실천을 통해, 지식을 지역공동체와 비인간 주체의 호혜적 자산으로 전환하는 재생 인프라 모델을 제시한다.",
+          "트윈 연구 시사점: 데이터 및 지식을 사유화하는 플랫폼 형태를 거부하고, 지역 고유의 맥락과 연결된 비시장적 공유 인프라 및 대지 기반 공유지(Commons)를 조성하는 방법론을 제공한다."
+        ],
+        "keywords": [
+          "#대지우선주의",
+          "#탈식민인프라",
+          "#장소기반지식"
+        ]
+      },
+      {
+        "id": "https://doi.org/10.17613/amytq-ka311",
+        "title_kr": "다중 스케일 역학 정책 결정: 실천적 지혜(메티스)와 진화적 궤적 재구성",
+        "original_title": "Humanist Multi-Scale Dynamics Policymaking: Methodological Foundations, Practical Wisdom, and Evolutionary Trajectory Reconstruction",
+        "source": "Zenodo (CERN European Organization for Nuclear Research)",
+        "authors": "Wanhong HUANG",
+        "published": "2026-12-10",
+        "url": "https://zenodo.org/records/25056114",
+        "category": "재난안전·공공인프라",
+        "relevance_score": 8.8,
+        "summary_points": [
+          "연구 배경 및 문제의식: 단일한 시·공간적 척도에만 의존하는 중앙집중식 행정 정책이 복잡한 생태·도시 시스템 내에서 파괴적 결과를 초래함을 입증한다.",
+          "핵심 분석 및 이론적 발견: 제임스 C. 스콧의 실천적 지식(Mētis) 개념과 다중 척도 역학을 결합하여, 지역 주민의 현장 지혜와 전통적 숙련 기술이 공공 정책의 핵심 메커니즘으로 작용하는 진화적 거버넌스를 정립한다.",
+          "트윈 연구 시사점: 재난에 취약한 고립 1인 가구 보호 및 지역 맞춤형 안전망 설계 시, 탑다운식 제도를 지양하고 현장 밀착형 지역 메티스를 반영한 공공 커먼즈 플랫폼의 정당성을 부여한다."
+        ],
+        "keywords": [
+          "#지역메티스",
+          "#다중스케일거버넌스",
+          "#실천적지혜"
+        ]
+      },
+      {
+        "id": "https://doi.org/10.5840/enviroethics2026618116",
+        "title_kr": "환경윤리학의 계보학: 자연 서사의 반전과 비판적 생태 철학의 재구성",
+        "original_title": "On the Genealogy of Environmental Ethics",
+        "source": "Environmental Ethics",
+        "authors": "Eli I. Lichtenstein",
+        "published": "2026-01-01",
+        "url": "https://doi.org/10.5840/enviroethics2026618116",
+        "category": "농생태·식량주권",
+        "relevance_score": 8.7,
+        "summary_points": [
+          "연구 배경 및 문제의식: 환경윤리학의 사상적 계보를 비판적으로 추적하여, 근대 기독교-가부장적 지배 담론이 어떻게 '환경' 개념을 사유화하고 통제해 왔는지 분석한다.",
+          "핵심 분석 및 이론적 발견: 니체의 계보학적 비판을 확장하여 자연을 이윤 창출이나 인간 보호의 대상으로 전락시킨 이분법적 도덕관을 해체하고, 인간 활동의 정당성을 재정의한다.",
+          "트윈 연구 시사점: 비인간 동물의 주체성과 탈가부장적 생태관을 정립하기 위해, 기존 환경윤리가 지닌 자본주의적 사유화의 논리를 근본적으로 탈피할 철학적 기초를 제공한다."
+        ],
+        "keywords": [
+          "#생태계보학",
+          "#탈인간중심주의",
+          "#비판적생태학"
+        ]
+      }
+    ]
+  },
+  {
     "id": "digest-20261216-afternoon",
     "date": "2026-12-16",
     "edition": "afternoon",
