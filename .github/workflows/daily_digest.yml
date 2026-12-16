@@ -8,6 +8,13 @@ on:
     - cron: '0 9 * * *'
   # GitHub 웹상에서 수동으로 즉시 실행 버튼 지원
   workflow_dispatch:
+  # 큐레이터/설정 변경 푸시 시 자동 검증 실행
+  push:
+    branches: [ main ]
+    paths:
+      - 'curator.py'
+      - 'config.py'
+      - '.github/workflows/daily_digest.yml'
 
 permissions:
   contents: write
