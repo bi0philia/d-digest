@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-16 13:03",
-  "total_digests": 91,
-  "total_papers_analyzed": 729,
+  "updated_at": "2026-12-16 18:41",
+  "total_digests": 92,
+  "total_papers_analyzed": 737,
   "total_gurus": 39,
   "total_periodicals": 50,
   "total_tracked_keywords": 20,
   "category_distribution": [
     {
       "category": "농생태·식량주권",
-      "count": 242
+      "count": 245
     },
     {
       "category": "커먼즈·공유재",
-      "count": 198
+      "count": 200
     },
     {
       "category": "공간사회·도시커먼즈",
@@ -24,7 +24,7 @@
     },
     {
       "category": "과학기술학·STS",
-      "count": 73
+      "count": 76
     },
     {
       "category": "시빅HCI·UXR",
@@ -78,7 +78,7 @@
     },
     {
       "keyword": "#과학기술학",
-      "count": 71
+      "count": 73
     },
     {
       "keyword": "#돌봄소통",
