@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 00:54",
+  "updated_at": "2026-12-16 11:30",
   "total_digests": 91,
   "total_papers_analyzed": 729,
   "total_gurus": 39,
@@ -8,15 +8,15 @@
   "category_distribution": [
     {
       "category": "농생태·식량주권",
-      "count": 244
+      "count": 241
     },
     {
       "category": "커먼즈·공유재",
-      "count": 199
+      "count": 198
     },
     {
       "category": "공간사회·도시커먼즈",
-      "count": 91
+      "count": 92
     },
     {
       "category": "재난안전·공공인프라",
@@ -24,7 +24,7 @@
     },
     {
       "category": "과학기술학·STS",
-      "count": 71
+      "count": 73
     },
     {
       "category": "시빅HCI·UXR",
@@ -32,57 +32,57 @@
     },
     {
       "category": "돌봄·상호부조",
-      "count": 8
+      "count": 9
     }
   ],
   "top_keywords": [
     {
       "keyword": "#동시대학술",
-      "count": 317
+      "count": 313
     },
     {
       "keyword": "#책임있는AI",
-      "count": 309
+      "count": 302
     },
     {
       "keyword": "#농생태",
-      "count": 244
+      "count": 238
     },
     {
       "keyword": "#커먼즈",
-      "count": 199
+      "count": 197
     },
     {
       "keyword": "#커머닝",
-      "count": 197
+      "count": 196
     },
     {
       "keyword": "#도시공간",
       "count": 125
     },
     {
-      "keyword": "#소농협동",
-      "count": 91
-    },
-    {
       "keyword": "#공간사회",
       "count": 91
     },
     {
-      "keyword": "#대지윤리",
-      "count": 77
+      "keyword": "#소농협동",
+      "count": 90
     },
     {
       "keyword": "#재난안전",
       "count": 77
     },
     {
+      "keyword": "#대지윤리",
+      "count": 76
+    },
+    {
       "keyword": "#과학기술학",
-      "count": 71
+      "count": 72
     },
     {
       "keyword": "#돌봄소통",
-      "count": 44
+      "count": 43
     },
     {
       "keyword": "#시빅HCI",
@@ -97,10 +97,6 @@
       "count": 12
     },
     {
-      "keyword": "#존중의수사학",
-      "count": 10
-    },
-    {
       "keyword": "#알고리즘정의",
       "count": 10
     },
@@ -109,11 +105,15 @@
       "count": 9
     },
     {
+      "keyword": "#존중의수사학",
+      "count": 9
+    },
+    {
       "keyword": "#돌봄",
       "count": 8
     },
     {
-      "keyword": "#자원추출주의",
+      "keyword": "#토지개간미술",
       "count": 5
     }
   ],
