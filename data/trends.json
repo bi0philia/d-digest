@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 11:30",
+  "updated_at": "2026-12-16 13:03",
   "total_digests": 91,
   "total_papers_analyzed": 729,
   "total_gurus": 39,
@@ -8,7 +8,7 @@
   "category_distribution": [
     {
       "category": "농생태·식량주권",
-      "count": 241
+      "count": 242
     },
     {
       "category": "커먼즈·공유재",
@@ -32,7 +32,7 @@
     },
     {
       "category": "돌봄·상호부조",
-      "count": 9
+      "count": 8
     }
   ],
   "top_keywords": [
@@ -78,7 +78,7 @@
     },
     {
       "keyword": "#과학기술학",
-      "count": 72
+      "count": 71
     },
     {
       "keyword": "#돌봄소통",
@@ -86,7 +86,7 @@
     },
     {
       "keyword": "#시빅HCI",
-      "count": 39
+      "count": 40
     },
     {
       "keyword": "#다종공생",
@@ -113,8 +113,8 @@
       "count": 8
     },
     {
-      "keyword": "#토지개간미술",
-      "count": 5
+      "keyword": "#시빅테크",
+      "count": 4
     }
   ],
   "timeline_series": [
