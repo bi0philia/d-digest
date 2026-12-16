@@ -4,183 +4,183 @@
     "date": "2026-12-16",
     "edition": "morning",
     "edition_label": "오전",
-    "timestamp": "2026-12-16 11:30",
+    "timestamp": "2026-12-16 13:03",
     "daily_summary": {
-      "theme": "신유물론적 다종 얽힘과 자본주의적 포획을 넘어선 비시장적 돌봄 및 커머닝 실천의 재구성",
-      "overview": "오늘 선별된 연구들은 신유물론과 에코페미니즘, 대지 윤리 및 과학기술학(STS)의 경계에서 자본주의적 사유화와 기계적 보전의 한계를 톺아봅니다. 탄소 시장과 국립공원 확장에 의한 커먼즈의 침탈 구조를 비판하는 동시에, 비생물적 물질과 비인간 동물의 주체성을 횡단하는 새로운 생태적 돌봄과 자율적 커머닝 프로토콜을 제시합니다. 이는 자립적 1인 가구 및 지역 공동체가 시장 논리에 의존하지 않고 상호부조의 관계망과 공공 안전망을 자율적으로 구축하는 트윈 연구 방향에 날카로운 이론적·실천적 시사점을 제공합니다.",
+      "theme": "다종적 공존과 기술-물질적 얽힘 속에서 발견하는 자치적 돌봄과 커먼즈의 재구성",
+      "overview": "이번 연구 큐레이션은 자본주의적 포섭과 인간 중심적 거버넌스의 한계를 넘어, 기술 시스템과 생태적 물질성이 교차하는 지점에서 새로운 사회적 안전망을 모색합니다. 특히 고립된 1인 가구의 생존을 뒷받침하는 비시장적 공유 인프라와 데이터 주권을 확보하기 위한 커머닝 프로토콜의 이론적 토대를 심층적으로 다룹니다.",
       "key_takeaways": [
-        "1. 탄소 금융 및 녹색 보전 담론이 자발적 동의의 형식을 빌려 전통적 토지 커먼즈를 재사유화하는 추출적 메커니즘 분석",
-        "2. 인간 중심주의를 탈피하여 무기물 대지, 유충, 길고양이 등 비인간 주체와의 다종 얽힘 및 호혜적 돌봄 관계 재정립",
-        "3. 신자유주의적 학술·사회 인프라에 맞서 차별화된 집단적 동의권과 급진적 돌봄 공간을 조직하는 자율적 커머닝 실천"
+        "1. 기술적 보편주의(Computational Universalism)에 맞서 데이터와 알고리즘의 사물성을 지역적 맥락과 실천적 마찰 속에서 재해석하는 시빅 STS의 필요성.",
+        "2. 인간과 비인간의 위계적 구분을 해체하는 포스트휴먼 윤리가 도시 공간의 브랜딩과 장소성 형성에 미치는 물질적 영향력 확인.",
+        "3. 식량 주권과 돌봄의 사회화를 실현하기 위한 제도적 조달 체계와 시적 저항이 결합된 다층적 커머닝 전략의 유효성."
       ]
     },
     "items": [
       {
-        "id": "https://doi.org/10.1215/22011919-12609675",
-        "title_kr": "대지미술과 무기물 윤리: 비생물적 자연의 물질성과 생태적 가치 재구성",
-        "original_title": "Earthworks and Inorganic Ethics",
-        "source": "Environmental Humanities",
-        "authors": "Eli I. Lichtenstein",
-        "published": "2026-11-01",
-        "url": "https://doi.org/10.1215/22011919-12609675",
-        "category": "공간사회·도시커먼즈",
+        "id": "https://doi.org/10.1177/03063127261445803",
+        "title_kr": "계산적 보편주의에 대한 성찰: 인공지능의 사물성과 실천적 마찰의 STS적 분석",
+        "original_title": "Attending to ‘Computational Universalism’: Practices, Frictions, Events",
+        "source": "Social Studies of Science (SSS)",
+        "authors": "Sarah R. Davies, Miller Díaz-Valderrama",
+        "published": "2026-04-29",
+        "url": "https://doi.org/10.1177/03063127261445803",
+        "category": "과학기술학·STS",
         "relevance_score": 9.5,
         "summary_points": [
-          "연구 배경 및 문제의식: 기존 환경윤리학이 생명 중심주의에 치우쳐 암석과 토양 등 무기물 자연을 단순한 배경이나 인간의 지배 대상으로 비하해 온 담론적 한계를 비판적으로 제기합니다.",
-          "핵심 분석 및 이론적 발견: 마이클 하이저와 로버트 스미스슨의 대지미술 작업을 재해석하여, 토착 지형을 정복하는 신자유주의적 개발이 아니라 무기물 자연 자체가 지닌 엔트로피적 물질성과 변용 가능성을 드러내는 미학적·윤리적 실천임을 논증합니다.",
-          "트윈 연구 시사점: 생명체에 국한되지 않는 흙, 오염지, 비생물적 자원과의 신유물론적 얽힘을 조명함으로써 토지 개간 미술 및 쇠퇴 지역의 비시장적 공유 공간 복원 프로토콜 설계에 중요한 미학적 기초를 제공합니다."
+          "연구 배경 및 문제의식: 알고리즘과 데이터 시스템이 보편적 진리처럼 군림하는 '계산적 보편주의'의 위험성을 경고하고 그 이면의 물질성을 추적함.",
+          "핵심 분석 및 이론적 발견: 루시 서먼의 AI 사물성 개념을 빌려, 기술 시스템이 실제 현장에서 마주치는 '마찰(Friction)'과 사건들이 어떻게 기술의 정치를 재구성하는지 논증함.",
+          "트윈 연구 시사점: 시빅 HCI 관점에서 고립 가구를 위한 안전망 설계 시, 기술의 비침해성과 지역적 맥락에 기반한 '비보편적' 설계의 중요성을 강조함."
         ],
         "keywords": [
-          "#토지개간미술",
-          "#무기물윤리",
-          "#신유물론"
+          "#계산적보편주의",
+          "#사물성",
+          "#시빅HCI"
         ]
       },
       {
-        "id": "https://doi.org/10.1215/22011919-12609667",
-        "title_kr": "사체 없는 사체와 먹기 문화: 배양육·식물성 고기의 융성 및 비인간 동물 주체성의 정합성",
-        "original_title": "Corpseless Corpses, Eating Cultures",
-        "source": "Environmental Humanities",
-        "authors": "Alex Knapp",
-        "published": "2026-11-01",
-        "url": "https://doi.org/10.1215/22011919-12609667",
+        "id": "https://doi.org/10.1007/s10460-026-11014-0",
+        "title_kr": "농생태학적 전환의 지렛대로서 학교 급식 조달 체계: 프랑스 남부 지역 정책의 거버넌스 기제 분석",
+        "original_title": "School food procurement as a lever for agroecological transition? Governance arrangements and instruments in two local policies in Southern France",
+        "source": "Agriculture and Human Values",
+        "authors": "Veronica Bonomelli",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1007/s10460-026-11014-0",
         "category": "농생태·식량주권",
-        "relevance_score": 9.3,
+        "relevance_score": 9.2,
         "summary_points": [
-          "연구 배경 및 문제의식: 공장형 축산의 생태적 파괴를 피하기 위해 등장한 벤처 자본 기반의 식물성 대체육 및 세포 배양육이 기존의 육식주의적 음식 문화를 해체하는지 혹은 재생산하는지 검증합니다.",
-          "핵심 분석 및 이론적 발견: 동물의 사체(Corpse)를 제거했음에도 불구하고 여전히 고기라는 기호와 질감을 집요하게 추구하는 자본주의적 기술 부유층의 접근이 비인간 동물의 주체성과 식량 정치학을 사물화하는 메커니즘을 비판합니다.",
-          "트윈 연구 시사점: 비건 에코페미니즘 관점에서 기술주의적 대체재에 대한 과의존을 경계하고, 토종씨앗과 농생태학 기반의 자율적 식량 커먼즈를 구축할 필요성을 강조합니다."
+          "연구 배경 및 문제의식: 공공 급식 조달이 단순한 물류 시스템을 넘어 지역 농생태학적 전환을 견인하는 정치적 도구로 기능할 수 있는지 탐구함.",
+          "핵심 분석 및 이론적 발견: 프랑스 남부 두 지역의 사례를 통해 공공 거버넌스 배열과 제도적 장치가 지역 생산자와 소비자 간의 호혜적 연결망을 어떻게 구축하는지 분석함.",
+          "트윈 연구 시사점: 비시장적 공유 인프라로서의 급식 체계가 1인 가구 및 취약 계층의 식량 안보를 보장하는 자치적 커먼즈 모델로 확장될 가능성을 제시함."
         ],
         "keywords": [
-          "#비건에코페미니즘",
-          "#배양육비판",
+          "#농생태학",
+          "#공공조달",
           "#식량주권"
         ]
       },
       {
-        "id": "https://doi.org/10.1215/22011919-12609635",
-        "title_kr": "상호 자양: 치즈파리 애벌레와의 다종적 얽힘과 먹기-소화의 생체적 메커니즘",
-        "original_title": "Mutual Nourishment",
-        "source": "Environmental Humanities",
-        "authors": "Alessandro Guglielmo",
-        "published": "2026-11-01",
-        "url": "https://doi.org/10.1215/22011919-12609635",
+        "id": "https://doi.org/10.1057/s41254-026-00469-x",
+        "title_kr": "이해관계자 거버넌스를 넘어: 포스트휴먼 렌즈를 통한 장소 브랜딩과 다종 공존의 재구성",
+        "original_title": "Beyond stakeholder governance? Rethinking place branding through a posthuman lens",
+        "source": "Place Branding and Public Diplomacy",
+        "authors": "Jörgen Eksell, Maria Månsson, MN Wiggill",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1057/s41254-026-00469-x",
         "category": "농생태·식량주권",
         "relevance_score": 9.1,
         "summary_points": [
-          "연구 배경 및 문제의식: 사르데냐 전통 치즈(Su casu martzu) 제작 과정에서 파리 애벌레와 인간이 맺는 위생학적·문화적 관계를 통해 근대적 청결 담론이 포착하지 못하는 상호 호혜적 식소비 실천을 분석합니다.",
-          "핵심 분석 및 이론적 발견: 애벌레의 소화 작용과 인간의 섭취 및 장내 얽힘 과정을 탐구하여, 인간과 비인간이 서로를 영양분으로 소비하고 정교하게 자양하는 다종적(Multi-species) 신체성을 입증합니다.",
-          "트윈 연구 시사점: 인간 중심적 근대 위생 규제를 넘어선 지역 메티스(Mētis)와 전통 생태 지식의 가치를 재발견하고, 생물다양성을 보존하는 미생물·곤충 커먼즈 형성에 기여합니다."
+          "연구 배경 및 문제의식: 기존의 인간 중심적 장소 브랜딩 거버넌스가 비인간 존재와의 공존을 포착하지 못하는 한계를 비판함.",
+          "핵심 분석 및 이론적 발견: 로지 브라이도티의 포스트휴먼 이론을 적용하여, 장소가 인간 이해관계자들의 타협점이 아닌 다종적 행위자들이 얽힌 생태적 네트워크임을 논증함.",
+          "트윈 연구 시사점: 토지 개간 미술이나 다종 서식처 복원 프로젝트가 도시의 정체성을 형성하는 핵심적인 공공 인프라로 기능할 수 있음을 시사함."
         ],
         "keywords": [
-          "#다종얽힘",
-          "#지역메티스",
-          "#농생태학"
+          "#포스트휴먼",
+          "#장소거버넌스",
+          "#다종공존"
         ]
       },
       {
-        "id": "https://doi.org/10.1080/03066150.2026.2694515",
-        "title_kr": "가축 사육자에서 탄소 포집자로: 동아프리카 목축 지대 탄소 신용 사업과 자본주의적 토지 사유화",
-        "original_title": "From livestock keepers to carbon catchers? Carbon projects and agrarian transformation in East Africa’s pastoral rangelands",
-        "source": "The Journal of Peasant Studies",
-        "authors": "Charis Enns, Brock Bersaglio",
-        "published": "2026-07-23",
-        "url": "https://doi.org/10.1080/03066150.2026.2694515",
-        "category": "농생태·식량주권",
+        "id": "https://doi.org/10.1177/20539517261511245",
+        "title_kr": "AI 학습 데이터와 저작권의 갈등: 창작물에 대한 공정 이용과 소유권 주장의 법적·이데올로기적 쟁점",
+        "original_title": "Fair use or copyright protected?: Competing claims about creative works in AI training",
+        "source": "Big Data & Society",
+        "authors": "Hayoung Seo, Jenny L. Davis",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1177/20539517261511245",
+        "category": "과학기술학·STS",
         "relevance_score": 9.0,
         "summary_points": [
-          "연구 배경 및 문제의식: 동아프리카 목축 지대에서 급성장하는 탄소 배출권 상쇄 프로젝트가 전통적 목축 노동과 농촌 토지 자율성을 어떻게 변용시키는지 정치생태학적으로 추적합니다.",
-          "핵심 분석 및 이론적 발견: 탄소 포집이라는 기후 위기 대응의 명목으로 목축민을 탄소 관리자로 포섭함으로써, 전통적 목초지 커먼즈를 신자유주의 금융 자본의 포획 대상으로 전락시키는 신종 토지 사유화(Enclosure)를 규명합니다.",
-          "트윈 연구 시사점: 탄소 시장 중심의 가짜 녹색 전환에 맞서, 토착민 및 지역 공동체가 자율적으로 목초지와 자연 자원을 관리하는 자치 관리론의 중요성을 재확인합니다."
-        ],
-        "keywords": [
-          "#토지사유화비판",
-          "#탄소커먼즈",
-          "#농촌자율성"
-        ]
-      },
-      {
-        "id": "https://doi.org/10.5334/ijc.1617",
-        "title_kr": "가봉 보호구역 확장에 나타난 사전구속없는 자유동의 함정: 포용적 보전을 향한 제도적 전환",
-        "original_title": "Navigating the FPIC Traps in Gabon’s Protected Area Expansion: A Path to Inclusive Conservation",
-        "source": "International Journal of the Commons (IJC)",
-        "authors": "Olivier Hymas, Gretchen Marie Walters, Jean Marie Ebouli",
-        "published": "2026-08-10",
-        "url": "https://doi.org/10.5334/ijc.1617",
-        "category": "커먼즈·공유재",
-        "relevance_score": 8.8,
-        "summary_points": [
-          "연구 배경 및 문제의식: 글로벌 생물다양성 프레임워크가 제시하는 포용적 보전을 달성하는 과정에서, 가봉의 보호구역 확장 사업 내 '사전구속없는 자유동의(FPIC)' 절차가 겪는 제도적 파산을 다룹니다.",
-          "핵심 분석 및 이론적 발견: 형식적인 FPIC 절차가 원주민과 지역 공동체의 실질적 거부권을 봉쇄하고, 국가와 글로벌 NGO의 배제적 보전 관행을 정당화하는 요식 행위로 전락했음을 실증합니다.",
-          "트윈 연구 시사점: 위로부터의 요식적 동의 절차를 비판하고, 엘리너 오스트롬의 자치 관리 원칙에 기반하여 주민 스스로 의사결정 권한을 행사하는 커머닝(Commoning) 거버넌스의 필요성을 시사합니다."
-        ],
-        "keywords": [
-          "#포용적보전",
-          "#자유동의함정",
-          "#자치거버넌스"
-        ]
-      },
-      {
-        "id": "https://doi.org/10.1177/03063127261449128",
-        "title_kr": "포획·중성화·방사의 아홉 가지 삶: 카나리아 제도 길고양이 관리 배치의 조율과 비인간 윤리",
-        "original_title": "The Nine Lives of Trap-Neuter-Return in the Canary Islands",
-        "source": "Social Studies of Science (SSS)",
-        "authors": "Ferran Pons-Raga, Pablo Jesús Alonso González",
-        "published": "2026-06-10",
-        "url": "https://doi.org/10.1177/03063127261449128",
-        "category": "과학기술학·STS",
-        "relevance_score": 8.7,
-        "summary_points": [
-          "연구 배경 및 문제의식: 테네리페 섬에서 길고양이 개체수를 조절하기 위해 시행되는 포획·중성화·방사(TNR) 프로그램이 과학적 당위성과 생태계 보호, 동물권 담론 사이에서 겪는 마찰을 탐구합니다.",
-          "핵심 분석 및 이론적 발견: TNR을 단일한 기술적 해결책이 아닌 자원봉사자, 수의사, 고양이, 야생 조류 등이 복합적으로 얽힌 불안정한 '행위자-네트워크 배치'로 해석하며 그 일시적 정합성을 규명합니다.",
-          "트윈 연구 시사점: 돌봄의 대상인 비인간 동물과 지역 생태계의 갈등을 단순 관리 대상이 아닌 비침해적 공공 안전망과 호혜적 돌봄 커먼즈의 틀 내에서 매개하는 STS적 통찰을 제시합니다."
-        ],
-        "keywords": [
-          "#과학기술학",
-          "#비인간돌봄",
-          "#행위자네트워크"
-        ]
-      },
-      {
-        "id": "https://doi.org/10.1177/03063127261461569",
-        "title_kr": "차별화된 생물학적 시민권을 향하여: 대만 원주민 유전자 논쟁과 집단적 사전동의법의 성립",
-        "original_title": "Toward Differentiated Biological Citizenship: Genetic Controversies and the Creation of Taiwan’s Collective Informed Consent Law for Indigenous Peoples",
-        "source": "Social Studies of Science (SSS)",
-        "authors": "Yu–Yueh Tsai",
-        "published": "2026-08-10",
-        "url": "https://doi.org/10.1177/03063127261461569",
-        "category": "과학기술학·STS",
-        "relevance_score": 8.6,
-        "summary_points": [
-          "연구 배경 및 문제의식: 대만 정부가 지식 기반 경제로의 전환을 위해 추진한 유전체 연구가 원주민의 유전자 자원을 수탈하려 했던 과학기술적 칼로니알리즘(Colonialism) 문제를 파헤칩니다.",
-          "핵심 분석 및 이론적 발견: 원주민 운동가들이 개인적 동의를 넘어선 세계 최초의 '집단적 사전동의법'을 이끌어냄으로써 자치적 생물학적 시민권을 쟁취해 낸 정치·제도적 역사 과정을 분석합니다.",
-          "트윈 연구 시사점: 개인정보 및 생체 데이터의 상업적 추출에 맞서 데이터 커먼즈 및 집단적 자율 동의 프로토콜을 구축하려는 디지털·시빅 HCI 연구에 강력한 법철학적 근거를 제공합니다."
+          "연구 배경 및 문제의식: 생성형 AI 모델이 인간의 창작물을 대량으로 학습하는 과정에서 발생하는 지식 재산권과 공공 접근권 사이의 갈등을 다룸.",
+          "핵심 분석 및 이론적 발견: 창의적 노동의 가치와 데이터 커먼즈의 개방성 사이에서 발생하는 법적 쟁점을 분석하고, 기술 권력에 의한 지식의 재사유화 과정을 비판함.",
+          "트윈 연구 시사점: 디지털·데이터 커먼즈를 구축함에 있어 창작자의 권리와 공공의 이익이 공존할 수 있는 P2P 피어 생산 프로토콜의 필요성을 시사함."
         ],
         "keywords": [
           "#데이터커먼즈",
-          "#집단적사전동의",
-          "#생물학적시민권"
+          "#AI윤리",
+          "#지식재산권"
         ]
       },
       {
-        "id": "https://doi.org/10.1111/anti.70249",
-        "title_kr": "급진적 돌봄과 아프리카 도시 실천의 학술적 공간: 주체적 상호부조 공동체 구축의 시사점",
-        "original_title": "An Academic Space of Radical Care and Orientation Towards African Urban Praxis: The Story of UTA ‐Do",
-        "source": "Antipode: A Radical Journal of Geography",
-        "authors": "Mwangi Mwaura",
-        "published": "2026-11-01",
-        "url": "https://doi.org/10.1111/anti.70249",
-        "category": "돌봄·상호부조",
-        "relevance_score": 8.5,
+        "id": "https://doi.org/10.17811/jaclr.25043",
+        "title_kr": "서로에 대한 의무로서의 돌봄: 니키타 길의 시에 나타난 포스트휴머니즘과 에코페미니즘적 돌봄 윤리",
+        "original_title": "“We Have a Duty to Each Other”: Posthumanism, Ecofeminism, and Ethics of Care in Nikita Gill's Poetry",
+        "source": "Journal of Artistic Creation and Literary Research",
+        "authors": "Irene Martínez Misa",
+        "published": "2026-12-13",
+        "url": "https://doi.org/10.17811/jaclr.25043",
+        "category": "농생태·식량주권",
+        "relevance_score": 8.9,
         "summary_points": [
-          "연구 배경 및 문제의식: 인종화되고 경쟁적인 신자유주의 학술 생태계 내에서 소외된 소수자 연구자들이 서로를 지탱하기 위해 구축한 대안적 공간(UTA-Do)의 실천적 성과를 다룹니다.",
-          "핵심 분석 및 이론적 발견: 비참여적·추출적 학술 관행에 맞서 오토에스노그래피와 몰입형 워크숍을 통해 지속 가능한 '급진적 돌봄(Radical Care)' 및 감정적 상호부조 인프라를 공간화하는 과정을 규명합니다.",
-          "트윈 연구 시사점: 제도권 인프라에 의존하지 않고 고립된 연구자 및 1인 가구가 스스로 공간적 자율성과 정서적 안전망을 형성하는 호혜적 돌봄 커먼즈의 모델을 제시합니다."
+          "연구 배경 및 문제의식: 현대 디지털 시(Instapoetry)를 통해 전쟁과 폭력의 시대에 필요한 정치적 저항으로서의 돌봄 윤리를 탐색함.",
+          "핵심 분석 및 이론적 발견: 포스트휴머니즘과 에코페미니즘의 관점에서 인간과 비인간 동물을 아우르는 상호 의존성을 강조하며, 돌봄을 사적 영역이 아닌 공적 의무로 재정의함.",
+          "트윈 연구 시사점: 1인 가구의 고립 문제를 해결하기 위한 '호혜적 돌봄 커먼즈'가 예술적 감수성과 결합될 때 발휘되는 사회적 치유의 힘을 보여줌."
         ],
         "keywords": [
-          "#급진적돌봄",
-          "#상호부조인프라",
-          "#자율적공간"
+          "#돌봄윤리",
+          "#포스트휴머니즘",
+          "#에코페미니즘"
+        ]
+      },
+      {
+        "id": "https://doi.org/10.2979/een.00019",
+        "title_kr": "생태적 세계-만들기를 향하여: 한나 아렌트와 말콤 페르디낭의 관계성 미학을 통한 위기 극복",
+        "original_title": "“Towards Ecological World-Making: Bringing Hannah Arendt and Malcom Ferdinand Together”",
+        "source": "Ethics and the Environment",
+        "authors": "Urszula Lisowska",
+        "published": "2025-09-01",
+        "url": "https://doi.org/10.2979/een.00019",
+        "category": "농생태·식량주권",
+        "relevance_score": 8.8,
+        "summary_points": [
+          "연구 배경 및 문제의식: 생태 위기를 근본적인 '관계의 위기'로 규정하고, 이를 해결하기 위한 새로운 세계 모델로서의 관계성을 탐색함.",
+          "핵심 분석 및 이론적 발견: 아렌트의 정치적 세계 개념과 페르디낭의 탈식민적 생태론을 결합하여, 타자 및 비인간 존재와 공존하는 '세계-만들기'의 윤리적 틀을 제시함.",
+          "트윈 연구 시사점: 파편화된 개인들이 물리적 공간과 생태적 맥락 속에서 어떻게 새로운 공동체적 유대(Mētis)를 형성할 수 있는지에 대한 철학적 근거를 제공함."
+        ],
+        "keywords": [
+          "#세계-만들기",
+          "#탈식민생태학",
+          "#관계적윤리"
+        ]
+      },
+      {
+        "id": "https://doi.org/10.1111/anti.70238",
+        "title_kr": "항쟁 이후 델리의 도시 변모: 공동체 자본주의적 도시 전환과 공간적 파편화",
+        "original_title": "Hidden Fractures: Communal Capitalist Urban Transformation in Post‐Protest Delhi",
+        "source": "Antipode: A Radical Journal of Geography",
+        "authors": "Farah Farooqi",
+        "published": "2026-11-01",
+        "url": "https://doi.org/10.1111/anti.70238",
+        "category": "공간사회·도시커먼즈",
+        "relevance_score": 8.7,
+        "summary_points": [
+          "연구 배경 및 문제의식: 대규모 시민 항쟁 이후 도시 공간이 자본주의적 논리에 의해 어떻게 재편되고 공동체적 자산이 사유화(Enclosure)되는지 분석함.",
+          "핵심 분석 및 이론적 발견: 인도 델리의 사례를 통해 공동체 자본주의가 도시의 물리적 구조와 사회적 관계를 어떻게 파편화하며 새로운 배제 기제를 만드는지 실증적으로 규명함.",
+          "트윈 연구 시사점: 도시 커먼즈를 위협하는 자본의 포섭 전략을 식별하고, 이에 맞선 자치적 공간 관리 및 점유의 중요성을 일깨움."
+        ],
+        "keywords": [
+          "#도시전환",
+          "#공동체자본주의",
+          "#사유화비판"
+        ]
+      },
+      {
+        "id": "https://doi.org/10.1086/741609",
+        "title_kr": "무슬림 여성과 교차성 정의: 차이를 통한 탈식민적 연대의 재구성",
+        "original_title": "Muslim Women and Intersectional Justice: Decolonial Solidarity",
+        "source": "Signs: Journal of Women in Culture and Society",
+        "authors": "Shirin Assa",
+        "published": "2026-09-01",
+        "url": "https://doi.org/10.1086/741609",
+        "category": "커먼즈·공유재",
+        "relevance_score": 8.5,
+        "summary_points": [
+          "연구 배경 및 문제의식: 서구 중심적 페미니즘이 간과해온 무슬림 여성의 주체성을 교차성 정의의 관점에서 재조명하고 연대의 새로운 가능성을 모색함.",
+          "핵심 분석 및 이론적 발견: 베일(Veil)을 둘러싼 다층적 배제 기제를 분석하며, 동질성이 아닌 '차이'를 기반으로 한 집단적 행동주의와 탈식민적 연대 모델을 제안함.",
+          "트윈 연구 시사점: 돌봄 커먼즈 내에서 다양한 문화적 배경을 가진 1인 가구들이 서로의 고유성을 훼손하지 않으면서 호혜적 안전망을 구축하는 방법론을 시사함."
+        ],
+        "keywords": [
+          "#교차성",
+          "#탈식민주의",
+          "#연대"
         ]
       }
     ]
