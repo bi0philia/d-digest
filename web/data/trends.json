@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-17 11:04",
-  "total_digests": 93,
-  "total_papers_analyzed": 745,
+  "updated_at": "2026-12-18 00:31",
+  "total_digests": 94,
+  "total_papers_analyzed": 753,
   "total_gurus": 39,
   "total_periodicals": 50,
   "total_tracked_keywords": 20,
   "category_distribution": [
     {
       "category": "농생태·식량주권",
-      "count": 248
+      "count": 255
     },
     {
       "category": "커먼즈·공유재",
-      "count": 201
+      "count": 202
     },
     {
       "category": "공간사회·도시커먼즈",
@@ -113,8 +113,8 @@
       "count": 8
     },
     {
-      "keyword": "#시빅테크",
-      "count": 4
+      "keyword": "#에코페미니즘",
+      "count": 5
     }
   ],
   "timeline_series": [

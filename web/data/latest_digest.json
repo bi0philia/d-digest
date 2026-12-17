@@ -1,185 +1,185 @@
 {
-  "id": "digest-20261217-morning",
-  "date": "2026-12-17",
+  "id": "digest-20261218-morning",
+  "date": "2026-12-18",
   "edition": "morning",
   "edition_label": "오전",
-  "timestamp": "2026-12-17 11:04",
+  "timestamp": "2026-12-18 00:31",
   "daily_summary": {
-    "theme": "생태적 파국 시대의 비시장적 커머닝(Commoning) 프로토콜과 다종적·기술사회적 호혜성 구축",
-    "overview": "오늘 수집된 연구들은 자본주의적 추출주의와 국가중심적 행정 메커니즘을 넘어, 지역적 메티스(Mētis)와 자율적 커먼즈 기반의 사회기술적 대안을 탐구합니다. 자립적 1인 가구의 취약성을 해소하는 비침해적 공공 안전망 구축, 토착 주권 기반의 농생태적 식량 네트워크, 그리고 비인간 물질 주체와의 정치적·미학적 얽힘을 다루는 논의들이 관통하고 있습니다. 이는 시장 논리에 귀속되지 않는 호혜적 돌봄 인프라와 탈중앙화된 공동체 자치 관리를 위한 학술적·실천적 초석을 제공합니다.",
+    "theme": "신체-영토의 물질적 얽힘과 비시장적 돌봄 커먼즈를 통한 인류세적 위기 재구성",
+    "overview": "오늘의 연구 지형은 자본주의적 상품화에 포섭된 생태적 가치를 재탈환하고, 인간과 비인간 동물의 경계 및 신체와 영토의 상호 침투성을 탐구하는 데 집중합니다. 특히 1인 가구의 고립을 넘어선 비시장적 상호부조 체계와 다종적 공존을 위한 미학적 실천이 핵심적인 화두로 부상했습니다.",
     "key_takeaways": [
-      "1. 추출적 연구 양식을 탈피한 자치적 커뮤니티 인큐베이션은 대학-지역사회 간 균형을 재설정하고 비시장적 공공 인프라를 자생적으로 구축하는 실천적 방법론을 제시한다.",
-      "2. 토착 생태 지식과 결합된 식량 주권 프로토콜은 자본의 선형적 가치 평가체계를 해체하고, 진화적 시간성과 생물학적 재생성을 경제 논리의 우위에 배치한다.",
-      "3. 인류세의 마스큘리니티 및 인간중심적 개발 담론에 대한 비판적 재읽기는 비인간 물질 및 숲의 서사 구조와의 기호-물질적 얽힘을 복원하는 데 기여한다."
+      "1. 전통적 검소함과 지역적 메티스(Mētis)가 시장 가치로 포섭되는 과정을 비판하고, 이를 자치적 커먼즈로 복원하기 위한 전략적 향수의 필요성 제기",
+      "2. 분노와 자구책(Self-defense)을 단순한 감정적 반응이 아닌, 위기 상황에서 사회적 안전망을 구축하는 정치적 연대의 동력으로 재해석",
+      "3. 인류세의 보이지 않는 위협(오염, 생물다양성 감소)을 감각화하는 예술적 실천을 통해 시빅 HCI 및 공공 디자인의 새로운 감각적 지평 확장"
     ]
   },
   "items": [
     {
-      "id": "https://doi.org/10.5281/zenodo.25210429",
-      "title_kr": "타탕카: 진화적 시간의 주권 — 토착 식량 주권, 화폐적 유인 구조, 그리고 재생 가능한 미래의 기하학",
-      "original_title": "TATANKA: The Sovereignty of Evolutionary Time — Indigenous Food Sovereignty, Monetary Incentives, and the Geometry of Viable Futures",
-      "source": "Zenodo (CERN European Organization for Nuclear Research)",
-      "authors": "Josh McClary",
-      "published": "2026-12-14",
-      "url": "https://doi.org/10.5281/zenodo.25210429",
+      "id": "https://doi.org/10.5840/enviroethics2026483121",
+      "title_kr": "낸시 투아나의 인종적 기후와 생태적 무관심: 교차성 에코페미니즘 분석",
+      "original_title": "Nancy Tuana, Racial Climates, Ecological Indifference: An Ecointersectional Analysis",
+      "source": "Environmental Ethics",
+      "authors": "Kirstin Waldkoenig",
+      "published": "2026-01-01",
+      "url": "https://doi.org/10.5840/enviroethics2026483121",
       "category": "농생태·식량주권",
-      "relevance_score": 9.8,
-      "summary_points": [
-        "연구 배경 및 문제의식: 자본주의적 화폐 체계가 생명계의 재생성 속도를 압도하며 토착적 농생태계와 식량 주권을 해체하는 구조적 폭력을 정밀하게 분석합니다.",
-        "핵심 분석 및 이론적 발견: '생명 정보 시스템 다이내믹스' 수학적 프레임워크를 적용하여 화폐적 인센티브 제도가 생물학적 다종 복원력과 맺는 비선형적 갈등 메커니즘을 규명하고, 토착민의 진화적 시간성을 경제적 가치 평가의 상위 규범으로 제시합니다.",
-        "트윈 연구 시사점: 자본주의적 사유화(Enclosure)에 맞서는 종자 커먼즈 및 비시장적 물자 교환 프로토콜 설계에 이론적·수리적 기초를 제공합니다."
-      ],
-      "keywords": [
-        "#토착식량주권",
-        "#농생태커먼즈",
-        "#비시장적재생성"
-      ]
-    },
-    {
-      "id": "https://doi.org/10.5130/j7kfqw70",
-      "title_kr": "공동체 혁신 인큐베이터: 주민 주도형 지속가능한 변화를 위한 리서치-실천 프레임워크",
-      "original_title": "The Community Innovation Incubator: A Framework for Community-Driven and Sustainable Change",
-      "source": "Gateways International Journal of Community Research and Engagement",
-      "authors": "Kendra Jason, Toye Watson, Nadia Anderson",
-      "published": "2026-12-14",
-      "url": "https://doi.org/10.5130/j7kfqw70",
-      "category": "시빅HCI·UXR",
       "relevance_score": 9.5,
       "summary_points": [
-        "연구 배경 및 문제의식: 기존 대학 중심 연구가 지역사회의 지식을 일방적으로 추출하고 커뮤니티의 자율성을 훼손하는 학술적 패권주의 및 위계적 권력 구조를 비판합니다.",
-        "핵심 분석 및 이론적 발견: 지역 주민이 직접 연구 기획 및 인프라 구축의 주체로 참여하는 커뮤니티 인큐베이션 모델을 제안하여 실천적 현장 지식(Mētis)이 공공 정책으로 변용되는 participatory 메커니즘을 입증합니다.",
-        "트윈 연구 시사점: 고립 1인 가구 및 재난 취약계층의 상호부조망을 비침해적·참여적 디자인으로 구축하기 위한 시빅 UXR 방법론으로 확장 가능합니다."
+        "연구 배경 및 문제의식: 기후 위기가 인종, 젠더, 계급에 따라 차별적으로 작동하는 '인종적 기후' 개념을 통해 생태적 무관심의 정치적 기원을 탐구함.",
+        "핵심 분석 및 이론적 발견: 특정 집단이 재난에 더 취약해지는 구조적 배경에는 가부장제-자본주의 복합체가 설계한 '의도적 무지'와 '생태적 소외'가 자리 잡고 있음을 논증함.",
+        "트윈 연구 시사점: 재난 취약계층 및 고립 1인 가구를 위한 공공 안전망 설계 시, 기술적 효율성보다 사회적 교차성을 고려한 돌봄 커먼즈의 배치가 우선되어야 함을 시사함."
       ],
       "keywords": [
-        "#참여디자인",
-        "#지역메티스",
-        "#시빅인프라"
+        "#교차성",
+        "#에코페미니즘",
+        "#기후정의"
       ]
     },
     {
-      "id": "https://doi.org/10.5840/enviroethics2026618117",
-      "title_kr": "정당성과 정의: 경합하는 환경주의 비전들의 사법적·철학적 판가름",
-      "original_title": "Legitimacy and Justice: Adjudicating Competing Environmentalist Visions",
+      "id": "https://doi.org/10.5965/19847246272026e0114",
+      "title_kr": "영혼, 대지, 움직임의 신체: 신체와 영토, 예술행동주의에 관한 사회학적 유람",
+      "original_title": "Corpo de alma, corpo de terra, corpo de movimento: deambulações sociológicas acerca do corpo, da arte e do artivismo",
+      "source": "PerCursos",
+      "authors": "Paula Gomes Guerra",
+      "published": "2026-12-10",
+      "url": "https://doi.org/10.5965/19847246272026e0114",
+      "category": "농생태·식량주권",
+      "relevance_score": 9.3,
+      "summary_points": [
+        "연구 배경 및 문제의식: 브라질 예술가 루시아나 마뇨의 퍼포먼스를 통해 신체가 어떻게 영토의 생태적 기억을 체현하고 정치적 목소리를 내는지 사회학적으로 분석함.",
+        "핵심 분석 및 이론적 발견: 신체를 고립된 개인이 아닌 대지와 연결된 유기적 매개체로 파악하며, 예술 행동주의가 파괴된 장소의 정체성을 복원하는 '장소 만들기(Placemaking)'의 핵심임을 규명함.",
+        "트윈 연구 시사점: 1인 가구의 주거 공간을 단순한 사적 영역이 아닌, 지역 생태계와 연결된 '분자적 여성-되기'의 장소이자 커먼즈의 최소 단위로 재설정할 수 있는 미학적 근거를 제공함."
+      ],
+      "keywords": [
+        "#예술행동주의",
+        "#신체정치",
+        "#장소만들기"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.5840/enviroethics2026618116",
+      "title_kr": "환경 윤리의 계보학에 관하여: 자연의 전도와 지배 담론의 비판적 고찰",
+      "original_title": "On the Genealogy of Environmental Ethics",
       "source": "Environmental Ethics",
-      "authors": "Manuel Rodeiro",
+      "authors": "Eli I. Lichtenstein",
       "published": "2026-01-01",
-      "url": "https://doi.org/10.5840/enviroethics2026618117",
-      "category": "커먼즈·공유재",
+      "url": "https://doi.org/10.5840/enviroethics2026618116",
+      "category": "농생태·식량주권",
       "relevance_score": 9.2,
       "summary_points": [
-        "연구 배경 및 문제의식: 기후 위기 국면에서 제시되는 다양한 기술적·정치적 환경 담론들이 자유주의 사회의 정치적 정당성과 분배적 정의 개념 사이에서 일으키는 충돌을 탐구합니다.",
-        "핵심 분석 및 이론적 발견: 환경 거버넌스 내에서 '정의(Justice)'와 '정당성(Legitimacy)'을 구별하는 정치철학적 규범 기준을 확립하고, 자원 통제권을 둘러싼 다중 주체 간 갈등을 중재하는 법·제도적 논리를 체계화합니다.",
-        "트윈 연구 시사점: 오스트롬의 자치 관리론을 현대 생태 위기 거버넌스에 적용할 때 필수적인 제도적 정당성 확보 조건과 자율적 자치 규약의 정립 방안을 제공합니다."
+        "연구 배경 및 문제의식: 니체의 계보학적 방법론을 빌려, 근대 환경주의가 '야생'을 보호 대상으로 재규정하면서도 동시에 인간의 지배력을 강화해온 역설적 구조를 비판함.",
+        "핵심 분석 및 이론적 발견: 환경 윤리가 도덕적 당위성에 매몰되어 물질적 실재로서의 자연과 인간의 얽힘을 간과하고, 오히려 새로운 형태의 생태적 통치성을 정당화하고 있음을 지적함.",
+        "트윈 연구 시사점: 대지 윤리를 기술 시스템에 도입할 때, 인간 중심적 보호 담론을 넘어 물질-기호적 얽힘을 인정하는 신유물론적 설계 원칙의 필요성을 강조함."
       ],
       "keywords": [
-        "#환경거버넌스",
-        "#정치적정당성",
-        "#자치관리론"
+        "#환경윤리",
+        "#계보학",
+        "#신유물론"
       ]
     },
     {
-      "id": "https://doi.org/10.71086/iajss/v13i4/iajss1324",
-      "title_kr": "디지털 전환을 통한 기후 복원력 증진과 스마트 커뮤니티 거버넌스 구축",
-      "original_title": "Climate Resilience and Smart Community Governance Through Digital Transformation",
-      "source": "International Academic Journal of Social Sciences",
-      "authors": "Roohee Khan, Ashu Nayak",
-      "published": "2026-12-31",
-      "url": "https://doi.org/10.71086/iajss/v13i4/iajss1324",
-      "category": "재난안전·공공인프라",
+      "id": "https://doi.org/10.31261/zoophilologica.2027.19.02",
+      "title_kr": "살과 흔적의 교차: 에키드나, 한계, 그리고 인류학적 기계",
+      "original_title": "Intersection of Flesh and Trace: Echidna, Limit, and the Anthropological Machine",
+      "source": "Zoophilologica",
+      "authors": "Gerson Augusto Alfonso Sánchez",
+      "published": "2026-12-15",
+      "url": "https://doi.org/10.31261/zoophilologica.2027.19.02",
+      "category": "농생태·식량주권",
       "relevance_score": 9.0,
       "summary_points": [
-        "연구 배경 및 문제의식: 기후 재난의 불확실성이 증대하는 상황에서 중앙집권적 재난 관리가 가진 한계를 극복하기 위한 데이터 기반 시빅 기술의 필요성을 제기합니다.",
-        "핵심 분석 및 이론적 발견: 데이터 기반 의사결정 체계와 지능형 공유 인프라, 그리고 주민 참여형 거버넌스가 결합하여 기후 위협에 대한 국소적 대응 속도와 조직적 연대성을 극대화하는 메커니즘을 분석합니다.",
-        "트윈 연구 시사점: 기후 위기시 자립적 1인 가구의 생존을 담보하는 비침해적 공공 안전 네트워크 및 자치적 돌봄 커먼즈 디지털 프로토콜 구상에 기여합니다."
+        "연구 배경 및 문제의식: 인간과 동물의 경계를 설정하는 '인류학적 기계'의 작동 방식을 메를로-퐁티의 '살'과 데리다의 '흔적' 개념을 통해 해체함.",
+        "핵심 분석 및 이론적 발견: 인간과 비인간의 경계는 고정된 것이 아니라 기술적-문법적 조작에 의해 분배되는 것이며, 두 존재는 감각적 취약성을 공유하는 얽힌 존재임을 주장함.",
+        "트윈 연구 시사점: 비인간 동물의 주체성을 인정하는 퀴어 생태학적 관점을 공공 디자인에 도입하여, 다종 서식처로서의 도시 커먼즈를 재구상하는 이론적 토대를 제공함."
       ],
       "keywords": [
-        "#시빅HCI",
-        "#재난안전망",
-        "#디지털커먼즈"
+        "#인류학적기계",
+        "#신유물론",
+        "#다종공존"
       ]
     },
     {
-      "id": "https://doi.org/10.1177/03063127261442991",
-      "title_kr": "돈-노동: 관계적 사회경제학으로서의 과학 연구비 수주와 관리 실천",
-      "original_title": "Money-Work: Science Funding as Relational Socioeconomics",
-      "source": "Social Studies of Science (SSS)",
-      "authors": "Janet Vertesi, David Reinecke",
-      "published": "2026-05-25",
-      "url": "https://doi.org/10.1177/03063127261442991",
-      "category": "과학기술학·STS",
+      "id": "https://doi.org/10.1086/741608",
+      "title_kr": "불온한 감정과 창발적 연대: 터키 여성 운동의 분노와 자구책을 중심으로",
+      "original_title": "Dissident Emotions, Emergent Solidarities: Women’s Activism Around Anger and Self-Defense in Turkey",
+      "source": "Signs: Journal of Women in Culture and Society",
+      "authors": "Nisa Göksel",
+      "published": "2026-09-01",
+      "url": "https://doi.org/10.1086/741608",
+      "category": "커먼즈·공유재",
+      "relevance_score": 8.9,
+      "summary_points": [
+        "연구 배경 및 문제의식: 국가 폭력과 젠더 폭력이 심화되는 상황에서 여성들이 표출하는 '분노'가 어떻게 새로운 정치적 주체성과 연대의 토대가 되는지 분석함.",
+        "핵심 분석 및 이론적 발견: 자구책(Self-defense)을 단순한 물리적 방어를 넘어, 서로의 취약성을 돌보는 호혜적 네트워크이자 비시장적 안전 인프라로 재정의함.",
+        "트윈 연구 시사점: 1인 가구의 고립을 방지하기 위한 시빅 HCI 설계에서, 사용자 간의 정동적 연결과 자치적 상호부조를 촉진하는 '정동적 커머닝' 인터페이스의 가능성을 제시함."
+      ],
+      "keywords": [
+        "#정동정치",
+        "#자구책",
+        "#돌봄연대"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.1007/s10460-026-11017-x",
+      "title_kr": "트란실바니아 남부 식경관의 부흥주의: 민족-생태적 향수와 검소함의 상품화",
+      "original_title": "Revivalism in the Southern Transylvanian foodscape: ethno-ecological nostalgia and the commodification of frugality",
+      "source": "Agriculture and Human Values",
+      "authors": "Monica Stroe",
+      "published": "2026-12-16",
+      "url": "https://doi.org/10.1007/s10460-026-11017-x",
+      "category": "농생태·식량주권",
       "relevance_score": 8.8,
       "summary_points": [
-        "연구 배경 및 문제의식: 실험실 정밀 분석 위주의 과학기술학(STS) 연구가 은폐해 온 연구자들의 '연구비 획득, 관리, 배분' 활동을 핵심적 기술사회적 노동으로 재조명합니다.",
-        "핵심 분석 및 이론적 발견: 과학 연구비 확충 및 자금 운용 행위를 단순한 자원 조달을 넘어 연구 네트워크의 정치경제적 관계성을 재편하고 과학적 지식 생산의 방향성을 결정짓는 '관계적 사회경제학'으로 해석합니다.",
-        "트윈 연구 시사점: 자본주의적 연구비 지원 구조가 특정 비판 연구를 배제하는 방식을 분석하고, 자율적 대안 연구를 위한 독립적 연구 자금 커머닝 모델을 구상하는 데 시사점을 줍니다."
+        "연구 배경 및 문제의식: 동유럽의 전통적 농생태적 실천이 현대 자본주의 시장에서 '검소함'이라는 기표로 상품화되는 과정과 그 이면의 생태적 향수를 분석함.",
+        "핵심 분석 및 이론적 발견: 지역 공동체의 자립적 지식인 메티스가 외부 자본에 의해 '진정성' 있는 소비재로 변질되는 과정을 추적하며, 이 과정에서 발생하는 커먼즈의 인클로저 현상을 규명함.",
+        "트윈 연구 시사점: 비시장적 공유 인프라를 설계할 때, 지역의 전통적 생활 양식이 시장에 포섭되지 않고 자치적인 커먼즈 프로토콜로 유지될 수 있는 방어적 기제 마련의 중요성을 시사함."
       ],
       "keywords": [
-        "#과학기술학",
-        "#관계적사회경제",
-        "#연구정치경제"
+        "#농생태학",
+        "#메티스",
+        "#식량주권"
       ]
     },
     {
-      "id": "https://doi.org/10.1111/anti.70235",
-      "title_kr": "카라치와 신드: 공간적 주장, 민중적 상상력, 그리고 지속적 호혜성의 장소정치학",
-      "original_title": "Karachi in/and Sindh: Articulations, Disarticulations and the Eternal Reciprocity of Tears",
-      "source": "Antipode: A Radical Journal of Geography",
-      "authors": "Ayyaz Mallick",
-      "published": "2026-11-01",
-      "url": "https://doi.org/10.1111/anti.70235",
-      "category": "공간사회·도시커먼즈",
+      "id": "https://doi.org/10.18623/rvd.v23.20.100",
+      "title_kr": "대지와 비판적 시선의 시학: 세하두 지역주의와 에코페미니즘적 저항 서사",
+      "original_title": "A POÉTICA DO CHÃO E DO OLHAR CRÍTICO: REGIONALISMO, ECOFEMINISMO E A NARRATIVA DA RESISTÊNCIA DO CERRADO EM CORA CORALINA E ALBERTINA VICENTINI",
+      "source": "Veredas do Direito Direito Ambiental e Desenvolvimento Sustentável",
+      "authors": "Janes Socorro da Luz, Maria Idelma Vieira D’Abadia, Leiliane Rodrigues da Silva Emoto",
+      "published": "2026-12-15",
+      "url": "https://doi.org/10.18623/rvd.v23.20.100",
+      "category": "농생태·식량주권",
       "relevance_score": 8.7,
       "summary_points": [
-        "연구 배경 및 문제의식: 거대 도시와 원 종주 지역 간의 복잡한 정치·공간적 갈등 구조를 그람시적 관점에서 해석하여 탈식민주의 도시의 배제적 정체성 정치를 비판합니다.",
-        "핵심 분석 및 이론적 발견: 도시와 농촌, 거대 메트로폴리스와 배후지 간의 공간적 주장들이 분열과 재결합을 거치며 민중적 공간 상상력을 형성하고 자율적 연대를 창출해 내는 역동적 과정을 입증합니다.",
-        "트윈 연구 시사점: 도시 사유화 및 젠트리피케이션에 저항하는 도시 커먼즈의 공간적 자율성과 지역적 연대망 형성을 위한 계급·공간 이론을 제공합니다."
+        "연구 배경 및 문제의식: 브라질 세하두 지역의 생태적 파괴와 여성에 대한 폭력이 동일한 착취 논리(자원화)에 기반하고 있음을 에코페미니즘 시각에서 고찰함.",
+        "핵심 분석 및 이론적 발견: '신체-영토(Body-Territory)' 개념을 통해 대지의 훼손이 곧 공동체 구성원의 신체적·정신적 위기로 직결됨을 문학적 서사와 예술적 저항으로 풀어냄.",
+        "트윈 연구 시사점: 토지 개간 미술의 관점에서 오염된 대지를 치유하는 행위가 곧 공동체의 돌봄 역량을 회복하는 커머닝 실천임을 강조하며, 예술과 생태 복원의 결합 모델을 제시함."
       ],
       "keywords": [
-        "#도시커먼즈",
-        "#장소정치학",
-        "#자율적연대"
-      ]
-    },
-    {
-      "id": "https://doi.org/10.4312/an.59.1-2.51-65",
-      "title_kr": "해양의 남성성: 도거랜드 서사에 나타난 환경적 노출과 생태적 취약성",
-      "original_title": "Masculinity at Sea: Environmental Exposure and Vulnerability in Doggerland",
-      "source": "Acta Neophilologica",
-      "authors": "Selçuk ŞENTÜRK, Nurgül Gürsoy",
-      "published": "2026-12-14",
-      "url": "https://doi.org/10.4312/an.59.1-2.51-65",
-      "category": "농생태·식량주권",
-      "relevance_score": 8.5,
-      "summary_points": [
-        "연구 배경 및 문제의식: 소설 <도거랜드>에 등장하는 해상 풍력발전 시설의 폐허를 배경으로, 기술적·경제적 유효기한이 지난 문명의 잔해 속에서 재현되는 도구적 남성성을 비판합니다.",
-        "핵심 분석 및 이론적 발견: 격리된 해양 환경에서 전개되는 남성 주체의 해체 과정을 통해, 자연을 정복 대상으로 삼아온 정복적 남성성(Masculinity)의 자멸적 성격과 물질적 취약성을 텍스트 분석으로 밝혀냅니다.",
-        "트윈 연구 시사점: 가부장제-자본주의 복합체가 해양 및 자연 환경에 가하는 추출주의적 정복 담론을 탈피하고, 취약성에 기반한 비판적 에코페미니즘 미학을 구성하는 토대를 제공합니다."
-      ],
-      "keywords": [
+        "#신체영토",
         "#에코페미니즘",
-        "#마스큘리니티비판",
-        "#생태적취약성"
+        "#저항미학"
       ]
     },
     {
-      "id": "https://doi.org/10.3390/h15120195",
-      "title_kr": "인류세 수목 서사 건축 읽기: 오버스토리, 바크스킨스, 그린우드를 중심으로",
-      "original_title": "Reading Arboreal Narrative Architecture in The Overstory, Barkskins, and Greenwood in the Anthropocene",
-      "source": "Humanities",
-      "authors": "Jintu Hazarika, Swati Kiran",
-      "published": "2026-12-10",
-      "url": "https://doi.org/10.3390/h15120195",
+      "id": "https://doi.org/10.59236/ijea27n48",
+      "title_kr": "보이지 않는 것의 가시화: 인류세의 교육적 도구로서 예술과 미학적 서사",
+      "original_title": "Unveiling the Unseen: Art and Aesthetic Narratives as Educational Tools in the Anthropocene",
+      "source": "International journal of education and the arts",
+      "authors": "Alicia Macías Recio",
+      "published": "2026-12-15",
+      "url": "https://doi.org/10.59236/ijea27n48",
       "category": "농생태·식량주권",
-      "relevance_score": 8.4,
+      "relevance_score": 8.6,
       "summary_points": [
-        "연구 배경 및 문제의식: 인간 중심의 지질학적 변형 시대인 인류세에 대응하여 수목(Arboreal)의 시간성과 거대한 생태망을 문학적 서사 구조로 변용하는 시도를 분석합니다.",
-        "핵심 분석 및 이론적 발견: 리차드 파워스 등의 문학작품 속에 나타난 '수목 서사 건축'이 인간 중심적 사건 전개 방식을 어떻게 해체하고, 비인간 수목 주체들의 다종적 얽힘과 시공간적 연대감을 창출하는지 규명합니다.",
-        "트윈 연구 시사점: 인간 이외의 비인간 존재(나무, 숲, 생태계)에게 행위성을 부여하는 신유물론적 미학 및 다종 서식처 복원을 위한 예술 행동주의에 theoretical 힌트를 제공합니다."
+        "연구 배경 및 문제의식: 대기 오염이나 생물다양성 감소처럼 즉각적으로 감각되지 않는 인류세의 위협들을 예술적 서사를 통해 어떻게 공론화할 것인가를 탐구함.",
+        "핵심 분석 및 이론적 발견: 미학적 사각지대를 직시하게 만드는 예술적 실천이 시민들의 생태적 인지 능력을 확장하고, 행동주의적 참여를 이끌어내는 교육적 기제로 작동함을 분석함.",
+        "트윈 연구 시사점: 시빅 HCI 분야에서 환경 데이터를 시각화할 때, 단순한 정보 전달을 넘어 사용자의 감각적 공감을 이끌어내는 '비침해적 공공 알림' 시스템 설계에 영감을 줌."
       ],
       "keywords": [
-        "#신유물론",
-        "#비인간행위성",
-        "#인류세미학"
+        "#인류세",
+        "#미학적서사",
+        "#가시화"
       ]
     }
   ]
