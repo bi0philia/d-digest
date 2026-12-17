@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 04:15",
+  "updated_at": "2026-12-17 11:04",
   "total_digests": 93,
   "total_papers_analyzed": 745,
   "total_gurus": 39,
@@ -12,11 +12,11 @@
     },
     {
       "category": "커먼즈·공유재",
-      "count": 200
+      "count": 201
     },
     {
       "category": "공간사회·도시커먼즈",
-      "count": 94
+      "count": 93
     },
     {
       "category": "재난안전·공공인프라",
@@ -28,11 +28,11 @@
     },
     {
       "category": "시빅HCI·UXR",
-      "count": 39
+      "count": 40
     },
     {
       "category": "돌봄·상호부조",
-      "count": 9
+      "count": 8
     }
   ],
   "top_keywords": [
@@ -86,7 +86,7 @@
     },
     {
       "keyword": "#시빅HCI",
-      "count": 40
+      "count": 41
     },
     {
       "keyword": "#다종공생",
@@ -94,7 +94,7 @@
     },
     {
       "keyword": "#참여디자인",
-      "count": 12
+      "count": 13
     },
     {
       "keyword": "#알고리즘정의",
@@ -113,8 +113,8 @@
       "count": 8
     },
     {
-      "keyword": "#토지개간미술",
-      "count": 5
+      "keyword": "#시빅테크",
+      "count": 4
     }
   ],
   "timeline_series": [
