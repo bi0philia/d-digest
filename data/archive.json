@@ -1,5 +1,191 @@
 [
   {
+    "id": "digest-20261219-morning",
+    "date": "2026-12-19",
+    "edition": "morning",
+    "edition_label": "오전",
+    "timestamp": "2026-12-19 00:32",
+    "daily_summary": {
+      "theme": "물질-기호적 얽힘 속에서 재구성되는 돌봄의 정치학과 다층적 커머닝의 실천",
+      "overview": "오늘의 연구 지형은 기후 위기와 기술 가속화 시대에 파편화된 개인과 생태계를 연결하는 '관계적 복원력'에 주목합니다. 특히 인공지능의 연령 차별적 설계부터 기후 재난 속 젠더화된 돌봄 노동, 그리고 대지와 신체를 일치시키는 예술적 실천에 이르기까지, 자본주의적 포획에 맞서는 비시장적 공공 인프라와 자치적 지혜(Mētis)의 가능성을 탐색합니다.",
+      "key_takeaways": [
+        "1. 돌봄은 단순한 가사 노동을 넘어 기후 재난과 구조적 폭력에 저항하는 정치적 커머닝(Commoning)의 핵심 동력으로 작용한다.",
+        "2. 인공지능 및 공공 정책 설계 시 연령과 스케일의 편향성을 극복하기 위해서는 지역적 실천 지식과 비침해적 안전망의 결합이 필수적이다.",
+        "3. 신유물론적 관점에서 신체와 토지는 분리 불가능한 연속체이며, 예술은 인류세의 보이지 않는 오염과 고통을 가시화하는 치유의 매개체가 된다."
+      ]
+    },
+    "items": [
+      {
+        "id": "https://doi.org/10.1177/20539517261516573",
+        "title_kr": "장기 돌봄 체계 내 인공지능과 연령 차별: 고령자의 데이터화와 돌봄의 기술적 재구성",
+        "original_title": "Artificial intelligence, ageism, and user representations in long-term care: Datafication and carefication of older people",
+        "source": "Big Data & Society",
+        "authors": "Bárbara Barbosa Neves, Alexandra Sanders, Geoffrey Mead",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1177/20539517261516573",
+        "category": "과학기술학·STS",
+        "relevance_score": 9.8,
+        "summary_points": [
+          "연구 배경 및 문제의식: 인공지능 기술이 고령화 사회의 대안으로 부상하고 있으나, 그 설계 과정에서 노년에 대한 고정관념과 연령 차별적 편향이 데이터화되는 기제를 비판적으로 추적함.",
+          "핵심 분석 및 이론적 발견: 고령자를 수동적인 돌봄의 대상으로만 규정하는 '돌봄화(Carefication)' 현상을 지적하며, AI 알고리즘이 노년의 삶을 단편적인 데이터로 환원하는 방식을 분석함.",
+          "트윈 연구 시사점: 고립된 1인 가구 고령자를 위한 비침해적 공공 안전망 설계 시, 기술적 감시가 아닌 주체성을 보존하는 시빅 HCI 가이드라인 수립에 중요한 이론적 근거를 제공함."
+        ],
+        "keywords": [
+          "#연령차별",
+          "#데이터화",
+          "#시빅HCI"
+        ]
+      },
+      {
+        "id": "https://doi.org/10.1086/741608",
+        "title_kr": "저항적 감정과 창발적 연대: 터키 여성 운동의 분노와 자구 행위의 정치학",
+        "original_title": "Dissident Emotions, Emergent Solidarities: Women’s Activism Around Anger and Self-Defense in Turkey",
+        "source": "Signs: Journal of Women in Culture and Society",
+        "authors": "Nisa Göksel",
+        "published": "2026-09-01",
+        "url": "https://doi.org/10.1086/741608",
+        "category": "돌봄·상호부조",
+        "relevance_score": 9.5,
+        "summary_points": [
+          "연구 배경 및 문제의식: 국가 폭력과 가부장적 시스템의 심화 속에서 여성들이 느끼는 '분노'가 어떻게 파괴적 감정을 넘어 정치적 연대의 동력으로 전환되는지 고찰함.",
+          "핵심 분석 및 이론적 발견: 여성들의 자구(Self-defense) 실천을 단순한 물리적 방어를 넘어 서로의 삶을 돌보고 지키는 '호혜적 돌봄 커먼즈'의 형성 과정으로 재해석함.",
+          "트윈 연구 시사점: 재난 및 위기 상황에서 국가 인프라의 공백을 메우는 자생적 상호부조 네트워크와 감정적 커머닝의 메커니즘을 이해하는 데 기여함."
+        ],
+        "keywords": [
+          "#정치적감정",
+          "#자구실천",
+          "#돌봄연대"
+        ]
+      },
+      {
+        "id": "https://doi.org/10.1177/08861099261517228",
+        "title_kr": "에코페미니즘과 기후 정의: 사회복지 실천 내 젠더화된 권력 구조와 불평등한 돌봄 부담",
+        "original_title": "Ecofeminism and Climate Justice: Gendered Power and Unequal Burdens in Social Work",
+        "source": "Affilia",
+        "authors": "Osebe E. Kebaya",
+        "published": "2026-12-17",
+        "url": "https://doi.org/10.1177/08861099261517228",
+        "category": "농생태·식량주권",
+        "relevance_score": 9.2,
+        "summary_points": [
+          "연구 배경 및 문제의식: 기후 변화로 인한 주거 불안정과 재난 복구 과정에서 여성과 유색인종에게 가중되는 돌봄 노동의 불평등을 에코페미니즘 시각에서 분석함.",
+          "핵심 분석 및 이론적 발견: 가사 및 돌봄 노동의 사회화가 미비한 상태에서 기후 위기가 닥칠 때, 기존의 가부장적 자본주의 체제가 어떻게 취약 계층의 희생을 강요하는지 폭로함.",
+          "트윈 연구 시사점: 녹색사회복지 관점에서 비시장적 공유 인프라가 기후 회복력을 높이는 핵심 요소임을 강조하며, 돌봄의 가치를 재정의하는 정책적 프레임을 제시함."
+        ],
+        "keywords": [
+          "#기후정의",
+          "#돌봄노동",
+          "#에코페미니즘"
+        ]
+      },
+      {
+        "id": "https://doi.org/10.17613/amytq-ka311",
+        "title_kr": "인본주의적 다층 스케일 역학 정책 수립: 방법론적 토대, 실천적 지혜(Mētis) 및 진화적 궤적 복원",
+        "original_title": "Humanist Multi-Scale Dynamics Policymaking: Methodological Foundations, Practical Wisdom, and Evolutionary Trajectory Reconstruction",
+        "source": "Zenodo (CERN European Organization for Nuclear Research)",
+        "authors": "Wanhong HUANG",
+        "published": "2026-12-10",
+        "url": "https://zenodo.org/records/25056114",
+        "category": "공간사회·도시커먼즈",
+        "relevance_score": 9.0,
+        "summary_points": [
+          "연구 배경 및 문제의식: 현대 도시 거버넌스가 단일한 행정적 스케일에만 집중함으로써 지역의 고유한 생태적·문화적 역동성을 파괴하는 문제를 비판함.",
+          "핵심 분석 및 이론적 발견: 제임스 C. 스콧의 '메티스(Mētis)' 개념을 빌려, 상부하달식 정책이 놓치는 현장의 실천적 지식과 다층적 시간성을 통합하는 정책 모델을 제안함.",
+          "트윈 연구 시사점: 지역 커먼즈 관리에서 자치적 관리론과 현장 지식의 결합이 필수적임을 역설하며, 플랫폼 협동조합 등 자율적 조직의 운영 원리에 시사점을 줌."
+        ],
+        "keywords": [
+          "#메티스",
+          "#다층거버넌스",
+          "#실천적지혜"
+        ]
+      },
+      {
+        "id": "https://doi.org/10.5965/19847246272026e0114",
+        "title_kr": "영혼, 대지, 움직임의 신체: 브라질 아티비즘 예술가 루시아나 마뇨의 신체-영토 미학",
+        "original_title": "Corpo de alma, corpo de terra, corpo de movimento: deambulações sociológicas acerca do corpo, da arte e do artivismo",
+        "source": "PerCursos",
+        "authors": "Paula Gomes Guerra",
+        "published": "2026-12-10",
+        "url": "https://doi.org/10.5965/19847246272026e0114",
+        "category": "농생태·식량주권",
+        "relevance_score": 8.8,
+        "summary_points": [
+          "연구 배경 및 문제의식: 브라질 예술가 루시아나 마뇨의 퍼포먼스를 통해 신체와 환경, 영토가 어떻게 상호 침투하며 저항의 서사를 구축하는지 탐구함.",
+          "핵심 분석 및 이론적 발견: 신체를 단순한 물리적 실체가 아닌 대지의 연장선으로 파악하는 에코페미니즘적 시각을 바탕으로, 오염된 토지를 치유하는 예술적 실천을 분석함.",
+          "트윈 연구 시사점: 토지 개간 미술(Reclamation Art)의 현대적 변용을 보여주며, 다종 서식처 복원을 위한 예술적 개입이 공동체의 생태적 감수성을 어떻게 깨우는지 제시함."
+        ],
+        "keywords": [
+          "#아티비즘",
+          "#신체영토",
+          "#대지미학"
+        ]
+      },
+      {
+        "id": "https://doi.org/10.31178/ubr.16.2.4",
+        "title_kr": "유동적 자아와 물질의 분출: '나의 화산'에 나타난 비인간 관계성과 퀴어 생태학",
+        "original_title": "Fluid selves and personal eruptions: more-than-human relationality and queer ecology in John Elizabeth Stintzi’s My Volcano",
+        "source": "University of Bucharest Review Literary and Cultural Studies Series",
+        "authors": "Oksana Bohovyk, Andrii Bezrukov, Iryna KOLIIEVA",
+        "published": "2026-12-17",
+        "url": "https://doi.org/10.31178/ubr.16.2.4",
+        "category": "농생태·식량주권",
+        "relevance_score": 8.7,
+        "summary_points": [
+          "연구 배경 및 문제의식: 소설 '나의 화산'을 통해 도시 한복판에 나타난 초자연적 현상과 인간 신체의 변화를 퀴어 생태학 및 신유물론적 관점에서 분석함.",
+          "핵심 분석 및 이론적 발견: 인간 중심주의적 경계를 허무는 '물질-기호적 얽힘'을 강조하며, 트라우마와 생태 위기가 어떻게 비인간 존재와의 관계 속에서 재구성되는지 고찰함.",
+          "트윈 연구 시사점: 브라이도티의 유목적 주체 개념을 확장하여, 기후 위기 시대에 고립된 개인이 비인간 타자와 맺는 새로운 형태의 연대 가능성을 탐색함."
+        ],
+        "keywords": [
+          "#퀴어생태학",
+          "#신유물론",
+          "#비인간관계성"
+        ]
+      },
+      {
+        "id": "https://doi.org/10.59236/ijea27n48",
+        "title_kr": "보이지 않는 것의 가시화: 인류세의 교육적 도구로서의 예술과 미학적 서사",
+        "original_title": "Unveiling the Unseen: Art and Aesthetic Narratives as Educational Tools in the Anthropocene",
+        "source": "International journal of education and the arts",
+        "authors": "Alicia Macías Recio",
+        "published": "2026-12-15",
+        "url": "https://doi.org/10.59236/ijea27n48",
+        "category": "농생태·식량주권",
+        "relevance_score": 8.5,
+        "summary_points": [
+          "연구 배경 및 문제의식: 대기 오염이나 생물 다양성 감소처럼 감각하기 어려운 생태적 위기를 예술을 통해 어떻게 인지적 영역으로 끌어올릴 것인가를 질문함.",
+          "핵심 분석 및 이론적 발견: 인류세의 '미학적 사각지대'를 극복하기 위해 예술이 수행하는 감각의 재배치 역할을 강조하며, 보이지 않는 위협을 서사화하는 전략을 분석함.",
+          "트윈 연구 시사점: 데이터 커먼즈의 시각화 작업이나 공공 안전망의 사용자 경험(UX) 설계 시, 추상적인 위험을 구체적인 감각으로 전환하는 미학적 접근의 중요성을 시사함."
+        ],
+        "keywords": [
+          "#인류세예술",
+          "#미학적서사",
+          "#가시화"
+        ]
+      },
+      {
+        "id": "https://doi.org/10.1007/s10460-026-11017-x",
+        "title_kr": "남부 트란실바니아 식량 경관의 부흥주의: 민족-생태적 향수와 검소함의 상품화",
+        "original_title": "Revivalism in the Southern Transylvanian foodscape: ethno-ecological nostalgia and the commodification of frugality",
+        "source": "Agriculture and Human Values",
+        "authors": "Monica Stroe",
+        "published": "2026-12-16",
+        "url": "https://doi.org/10.1007/s10460-026-11017-x",
+        "category": "농생태·식량주권",
+        "relevance_score": 8.2,
+        "summary_points": [
+          "연구 배경 및 문제의식: 전통적인 농생태적 실천과 '검소함'이라는 가치가 현대 자본주의 시장에서 어떻게 향수의 대상으로 상품화되는지 비판적으로 검토함.",
+          "핵심 분석 및 이론적 발견: 지역의 토착적 지식과 종자 커먼즈가 외부 자본에 의해 포획되는 과정을 분석하며, 진정한 의미의 식량 주권 회복을 위한 조건을 탐색함.",
+          "트윈 연구 시사점: 토종 씨앗 지키기와 같은 지역 메티스(Mētis) 기반의 활동이 자본주의적 사유화(Enclosure)에 저항하며 자율성을 유지할 수 있는 전략을 모색함."
+        ],
+        "keywords": [
+          "#농생태학",
+          "#식량주권",
+          "#상품화비판"
+        ]
+      }
+    ]
+  },
+  {
     "id": "digest-20261218-morning",
     "date": "2026-12-18",
     "edition": "morning",
