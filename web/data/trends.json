@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-18 10:12",
-  "total_digests": 94,
-  "total_papers_analyzed": 753,
+  "updated_at": "2026-12-19 00:32",
+  "total_digests": 95,
+  "total_papers_analyzed": 761,
   "total_gurus": 39,
   "total_periodicals": 50,
   "total_tracked_keywords": 20,
   "category_distribution": [
     {
       "category": "농생태·식량주권",
-      "count": 249
+      "count": 254
     },
     {
       "category": "커먼즈·공유재",
@@ -16,11 +16,11 @@
     },
     {
       "category": "공간사회·도시커먼즈",
-      "count": 93
+      "count": 94
     },
     {
       "category": "과학기술학·STS",
-      "count": 83
+      "count": 84
     },
     {
       "category": "재난안전·공공인프라",
@@ -32,7 +32,7 @@
     },
     {
       "category": "돌봄·상호부조",
-      "count": 8
+      "count": 9
     }
   ],
   "top_keywords": [
@@ -86,7 +86,7 @@
     },
     {
       "keyword": "#시빅HCI",
-      "count": 42
+      "count": 43
     },
     {
       "keyword": "#다종공생",
