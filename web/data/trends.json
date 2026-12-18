@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 00:31",
+  "updated_at": "2026-12-18 10:12",
   "total_digests": 94,
   "total_papers_analyzed": 753,
   "total_gurus": 39,
@@ -8,27 +8,27 @@
   "category_distribution": [
     {
       "category": "농생태·식량주권",
-      "count": 255
+      "count": 249
     },
     {
       "category": "커먼즈·공유재",
-      "count": 202
+      "count": 201
     },
     {
       "category": "공간사회·도시커먼즈",
       "count": 93
     },
     {
+      "category": "과학기술학·STS",
+      "count": 83
+    },
+    {
       "category": "재난안전·공공인프라",
       "count": 78
     },
     {
-      "category": "과학기술학·STS",
-      "count": 77
-    },
-    {
       "category": "시빅HCI·UXR",
-      "count": 40
+      "count": 41
     },
     {
       "category": "돌봄·상호부조",
@@ -38,15 +38,15 @@
   "top_keywords": [
     {
       "keyword": "#동시대학술",
-      "count": 313
+      "count": 315
     },
     {
       "keyword": "#책임있는AI",
-      "count": 302
+      "count": 309
     },
     {
       "keyword": "#농생태",
-      "count": 238
+      "count": 239
     },
     {
       "keyword": "#커먼즈",
@@ -58,7 +58,7 @@
     },
     {
       "keyword": "#도시공간",
-      "count": 125
+      "count": 127
     },
     {
       "keyword": "#공간사회",
@@ -69,24 +69,24 @@
       "count": 90
     },
     {
+      "keyword": "#과학기술학",
+      "count": 80
+    },
+    {
+      "keyword": "#대지윤리",
+      "count": 77
+    },
+    {
       "keyword": "#재난안전",
       "count": 77
     },
     {
-      "keyword": "#대지윤리",
-      "count": 76
-    },
-    {
-      "keyword": "#과학기술학",
-      "count": 74
-    },
-    {
       "keyword": "#돌봄소통",
-      "count": 43
+      "count": 46
     },
     {
       "keyword": "#시빅HCI",
-      "count": 41
+      "count": 42
     },
     {
       "keyword": "#다종공생",
@@ -94,11 +94,11 @@
     },
     {
       "keyword": "#참여디자인",
-      "count": 13
+      "count": 14
     },
     {
       "keyword": "#알고리즘정의",
-      "count": 10
+      "count": 13
     },
     {
       "keyword": "#위기안전망",
@@ -113,7 +113,7 @@
       "count": 8
     },
     {
-      "keyword": "#에코페미니즘",
+      "keyword": "#시빅테크",
       "count": 5
     }
   ],

@@ -4,183 +4,187 @@
     "date": "2026-12-18",
     "edition": "morning",
     "edition_label": "오전",
-    "timestamp": "2026-12-18 00:31",
+    "timestamp": "2026-12-18 10:12",
     "daily_summary": {
-      "theme": "신체-영토의 물질적 얽힘과 비시장적 돌봄 커먼즈를 통한 인류세적 위기 재구성",
-      "overview": "오늘의 연구 지형은 자본주의적 상품화에 포섭된 생태적 가치를 재탈환하고, 인간과 비인간 동물의 경계 및 신체와 영토의 상호 침투성을 탐구하는 데 집중합니다. 특히 1인 가구의 고립을 넘어선 비시장적 상호부조 체계와 다종적 공존을 위한 미학적 실천이 핵심적인 화두로 부상했습니다.",
+      "theme": "플랫폼 기술정치 해체와 주체적 디지털 권리 인프라",
+      "overview": "오늘의 학술 담론은 알고리즘과 플랫폼 권력이 노동과 일상을 통제하는 방식을 폭로하고, 시민이 직접 개입하여 사회기술시스템을 민주화할 수 있는 대안적 경로를 집중 조명합니다.",
       "key_takeaways": [
-        "1. 전통적 검소함과 지역적 메티스(Mētis)가 시장 가치로 포섭되는 과정을 비판하고, 이를 자치적 커먼즈로 복원하기 위한 전략적 향수의 필요성 제기",
-        "2. 분노와 자구책(Self-defense)을 단순한 감정적 반응이 아닌, 위기 상황에서 사회적 안전망을 구축하는 정치적 연대의 동력으로 재해석",
-        "3. 인류세의 보이지 않는 위협(오염, 생물다양성 감소)을 감각화하는 예술적 실천을 통해 시빅 HCI 및 공공 디자인의 새로운 감각적 지평 확장"
+        "알고리즘 권력의 탈신비화: 기술은 중립적이지 않으며 설계와 학습 데이터에 내재된 권력 관계를 비판적으로 감시해야 합니다.",
+        "시민 주도형 사회기술시스템: 전문가 중심의 하향식 결정에서 벗어나 시민 당사자의 참여가 보장되는 거버넌스가 필요합니다.",
+        "디지털 주권과 프라이버시 보호: 기술적 편의성 뒤에 숨은 감시와 사생활 침해를 거부하고 자율성을 지키는 인터페이스를 지향해야 합니다."
       ]
     },
     "items": [
       {
-        "id": "https://doi.org/10.5840/enviroethics2026483121",
-        "title_kr": "낸시 투아나의 인종적 기후와 생태적 무관심: 교차성 에코페미니즘 분석",
-        "original_title": "Nancy Tuana, Racial Climates, Ecological Indifference: An Ecointersectional Analysis",
-        "source": "Environmental Ethics",
-        "authors": "Kirstin Waldkoenig",
-        "published": "2026-01-01",
-        "url": "https://doi.org/10.5840/enviroethics2026483121",
-        "category": "농생태·식량주권",
-        "relevance_score": 9.5,
+        "id": "https://openalex.org/W7218098880",
+        "title_kr": "Conceptualizing Communicative Citizenship in the Fragmented Public Sphere of the Media City: A Meta-Synthesis Approach",
+        "original_title": "Conceptualizing Communicative Citizenship in the Fragmented Public Sphere of the Media City: A Meta-Synthesis Approach",
+        "source": "AI and Tech in Behavioral and Social Sciences",
+        "authors": "Seyed Amir Hossein Hosseini, Neda Soleimani, Abbasali Ghaiyoomi",
+        "published": "2027-01-01",
+        "url": "https://journals.kmanpub.com/index.php/aitechbesosci/article/view/5918",
+        "category": "과학기술학·STS",
+        "relevance_score": 9.8,
         "summary_points": [
-          "연구 배경 및 문제의식: 기후 위기가 인종, 젠더, 계급에 따라 차별적으로 작동하는 '인종적 기후' 개념을 통해 생태적 무관심의 정치적 기원을 탐구함.",
-          "핵심 분석 및 이론적 발견: 특정 집단이 재난에 더 취약해지는 구조적 배경에는 가부장제-자본주의 복합체가 설계한 '의도적 무지'와 '생태적 소외'가 자리 잡고 있음을 논증함.",
-          "트윈 연구 시사점: 재난 취약계층 및 고립 1인 가구를 위한 공공 안전망 설계 시, 기술적 효율성보다 사회적 교차성을 고려한 돌봄 커먼즈의 배치가 우선되어야 함을 시사함."
+          "출처 및 분류: 'AI and Tech in Behavioral and Social Sciences'(Seyed Amir Hossein Hosseini, Neda Soleimani, Abbasali Ghaiyoomi)에 게재된 [과학기술학·STS] 분야 연구입니다.",
+          "원문 초록 발췌: This study conceptualizes communicative citizenship within the fragmented public sphere of the media city. As urban life becomes deeply entangled with platforms, data infrastructures, and algorithmic systems, classical citizenship—primarily defined through legal rights, duties, and institutional participation—has become insufficient for explaining contemporary forms of civic agency...",
+          "안내: Gemini AI 요약을 건너뛰고 원문 초록 그대로 표시했습니다. [gemini-3.8-flash: ReadTimeout / gemini-3.7-flash: ReadTimeout / gemini-3.6-flash: HTTP 503 / gemini-3.5-flash: ReadTimeout / gemini-3-flash-preview: HTTP 503 / gemini-2.5-flash: HTTP 404]"
         ],
         "keywords": [
-          "#교차성",
-          "#에코페미니즘",
-          "#기후정의"
+          "#과학기술학",
+          "#알고리즘정의",
+          "#책임있는AI",
+          "#시빅테크"
         ]
       },
       {
-        "id": "https://doi.org/10.5965/19847246272026e0114",
-        "title_kr": "영혼, 대지, 움직임의 신체: 신체와 영토, 예술행동주의에 관한 사회학적 유람",
-        "original_title": "Corpo de alma, corpo de terra, corpo de movimento: deambulações sociológicas acerca do corpo, da arte e do artivismo",
-        "source": "PerCursos",
-        "authors": "Paula Gomes Guerra",
-        "published": "2026-12-10",
-        "url": "https://doi.org/10.5965/19847246272026e0114",
-        "category": "농생태·식량주권",
-        "relevance_score": 9.3,
-        "summary_points": [
-          "연구 배경 및 문제의식: 브라질 예술가 루시아나 마뇨의 퍼포먼스를 통해 신체가 어떻게 영토의 생태적 기억을 체현하고 정치적 목소리를 내는지 사회학적으로 분석함.",
-          "핵심 분석 및 이론적 발견: 신체를 고립된 개인이 아닌 대지와 연결된 유기적 매개체로 파악하며, 예술 행동주의가 파괴된 장소의 정체성을 복원하는 '장소 만들기(Placemaking)'의 핵심임을 규명함.",
-          "트윈 연구 시사점: 1인 가구의 주거 공간을 단순한 사적 영역이 아닌, 지역 생태계와 연결된 '분자적 여성-되기'의 장소이자 커먼즈의 최소 단위로 재설정할 수 있는 미학적 근거를 제공함."
-        ],
-        "keywords": [
-          "#예술행동주의",
-          "#신체정치",
-          "#장소만들기"
-        ]
-      },
-      {
-        "id": "https://doi.org/10.5840/enviroethics2026618116",
-        "title_kr": "환경 윤리의 계보학에 관하여: 자연의 전도와 지배 담론의 비판적 고찰",
-        "original_title": "On the Genealogy of Environmental Ethics",
-        "source": "Environmental Ethics",
-        "authors": "Eli I. Lichtenstein",
-        "published": "2026-01-01",
-        "url": "https://doi.org/10.5840/enviroethics2026618116",
-        "category": "농생태·식량주권",
-        "relevance_score": 9.2,
-        "summary_points": [
-          "연구 배경 및 문제의식: 니체의 계보학적 방법론을 빌려, 근대 환경주의가 '야생'을 보호 대상으로 재규정하면서도 동시에 인간의 지배력을 강화해온 역설적 구조를 비판함.",
-          "핵심 분석 및 이론적 발견: 환경 윤리가 도덕적 당위성에 매몰되어 물질적 실재로서의 자연과 인간의 얽힘을 간과하고, 오히려 새로운 형태의 생태적 통치성을 정당화하고 있음을 지적함.",
-          "트윈 연구 시사점: 대지 윤리를 기술 시스템에 도입할 때, 인간 중심적 보호 담론을 넘어 물질-기호적 얽힘을 인정하는 신유물론적 설계 원칙의 필요성을 강조함."
-        ],
-        "keywords": [
-          "#환경윤리",
-          "#계보학",
-          "#신유물론"
-        ]
-      },
-      {
-        "id": "https://doi.org/10.31261/zoophilologica.2027.19.02",
-        "title_kr": "살과 흔적의 교차: 에키드나, 한계, 그리고 인류학적 기계",
-        "original_title": "Intersection of Flesh and Trace: Echidna, Limit, and the Anthropological Machine",
-        "source": "Zoophilologica",
-        "authors": "Gerson Augusto Alfonso Sánchez",
-        "published": "2026-12-15",
-        "url": "https://doi.org/10.31261/zoophilologica.2027.19.02",
-        "category": "농생태·식량주권",
-        "relevance_score": 9.0,
-        "summary_points": [
-          "연구 배경 및 문제의식: 인간과 동물의 경계를 설정하는 '인류학적 기계'의 작동 방식을 메를로-퐁티의 '살'과 데리다의 '흔적' 개념을 통해 해체함.",
-          "핵심 분석 및 이론적 발견: 인간과 비인간의 경계는 고정된 것이 아니라 기술적-문법적 조작에 의해 분배되는 것이며, 두 존재는 감각적 취약성을 공유하는 얽힌 존재임을 주장함.",
-          "트윈 연구 시사점: 비인간 동물의 주체성을 인정하는 퀴어 생태학적 관점을 공공 디자인에 도입하여, 다종 서식처로서의 도시 커먼즈를 재구상하는 이론적 토대를 제공함."
-        ],
-        "keywords": [
-          "#인류학적기계",
-          "#신유물론",
-          "#다종공존"
-        ]
-      },
-      {
-        "id": "https://doi.org/10.1086/741608",
-        "title_kr": "불온한 감정과 창발적 연대: 터키 여성 운동의 분노와 자구책을 중심으로",
-        "original_title": "Dissident Emotions, Emergent Solidarities: Women’s Activism Around Anger and Self-Defense in Turkey",
-        "source": "Signs: Journal of Women in Culture and Society",
-        "authors": "Nisa Göksel",
-        "published": "2026-09-01",
-        "url": "https://doi.org/10.1086/741608",
-        "category": "커먼즈·공유재",
-        "relevance_score": 8.9,
-        "summary_points": [
-          "연구 배경 및 문제의식: 국가 폭력과 젠더 폭력이 심화되는 상황에서 여성들이 표출하는 '분노'가 어떻게 새로운 정치적 주체성과 연대의 토대가 되는지 분석함.",
-          "핵심 분석 및 이론적 발견: 자구책(Self-defense)을 단순한 물리적 방어를 넘어, 서로의 취약성을 돌보는 호혜적 네트워크이자 비시장적 안전 인프라로 재정의함.",
-          "트윈 연구 시사점: 1인 가구의 고립을 방지하기 위한 시빅 HCI 설계에서, 사용자 간의 정동적 연결과 자치적 상호부조를 촉진하는 '정동적 커머닝' 인터페이스의 가능성을 제시함."
-        ],
-        "keywords": [
-          "#정동정치",
-          "#자구책",
-          "#돌봄연대"
-        ]
-      },
-      {
-        "id": "https://doi.org/10.1007/s10460-026-11017-x",
-        "title_kr": "트란실바니아 남부 식경관의 부흥주의: 민족-생태적 향수와 검소함의 상품화",
-        "original_title": "Revivalism in the Southern Transylvanian foodscape: ethno-ecological nostalgia and the commodification of frugality",
-        "source": "Agriculture and Human Values",
-        "authors": "Monica Stroe",
+        "id": "https://doi.org/10.4018/979-8-2600-0196-7.ch007",
+        "title_kr": "Smart Home Technologies for Aging in Place: Balancing Automation, Privacy, and Human Care",
+        "original_title": "Smart Home Technologies for Aging in Place: Balancing Automation, Privacy, and Human Care",
+        "source": "IGI Global eBooks",
+        "authors": "Wahyu Wibowo, Nofriansyah Nofriansyah, Endang Supardi",
         "published": "2026-12-16",
-        "url": "https://doi.org/10.1007/s10460-026-11017-x",
-        "category": "농생태·식량주권",
-        "relevance_score": 8.8,
+        "url": "https://doi.org/10.4018/979-8-2600-0196-7.ch007",
+        "category": "시빅HCI·UXR",
+        "relevance_score": 9.8,
         "summary_points": [
-          "연구 배경 및 문제의식: 동유럽의 전통적 농생태적 실천이 현대 자본주의 시장에서 '검소함'이라는 기표로 상품화되는 과정과 그 이면의 생태적 향수를 분석함.",
-          "핵심 분석 및 이론적 발견: 지역 공동체의 자립적 지식인 메티스가 외부 자본에 의해 '진정성' 있는 소비재로 변질되는 과정을 추적하며, 이 과정에서 발생하는 커먼즈의 인클로저 현상을 규명함.",
-          "트윈 연구 시사점: 비시장적 공유 인프라를 설계할 때, 지역의 전통적 생활 양식이 시장에 포섭되지 않고 자치적인 커먼즈 프로토콜로 유지될 수 있는 방어적 기제 마련의 중요성을 시사함."
+          "출처 및 분류: 'IGI Global eBooks'(Wahyu Wibowo, Nofriansyah Nofriansyah, Endang Supardi)에 게재된 [시빅HCI·UXR] 분야 연구입니다.",
+          "원문 초록 발췌: This chapter examines the role of smart home technologies in supporting ageing in place for older adults. It discusses how IoT-based systems, including sensors, wearables, fall detection, medication reminders, automated controls, and communication tools, can improve safety, health monitoring, daily assistance, and social connection...",
+          "안내: Gemini AI 요약을 건너뛰고 원문 초록 그대로 표시했습니다. [gemini-3.8-flash: ReadTimeout / gemini-3.7-flash: ReadTimeout / gemini-3.6-flash: HTTP 503 / gemini-3.5-flash: ReadTimeout / gemini-3-flash-preview: HTTP 503 / gemini-2.5-flash: HTTP 404]"
         ],
         "keywords": [
-          "#농생태학",
-          "#메티스",
-          "#식량주권"
+          "#시빅HCI",
+          "#책임있는AI",
+          "#참여디자인",
+          "#돌봄소통"
         ]
       },
       {
-        "id": "https://doi.org/10.18623/rvd.v23.20.100",
-        "title_kr": "대지와 비판적 시선의 시학: 세하두 지역주의와 에코페미니즘적 저항 서사",
-        "original_title": "A POÉTICA DO CHÃO E DO OLHAR CRÍTICO: REGIONALISMO, ECOFEMINISMO E A NARRATIVA DA RESISTÊNCIA DO CERRADO EM CORA CORALINA E ALBERTINA VICENTINI",
-        "source": "Veredas do Direito Direito Ambiental e Desenvolvimento Sustentável",
-        "authors": "Janes Socorro da Luz, Maria Idelma Vieira D’Abadia, Leiliane Rodrigues da Silva Emoto",
-        "published": "2026-12-15",
-        "url": "https://doi.org/10.18623/rvd.v23.20.100",
-        "category": "농생태·식량주권",
-        "relevance_score": 8.7,
+        "id": "https://doi.org/10.1177/03063127261509135",
+        "title_kr": "Something in the Air Tonight: The In-explication of Atmosphere in Cold War Aerobiology",
+        "original_title": "Something in the Air Tonight: The In-explication of Atmosphere in Cold War Aerobiology",
+        "source": "Social Studies of Science (SSS)",
+        "authors": "Nik Brown, Daniel Robins, Brian Bàlmer",
+        "published": "2026-12-16",
+        "url": "https://doi.org/10.1177/03063127261509135",
+        "category": "과학기술학·STS",
+        "relevance_score": 9.4,
         "summary_points": [
-          "연구 배경 및 문제의식: 브라질 세하두 지역의 생태적 파괴와 여성에 대한 폭력이 동일한 착취 논리(자원화)에 기반하고 있음을 에코페미니즘 시각에서 고찰함.",
-          "핵심 분석 및 이론적 발견: '신체-영토(Body-Territory)' 개념을 통해 대지의 훼손이 곧 공동체 구성원의 신체적·정신적 위기로 직결됨을 문학적 서사와 예술적 저항으로 풀어냄.",
-          "트윈 연구 시사점: 토지 개간 미술의 관점에서 오염된 대지를 치유하는 행위가 곧 공동체의 돌봄 역량을 회복하는 커머닝 실천임을 강조하며, 예술과 생태 복원의 결합 모델을 제시함."
+          "출처 및 분류: 'Social Studies of Science (SSS)'(Nik Brown, Daniel Robins, Brian Bàlmer)에 게재된 [과학기술학·STS] 분야 연구입니다.",
+          "원문 초록 발췌: This article examines the British Cold War biological weapons programme, focusing on contested aerobiological research conducted at Britain's Microbiological Research Establishment (MRE). Drawing on declassified archival sources (1950s to 1970s), the paper investigates MRE's efforts to understand why airborne pathogens would rapidly die in 'outside' 'fresh' or 'open' air...",
+          "안내: Gemini AI 요약을 건너뛰고 원문 초록 그대로 표시했습니다. [gemini-3.8-flash: ReadTimeout / gemini-3.7-flash: ReadTimeout / gemini-3.6-flash: HTTP 503 / gemini-3.5-flash: ReadTimeout / gemini-3-flash-preview: HTTP 503 / gemini-2.5-flash: HTTP 404]"
         ],
         "keywords": [
-          "#신체영토",
-          "#에코페미니즘",
-          "#저항미학"
+          "#과학기술학",
+          "#책임있는AI",
+          "#대지윤리"
         ]
       },
       {
-        "id": "https://doi.org/10.59236/ijea27n48",
-        "title_kr": "보이지 않는 것의 가시화: 인류세의 교육적 도구로서 예술과 미학적 서사",
-        "original_title": "Unveiling the Unseen: Art and Aesthetic Narratives as Educational Tools in the Anthropocene",
-        "source": "International journal of education and the arts",
-        "authors": "Alicia Macías Recio",
-        "published": "2026-12-15",
-        "url": "https://doi.org/10.59236/ijea27n48",
+        "id": "https://doi.org/10.52293/wes.1206.1123",
+        "title_kr": "Floodplain ecosystems' resilience to extreme seasonal floods: Predisposition of Upper Guinea floodplains, republic of Guinea",
+        "original_title": "Floodplain ecosystems' resilience to extreme seasonal floods: Predisposition of Upper Guinea floodplains, republic of Guinea",
+        "source": "Water and Environmental Sustainability",
+        "authors": "Demba Aïssata Samoura",
+        "published": "2027-09-30",
+        "url": "https://doi.org/10.52293/wes.1206.1123",
         "category": "농생태·식량주권",
-        "relevance_score": 8.6,
+        "relevance_score": 9.4,
         "summary_points": [
-          "연구 배경 및 문제의식: 대기 오염이나 생물다양성 감소처럼 즉각적으로 감각되지 않는 인류세의 위협들을 예술적 서사를 통해 어떻게 공론화할 것인가를 탐구함.",
-          "핵심 분석 및 이론적 발견: 미학적 사각지대를 직시하게 만드는 예술적 실천이 시민들의 생태적 인지 능력을 확장하고, 행동주의적 참여를 이끌어내는 교육적 기제로 작동함을 분석함.",
-          "트윈 연구 시사점: 시빅 HCI 분야에서 환경 데이터를 시각화할 때, 단순한 정보 전달을 넘어 사용자의 감각적 공감을 이끌어내는 '비침해적 공공 알림' 시스템 설계에 영감을 줌."
+          "출처 및 분류: 'Water and Environmental Sustainability'(Demba Aïssata Samoura)에 게재된 [농생태·식량주권] 분야 연구입니다.",
+          "원문 초록 발췌: Floodplains are of great ecological and agricultural importance worldwide. However, the increase in extreme weather events, including severe floods and prolonged droughts, raises concerns about the sustainability of their ecosystems and farming practices as primary sources of income for developing countries...",
+          "안내: Gemini AI 요약을 건너뛰고 원문 초록 그대로 표시했습니다. [gemini-3.8-flash: ReadTimeout / gemini-3.7-flash: ReadTimeout / gemini-3.6-flash: HTTP 503 / gemini-3.5-flash: ReadTimeout / gemini-3-flash-preview: HTTP 503 / gemini-2.5-flash: HTTP 404]"
         ],
         "keywords": [
-          "#인류세",
-          "#미학적서사",
-          "#가시화"
+          "#농생태",
+          "#책임있는AI",
+          "#도시공간"
+        ]
+      },
+      {
+        "id": "https://doi.org/10.1007/978-3-032-47767-5_19",
+        "title_kr": "From Sensors to Citizens: A Socio-Technical Framework for Integrating VGI Into Urban Digital Twins",
+        "original_title": "From Sensors to Citizens: A Socio-Technical Framework for Integrating VGI Into Urban Digital Twins",
+        "source": "Communications in computer and information science",
+        "authors": "Alejandro S. Becerra-Herrera, Inés Alvarez-Icaza",
+        "published": "2027-05-02",
+        "url": "https://doi.org/10.1007/978-3-032-47767-5_19",
+        "category": "과학기술학·STS",
+        "relevance_score": 9.4,
+        "summary_points": [
+          "출처 및 분류: 'Communications in computer and information science'(Alejandro S. Becerra-Herrera, Inés Alvarez-Icaza)에 게재된 [과학기술학·STS] 분야 연구입니다.",
+          "원문 초록 발췌: 'From Sensors to Citizens: A Socio-Technical Framework for Integrating VGI Into Urban Digital Twins' (OpenAlex/RSS에 공개 초록이 제공되지 않아 원문 링크에서 전문을 확인하세요.)",
+          "안내: Gemini AI 요약을 건너뛰고 원문 초록 그대로 표시했습니다. [gemini-3.8-flash: ReadTimeout / gemini-3.7-flash: ReadTimeout / gemini-3.6-flash: HTTP 503 / gemini-3.5-flash: ReadTimeout / gemini-3-flash-preview: HTTP 503 / gemini-2.5-flash: HTTP 404]"
+        ],
+        "keywords": [
+          "#과학기술학",
+          "#도시공간",
+          "#동시대학술"
+        ]
+      },
+      {
+        "id": "https://doi.org/10.5530/ijper.20270232",
+        "title_kr": "Regulatory Pathways for AI-Enabled Medical Devices: Challenges in Adaptive Algorithms and Continuous Validations",
+        "original_title": "Regulatory Pathways for AI-Enabled Medical Devices: Challenges in Adaptive Algorithms and Continuous Validations",
+        "source": "Indian Journal of Pharmaceutical Education and Research",
+        "authors": "Atharva Joshi, Purvi Apurva Shah",
+        "published": "2027-01-10",
+        "url": "https://doi.org/10.5530/ijper.20270232",
+        "category": "과학기술학·STS",
+        "relevance_score": 9.4,
+        "summary_points": [
+          "출처 및 분류: 'Indian Journal of Pharmaceutical Education and Research'(Atharva Joshi, Purvi Apurva Shah)에 게재된 [과학기술학·STS] 분야 연구입니다.",
+          "원문 초록 발췌: Artificial Intelligence (AI) has become a revolutionary technology in the healthcare sector, especially as it applies to the healthcare field of Software as a Medical Device (SaMD). Adaptive algorithms are different from traditional static algorithms because they can change after deployment, which poses new challenges for regulatory supervision...",
+          "안내: Gemini AI 요약을 건너뛰고 원문 초록 그대로 표시했습니다. [gemini-3.8-flash: ReadTimeout / gemini-3.7-flash: ReadTimeout / gemini-3.6-flash: HTTP 503 / gemini-3.5-flash: ReadTimeout / gemini-3-flash-preview: HTTP 503 / gemini-2.5-flash: HTTP 404]"
+        ],
+        "keywords": [
+          "#과학기술학",
+          "#알고리즘정의",
+          "#책임있는AI",
+          "#돌봄소통"
+        ]
+      },
+      {
+        "id": "https://doi.org/10.46773/fzp8yr62",
+        "title_kr": "MAQASID AL-SHARIAH IN THE DIGITAL FRONTIER: ETHICAL BENCHMARKS FOR ARTIFICIAL INTELLIGENCE GOVERNANCE",
+        "original_title": "MAQASID AL-SHARIAH IN THE DIGITAL FRONTIER: ETHICAL BENCHMARKS FOR ARTIFICIAL INTELLIGENCE GOVERNANCE",
+        "source": "Proceeding of International Conference on Islam and Humanities in the Modern Era",
+        "authors": "Pangestu Aji Swasono, Chotami Fajrin Lowchin, Benny Prasetiya",
+        "published": "2027-01-06",
+        "url": "https://doi.org/10.46773/fzp8yr62",
+        "category": "과학기술학·STS",
+        "relevance_score": 9.4,
+        "summary_points": [
+          "출처 및 분류: 'Proceeding of International Conference on Islam and Humanities in the Modern Era'(Pangestu Aji Swasono, Chotami Fajrin Lowchin, Benny Prasetiya)에 게재된 [과학기술학·STS] 분야 연구입니다.",
+          "원문 초록 발췌: This study examines artificial intelligence governance and human flourishing through classical Islamic legal philosophy. Rapid algorithmic expansion creates severe risks regarding automated bias, epistemic opacity, and cognitive degradation. The objective was to formulate auditable ethical benchmarks derived from the higher objectives of Islamic law...",
+          "안내: Gemini AI 요약을 건너뛰고 원문 초록 그대로 표시했습니다. [gemini-3.8-flash: ReadTimeout / gemini-3.7-flash: ReadTimeout / gemini-3.6-flash: HTTP 503 / gemini-3.5-flash: ReadTimeout / gemini-3-flash-preview: HTTP 503 / gemini-2.5-flash: HTTP 404]"
+        ],
+        "keywords": [
+          "#과학기술학",
+          "#알고리즘정의",
+          "#책임있는AI",
+          "#돌봄소통"
+        ]
+      },
+      {
+        "id": "https://doi.org/10.57230/ejplt271emlai",
+        "title_kr": "A Digital Borsa (Stock Exchange) for Grain: Epistemic Infrastructure, Competition Law, and the Reconstitution of Market Legibility in EU and BRICS Commodity Governance",
+        "original_title": "A Digital Borsa (Stock Exchange) for Grain: Epistemic Infrastructure, Competition Law, and the Reconstitution of Market Legibility in EU and BRICS Commodity Governance",
+        "source": "European Journal of Privacy Law & Technologies",
+        "authors": "Ettore Maria Lombardi, Alexei Yu. Ivanov",
+        "published": "2027-01-01",
+        "url": "https://doi.org/10.57230/ejplt271emlai",
+        "category": "과학기술학·STS",
+        "relevance_score": 9.4,
+        "summary_points": [
+          "출처 및 분류: 'European Journal of Privacy Law & Technologies'(Ettore Maria Lombardi, Alexei Yu. Ivanov)에 게재된 [과학기술학·STS] 분야 연구입니다.",
+          "원문 초록 발췌: Transnational grain trade is indispensable to food security yet structurally resistant to legal visibility. Price-relevant facts, contractual risk allocations, and informational architectures are frequently constituted through private infrastructures, limiting their legibility to public authorities and non-incumbent market participants. The resulting governance embodies a private-law problem of market memory...",
+          "안내: Gemini AI 요약을 건너뛰고 원문 초록 그대로 표시했습니다. [gemini-3.8-flash: ReadTimeout / gemini-3.7-flash: ReadTimeout / gemini-3.6-flash: HTTP 503 / gemini-3.5-flash: ReadTimeout / gemini-3-flash-preview: HTTP 503 / gemini-2.5-flash: HTTP 404]"
+        ],
+        "keywords": [
+          "#과학기술학",
+          "#책임있는AI",
+          "#동시대학술"
         ]
       }
     ]
