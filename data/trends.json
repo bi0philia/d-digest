@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 00:32",
+  "updated_at": "2026-12-19 10:02",
   "total_digests": 95,
   "total_papers_analyzed": 761,
   "total_gurus": 39,
@@ -8,7 +8,7 @@
   "category_distribution": [
     {
       "category": "농생태·식량주권",
-      "count": 254
+      "count": 251
     },
     {
       "category": "커먼즈·공유재",
@@ -16,19 +16,19 @@
     },
     {
       "category": "공간사회·도시커먼즈",
-      "count": 94
+      "count": 93
     },
     {
       "category": "과학기술학·STS",
-      "count": 84
+      "count": 85
     },
     {
       "category": "재난안전·공공인프라",
-      "count": 78
+      "count": 79
     },
     {
       "category": "시빅HCI·UXR",
-      "count": 41
+      "count": 43
     },
     {
       "category": "돌봄·상호부조",
@@ -86,7 +86,7 @@
     },
     {
       "keyword": "#시빅HCI",
-      "count": 43
+      "count": 42
     },
     {
       "keyword": "#다종공생",
@@ -94,11 +94,11 @@
     },
     {
       "keyword": "#참여디자인",
-      "count": 14
+      "count": 15
     },
     {
       "keyword": "#알고리즘정의",
-      "count": 13
+      "count": 14
     },
     {
       "keyword": "#위기안전망",

@@ -3,183 +3,183 @@
   "date": "2026-12-19",
   "edition": "morning",
   "edition_label": "오전",
-  "timestamp": "2026-12-19 00:32",
+  "timestamp": "2026-12-19 10:02",
   "daily_summary": {
-    "theme": "물질-기호적 얽힘 속에서 재구성되는 돌봄의 정치학과 다층적 커머닝의 실천",
-    "overview": "오늘의 연구 지형은 기후 위기와 기술 가속화 시대에 파편화된 개인과 생태계를 연결하는 '관계적 복원력'에 주목합니다. 특히 인공지능의 연령 차별적 설계부터 기후 재난 속 젠더화된 돌봄 노동, 그리고 대지와 신체를 일치시키는 예술적 실천에 이르기까지, 자본주의적 포획에 맞서는 비시장적 공공 인프라와 자치적 지혜(Mētis)의 가능성을 탐색합니다.",
+    "theme": "기술-생태적 얽힘 속에서 인간 중심적 통제와 가독성의 함정을 넘어선 상호 호혜적 커머닝의 재구성",
+    "overview": "오늘 선별된 연구들은 환경 윤리의 계보학적 성찰부터 인공지능 거버넌스의 가독성 함정, 그리고 다종 생태계의 복원 전략에 이르기까지 기술과 물질의 복합적 관계를 탐구합니다. 특히 1인 가구의 자생적 안전망과 비시장적 공유 인프라 구축을 위해, 단순한 참여를 넘어선 실질적 자치와 돌봄의 프로토콜이 어떻게 설계되어야 하는지에 대한 비판적 통찰을 제공합니다.",
     "key_takeaways": [
-      "1. 돌봄은 단순한 가사 노동을 넘어 기후 재난과 구조적 폭력에 저항하는 정치적 커머닝(Commoning)의 핵심 동력으로 작용한다.",
-      "2. 인공지능 및 공공 정책 설계 시 연령과 스케일의 편향성을 극복하기 위해서는 지역적 실천 지식과 비침해적 안전망의 결합이 필수적이다.",
-      "3. 신유물론적 관점에서 신체와 토지는 분리 불가능한 연속체이며, 예술은 인류세의 보이지 않는 오염과 고통을 가시화하는 치유의 매개체가 된다."
+      "1. 환경 윤리의 역전 현상을 통해 자연에 대한 '지배'가 '관리'라는 이름으로 어떻게 변모했는지 비판적으로 성찰하고, 비인간 주체와의 새로운 윤리적 관계 설정을 제안함.",
+      "2. 공공 섹터의 참여형 AI 거버넌스가 노출하는 '가독성의 함정'을 지적하며, 소수자의 목소리가 제도권 내로 흡수·박탈되는 메커니즘을 규명함.",
+      "3. 에너지 인프라 및 공공 안전 설계에 있어 지역 공동체의 실천적 지식(Mētis)과 기술적 전문성이 결합된 '참여의 생태학'을 구축할 필요성을 강조함."
     ]
   },
   "items": [
     {
-      "id": "https://doi.org/10.1177/20539517261516573",
-      "title_kr": "장기 돌봄 체계 내 인공지능과 연령 차별: 고령자의 데이터화와 돌봄의 기술적 재구성",
-      "original_title": "Artificial intelligence, ageism, and user representations in long-term care: Datafication and carefication of older people",
-      "source": "Big Data & Society",
-      "authors": "Bárbara Barbosa Neves, Alexandra Sanders, Geoffrey Mead",
-      "published": "2026-12-01",
-      "url": "https://doi.org/10.1177/20539517261516573",
-      "category": "과학기술학·STS",
-      "relevance_score": 9.8,
+      "id": "http://arxiv.org/abs/2610.03932v1",
+      "title_kr": "통치, 지도화, 측정, 흡수: 공공 섹터 참여형 AI 거버넌스의 가독성 함정 비판",
+      "original_title": "Govern, Map, Measure, Absorb: The Legibility Trap in Public Sector Participatory AI Governance",
+      "source": "arXiv cs.HC / cs.CY",
+      "authors": "Srijan Pandey, Devansh Saxena",
+      "published": "2026-10-02",
+      "url": "http://arxiv.org/abs/2610.03932v1",
+      "category": "시빅HCI·UXR",
+      "relevance_score": 9.7,
       "summary_points": [
-        "연구 배경 및 문제의식: 인공지능 기술이 고령화 사회의 대안으로 부상하고 있으나, 그 설계 과정에서 노년에 대한 고정관념과 연령 차별적 편향이 데이터화되는 기제를 비판적으로 추적함.",
-        "핵심 분석 및 이론적 발견: 고령자를 수동적인 돌봄의 대상으로만 규정하는 '돌봄화(Carefication)' 현상을 지적하며, AI 알고리즘이 노년의 삶을 단편적인 데이터로 환원하는 방식을 분석함.",
-        "트윈 연구 시사점: 고립된 1인 가구 고령자를 위한 비침해적 공공 안전망 설계 시, 기술적 감시가 아닌 주체성을 보존하는 시빅 HCI 가이드라인 수립에 중요한 이론적 근거를 제공함."
+        "연구 배경 및 문제의식: 참여형 디자인이 알고리즘의 해악을 방지하는 절차적 보호 장치로 도입되었음에도 불구하고, 실질적인 시스템 변화로 이어지지 않는 '참여의 격차'를 분석함.",
+        "핵심 분석 및 이론적 발견: 공동체의 목소리가 제도적 '가독성'을 위해 데이터화되고 측정되는 과정에서 본질적인 비판성이 흡수·박탈되는 '가독성의 함정'을 규명함.",
+        "트윈 연구 시사점: 플랫폼 협동조합 및 데이터 커먼즈 설계 시, 제도권의 포섭에 저항하며 자율성을 유지할 수 있는 커머닝 프로토콜의 중요성을 역설함."
       ],
       "keywords": [
-        "#연령차별",
-        "#데이터화",
-        "#시빅HCI"
+        "#AI거버넌스",
+        "#가독성의함정",
+        "#알고리즘정의"
       ]
     },
     {
-      "id": "https://doi.org/10.1086/741608",
-      "title_kr": "저항적 감정과 창발적 연대: 터키 여성 운동의 분노와 자구 행위의 정치학",
-      "original_title": "Dissident Emotions, Emergent Solidarities: Women’s Activism Around Anger and Self-Defense in Turkey",
-      "source": "Signs: Journal of Women in Culture and Society",
-      "authors": "Nisa Göksel",
-      "published": "2026-09-01",
-      "url": "https://doi.org/10.1086/741608",
-      "category": "돌봄·상호부조",
+      "id": "https://doi.org/10.5840/enviroethics2026483121",
+      "title_kr": "인종적 기후와 생태적 무관심: 에코인터섹셔널리티 관점의 비판적 분석",
+      "original_title": "Nancy Tuana, Racial Climates, Ecological Indifference: An Ecointersectional Analysis",
+      "source": "Environmental Ethics",
+      "authors": "Kirstin Waldkoenig",
+      "published": "2026-01-01",
+      "url": "https://doi.org/10.5840/enviroethics2026483121",
+      "category": "농생태·식량주권",
       "relevance_score": 9.5,
       "summary_points": [
-        "연구 배경 및 문제의식: 국가 폭력과 가부장적 시스템의 심화 속에서 여성들이 느끼는 '분노'가 어떻게 파괴적 감정을 넘어 정치적 연대의 동력으로 전환되는지 고찰함.",
-        "핵심 분석 및 이론적 발견: 여성들의 자구(Self-defense) 실천을 단순한 물리적 방어를 넘어 서로의 삶을 돌보고 지키는 '호혜적 돌봄 커먼즈'의 형성 과정으로 재해석함.",
-        "트윈 연구 시사점: 재난 및 위기 상황에서 국가 인프라의 공백을 메우는 자생적 상호부조 네트워크와 감정적 커머닝의 메커니즘을 이해하는 데 기여함."
+        "연구 배경 및 문제의식: 낸시 투아나의 논의를 바탕으로 기후 위기가 인종, 젠더, 계급과 얽히며 특정 집단에 차별적인 피해를 입히는 구조적 메커니즘을 분석함.",
+        "핵심 분석 및 이론적 발견: '생태적 무관심'이 어떻게 제도화된 폭력으로 작동하는지 규명하며, 환경 정의가 단순한 자원 배분을 넘어 인식론적 정의로 확장되어야 함을 강조함.",
+        "트윈 연구 시사점: 에코페미니즘의 교차성 담론을 강화하여, 재난 취약계층 및 고립 1인 가구가 겪는 생태적 소외를 해결하기 위한 이론적 토대를 마련함."
       ],
       "keywords": [
-        "#정치적감정",
-        "#자구실천",
-        "#돌봄연대"
+        "#교차성",
+        "#환경정의",
+        "#생태적무관심"
       ]
     },
     {
-      "id": "https://doi.org/10.1177/08861099261517228",
-      "title_kr": "에코페미니즘과 기후 정의: 사회복지 실천 내 젠더화된 권력 구조와 불평등한 돌봄 부담",
-      "original_title": "Ecofeminism and Climate Justice: Gendered Power and Unequal Burdens in Social Work",
-      "source": "Affilia",
-      "authors": "Osebe E. Kebaya",
-      "published": "2026-12-17",
-      "url": "https://doi.org/10.1177/08861099261517228",
+      "id": "http://arxiv.org/abs/2608.17099v1",
+      "title_kr": "정당해 보이는 것만으로는 부족하다: 대의 과정 내 합성 에이전트에 대한 비판적 심문",
+      "original_title": "Appearing Legitimate is Not Enough: Interrogating Synthetic Agents in Representational Processes through a Participatory Design Lens",
+      "source": "arXiv cs.HC / cs.CY",
+      "authors": "Aditya Nayak, Aditi Vashistha, Alissa Centivany",
+      "published": "2026-08-17",
+      "url": "http://arxiv.org/abs/2608.17099v1",
+      "category": "시빅HCI·UXR",
+      "relevance_score": 9.3,
+      "summary_points": [
+        "연구 배경 및 문제의식: 거대언어모델(LLM) 기반의 합성 에이전트가 사용자 테스트 및 정책 결정 과정에서 인간 참여자를 대체하는 현상의 위험성을 경고함.",
+        "핵심 분석 및 이론적 발견: 합성 에이전트가 제공하는 '가짜 정당성'이 실제 공동체의 목소리를 지우고 민주적 대의 과정을 왜곡할 수 있음을 참여형 디자인의 렌즈로 분석함.",
+        "트윈 연구 시사점: 디지털 커먼즈 내에서 인공지능의 역할을 재정의하고, 기술적 대리인이 아닌 실제 인간 주체들의 직접적인 연결과 커머닝을 보호해야 할 필요성을 강조함."
+      ],
+      "keywords": [
+        "#합성에이전트",
+        "#민주적대의",
+        "#LLM비판"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.5840/enviroethics2026917122",
+      "title_kr": "자연의 공학화와 탈공학화: 유전자 드라이브 기술과 생태 복원의 윤리적 가치",
+      "original_title": "Engineering and Un-Engineering Nature: Gene Drives, Reversal Drives, and the Value of Restoration",
+      "source": "Environmental Ethics",
+      "authors": "Monika Piotrowska",
+      "published": "2026-01-01",
+      "url": "https://doi.org/10.5840/enviroethics2026917122",
       "category": "농생태·식량주권",
       "relevance_score": 9.2,
       "summary_points": [
-        "연구 배경 및 문제의식: 기후 변화로 인한 주거 불안정과 재난 복구 과정에서 여성과 유색인종에게 가중되는 돌봄 노동의 불평등을 에코페미니즘 시각에서 분석함.",
-        "핵심 분석 및 이론적 발견: 가사 및 돌봄 노동의 사회화가 미비한 상태에서 기후 위기가 닥칠 때, 기존의 가부장적 자본주의 체제가 어떻게 취약 계층의 희생을 강요하는지 폭로함.",
-        "트윈 연구 시사점: 녹색사회복지 관점에서 비시장적 공유 인프라가 기후 회복력을 높이는 핵심 요소임을 강조하며, 돌봄의 가치를 재정의하는 정책적 프레임을 제시함."
+        "연구 배경 및 문제의식: 산호초 등 멸종 위기 생태계 보존을 위해 도입되는 유전자 편집 기술이 인간의 설계적 의도를 야생에 강제한다는 비판적 쟁점을 다룸.",
+        "핵심 분석 및 이론적 발견: 유전자 드라이브와 역전 드라이브 기술을 통한 생태적 개입이 단순한 조작을 넘어 '치유적 복원'으로 기능하기 위한 가치론적 조건을 탐색함.",
+        "트윈 연구 시사점: 기술적 개입이 생태계의 자율성을 훼손하지 않으면서도 파괴된 서식처를 치유하는 '토지 개간 미술'의 미학과 기술적 실천 사이의 접점을 제공함."
       ],
       "keywords": [
-        "#기후정의",
-        "#돌봄노동",
-        "#에코페미니즘"
+        "#유전공학",
+        "#생태복원",
+        "#야생성"
       ]
     },
     {
-      "id": "https://doi.org/10.17613/amytq-ka311",
-      "title_kr": "인본주의적 다층 스케일 역학 정책 수립: 방법론적 토대, 실천적 지혜(Mētis) 및 진화적 궤적 복원",
-      "original_title": "Humanist Multi-Scale Dynamics Policymaking: Methodological Foundations, Practical Wisdom, and Evolutionary Trajectory Reconstruction",
-      "source": "Zenodo (CERN European Organization for Nuclear Research)",
-      "authors": "Wanhong HUANG",
-      "published": "2026-12-10",
-      "url": "https://zenodo.org/records/25056114",
-      "category": "공간사회·도시커먼즈",
+      "id": "http://arxiv.org/abs/2609.10199v1",
+      "title_kr": "목소리의 시각화와 자아의 보존: 농인 중심 텍스트-음성 변환 기술의 참여형 설계",
+      "original_title": "Seeing the Voice, Preserving the Self: A Participatory Design Approach to Deaf-Centric Text-to-Speech",
+      "source": "arXiv cs.HC / cs.CY",
+      "authors": "Shela Atemnkeng, Patrick Boudreault, Paige DeVries",
+      "published": "2026-09-09",
+      "url": "http://arxiv.org/abs/2609.10199v1",
+      "category": "돌봄·상호부조",
       "relevance_score": 9.0,
       "summary_points": [
-        "연구 배경 및 문제의식: 현대 도시 거버넌스가 단일한 행정적 스케일에만 집중함으로써 지역의 고유한 생태적·문화적 역동성을 파괴하는 문제를 비판함.",
-        "핵심 분석 및 이론적 발견: 제임스 C. 스콧의 '메티스(Mētis)' 개념을 빌려, 상부하달식 정책이 놓치는 현장의 실천적 지식과 다층적 시간성을 통합하는 정책 모델을 제안함.",
-        "트윈 연구 시사점: 지역 커먼즈 관리에서 자치적 관리론과 현장 지식의 결합이 필수적임을 역설하며, 플랫폼 협동조합 등 자율적 조직의 운영 원리에 시사점을 줌."
+        "연구 배경 및 문제의식: 주류 기술에서 소외된 농인 및 난청 사용자의 정체성을 보존하기 위해 농인 중심의 TTS(Text-to-Speech) 기술 개발의 필요성을 제기함.",
+        "핵심 분석 및 이론적 발견: 사용자가 자신의 음성적 표현을 제어하고 정체성을 유지할 수 있도록 하는 참여형 디자인 과정을 통해 기술의 '돌봄적' 측면을 강조함.",
+        "트윈 연구 시사점: 기술이 인간의 신체적 다양성을 표준화하는 것이 아니라, 각자의 고유한 존재 방식을 지원하는 호혜적 돌봄의 도구로 기능해야 함을 보여줌."
       ],
       "keywords": [
-        "#메티스",
-        "#다층거버넌스",
-        "#실천적지혜"
+        "#장애학",
+        "#돌봄의기술",
+        "#자기결정권"
       ]
     },
     {
-      "id": "https://doi.org/10.5965/19847246272026e0114",
-      "title_kr": "영혼, 대지, 움직임의 신체: 브라질 아티비즘 예술가 루시아나 마뇨의 신체-영토 미학",
-      "original_title": "Corpo de alma, corpo de terra, corpo de movimento: deambulações sociológicas acerca do corpo, da arte e do artivismo",
-      "source": "PerCursos",
-      "authors": "Paula Gomes Guerra",
-      "published": "2026-12-10",
-      "url": "https://doi.org/10.5965/19847246272026e0114",
-      "category": "농생태·식량주권",
+      "id": "http://arxiv.org/abs/2610.08212v1",
+      "title_kr": "지역사회 치안 적응을 위한 시빅 툴 구축: 리가(Riga)의 참여형 디자인 사례 연구",
+      "original_title": "Building A Civic Tool for Community-Police Engagement to Adapt Neighborhood Policing",
+      "source": "arXiv cs.HC / cs.CY",
+      "authors": "Ravinithesh Reddy Annapureddy, Staņislavs Šeiko, Natalie Higham-James",
+      "published": "2026-10-06",
+      "url": "http://arxiv.org/abs/2610.08212v1",
+      "category": "재난안전·공공인프라",
+      "relevance_score": 8.9,
+      "summary_points": [
+        "연구 배경 및 문제의식: 데이터 중심의 치안 활동이 주민의 실제 삶의 경험을 배제하고 공공의 불신을 초래하는 한계를 극복하고자 함.",
+        "핵심 분석 및 이론적 발견: '디자인을 통한 연구(RtD)' 방법론을 활용하여 주민과 경찰 간의 소통을 매개하는 시빅 기술 'Par drošu Rīgu'의 개발 과정을 분석함.",
+        "트윈 연구 시사점: 고립 1인 가구의 안전망 구축에 있어 감시 중심의 기술이 아닌, 상호 돌봄과 신뢰에 기반한 비침해적 공공 안전 인프라의 가능성을 시사함."
+      ],
+      "keywords": [
+        "#시빅기술",
+        "#공공안전",
+        "#참여형디자인"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.5840/enviroethics2026618116",
+      "title_kr": "환경 윤리의 계보학: 자연의 개념적 역전과 지배의 변용에 관한 고찰",
+      "original_title": "On the Genealogy of Environmental Ethics",
+      "source": "Environmental Ethics",
+      "authors": "Eli I. Lichtenstein",
+      "published": "2026-01-01",
+      "url": "https://doi.org/10.5840/enviroethics2026618116",
+      "category": "과학기술학·STS",
       "relevance_score": 8.8,
       "summary_points": [
-        "연구 배경 및 문제의식: 브라질 예술가 루시아나 마뇨의 퍼포먼스를 통해 신체와 환경, 영토가 어떻게 상호 침투하며 저항의 서사를 구축하는지 탐구함.",
-        "핵심 분석 및 이론적 발견: 신체를 단순한 물리적 실체가 아닌 대지의 연장선으로 파악하는 에코페미니즘적 시각을 바탕으로, 오염된 토지를 치유하는 예술적 실천을 분석함.",
-        "트윈 연구 시사점: 토지 개간 미술(Reclamation Art)의 현대적 변용을 보여주며, 다종 서식처 복원을 위한 예술적 개입이 공동체의 생태적 감수성을 어떻게 깨우는지 제시함."
+        "연구 배경 및 문제의식: 니체의 도덕 계보학을 원용하여 '야생적 자연'이 '환경'이라는 관리 대상으로 재규정되는 과정에서 발생하는 권력 관계의 역전을 분석함.",
+        "핵심 분석 및 이론적 발견: 과거 정당한 통치로 여겨졌던 인간의 활동이 부당한 지배로 격하되는 담론적 변화를 추적하며, 환경주의가 내포한 도덕적 가치 전도 현상을 규명함.",
+        "트윈 연구 시사점: 자연을 단순한 보호 대상이 아닌 능동적 행위자로 복원하려는 신유물론적 시각과 결합하여, 인간 중심적 환경 윤리를 넘어선 다종적 공생의 윤리를 구축하는 데 기여함."
       ],
       "keywords": [
-        "#아티비즘",
-        "#신체영토",
-        "#대지미학"
+        "#계보학",
+        "#환경윤리",
+        "#니체적비판"
       ]
     },
     {
-      "id": "https://doi.org/10.31178/ubr.16.2.4",
-      "title_kr": "유동적 자아와 물질의 분출: '나의 화산'에 나타난 비인간 관계성과 퀴어 생태학",
-      "original_title": "Fluid selves and personal eruptions: more-than-human relationality and queer ecology in John Elizabeth Stintzi’s My Volcano",
-      "source": "University of Bucharest Review Literary and Cultural Studies Series",
-      "authors": "Oksana Bohovyk, Andrii Bezrukov, Iryna KOLIIEVA",
-      "published": "2026-12-17",
-      "url": "https://doi.org/10.31178/ubr.16.2.4",
-      "category": "농생태·식량주권",
+      "id": "http://arxiv.org/abs/2610.10914v1",
+      "title_kr": "핵융합 에너지 개발을 위한 참여의 생태학: 사회기술적 의사결정의 민주적 재구성",
+      "original_title": "An ecology of participation for fusion energy development",
+      "source": "arXiv cs.HC / cs.CY",
+      "authors": "Aditi Verma, Katie Snyder, Andrea Morales Coto",
+      "published": "2026-10-07",
+      "url": "http://arxiv.org/abs/2610.10914v1",
+      "category": "과학기술학·STS",
       "relevance_score": 8.7,
       "summary_points": [
-        "연구 배경 및 문제의식: 소설 '나의 화산'을 통해 도시 한복판에 나타난 초자연적 현상과 인간 신체의 변화를 퀴어 생태학 및 신유물론적 관점에서 분석함.",
-        "핵심 분석 및 이론적 발견: 인간 중심주의적 경계를 허무는 '물질-기호적 얽힘'을 강조하며, 트라우마와 생태 위기가 어떻게 비인간 존재와의 관계 속에서 재구성되는지 고찰함.",
-        "트윈 연구 시사점: 브라이도티의 유목적 주체 개념을 확장하여, 기후 위기 시대에 고립된 개인이 비인간 타자와 맺는 새로운 형태의 연대 가능성을 탐색함."
+        "연구 배경 및 문제의식: 핵융합 시설 건립 과정에서 발생하는 폐기물 관리 및 안전 문제를 해결하기 위해 과거의 하향식 의사결정 모델을 탈피할 필요성을 제기함.",
+        "핵심 분석 및 이론적 발견: 지역 공동체, 수자원, 토양에 미치는 영향을 고려한 '참여의 생태학' 모델을 제안하며, 거대 과학 기술의 민주적 통제 가능성을 탐색함.",
+        "트윈 연구 시사점: 에너지 인프라를 공공 커먼즈로 전환하기 위해 지역의 실천적 지식(Mētis)이 기술적 전문성과 어떻게 결합되어야 하는지에 대한 설계 지침을 제공함."
       ],
       "keywords": [
-        "#퀴어생태학",
-        "#신유물론",
-        "#비인간관계성"
-      ]
-    },
-    {
-      "id": "https://doi.org/10.59236/ijea27n48",
-      "title_kr": "보이지 않는 것의 가시화: 인류세의 교육적 도구로서의 예술과 미학적 서사",
-      "original_title": "Unveiling the Unseen: Art and Aesthetic Narratives as Educational Tools in the Anthropocene",
-      "source": "International journal of education and the arts",
-      "authors": "Alicia Macías Recio",
-      "published": "2026-12-15",
-      "url": "https://doi.org/10.59236/ijea27n48",
-      "category": "농생태·식량주권",
-      "relevance_score": 8.5,
-      "summary_points": [
-        "연구 배경 및 문제의식: 대기 오염이나 생물 다양성 감소처럼 감각하기 어려운 생태적 위기를 예술을 통해 어떻게 인지적 영역으로 끌어올릴 것인가를 질문함.",
-        "핵심 분석 및 이론적 발견: 인류세의 '미학적 사각지대'를 극복하기 위해 예술이 수행하는 감각의 재배치 역할을 강조하며, 보이지 않는 위협을 서사화하는 전략을 분석함.",
-        "트윈 연구 시사점: 데이터 커먼즈의 시각화 작업이나 공공 안전망의 사용자 경험(UX) 설계 시, 추상적인 위험을 구체적인 감각으로 전환하는 미학적 접근의 중요성을 시사함."
-      ],
-      "keywords": [
-        "#인류세예술",
-        "#미학적서사",
-        "#가시화"
-      ]
-    },
-    {
-      "id": "https://doi.org/10.1007/s10460-026-11017-x",
-      "title_kr": "남부 트란실바니아 식량 경관의 부흥주의: 민족-생태적 향수와 검소함의 상품화",
-      "original_title": "Revivalism in the Southern Transylvanian foodscape: ethno-ecological nostalgia and the commodification of frugality",
-      "source": "Agriculture and Human Values",
-      "authors": "Monica Stroe",
-      "published": "2026-12-16",
-      "url": "https://doi.org/10.1007/s10460-026-11017-x",
-      "category": "농생태·식량주권",
-      "relevance_score": 8.2,
-      "summary_points": [
-        "연구 배경 및 문제의식: 전통적인 농생태적 실천과 '검소함'이라는 가치가 현대 자본주의 시장에서 어떻게 향수의 대상으로 상품화되는지 비판적으로 검토함.",
-        "핵심 분석 및 이론적 발견: 지역의 토착적 지식과 종자 커먼즈가 외부 자본에 의해 포획되는 과정을 분석하며, 진정한 의미의 식량 주권 회복을 위한 조건을 탐색함.",
-        "트윈 연구 시사점: 토종 씨앗 지키기와 같은 지역 메티스(Mētis) 기반의 활동이 자본주의적 사유화(Enclosure)에 저항하며 자율성을 유지할 수 있는 전략을 모색함."
-      ],
-      "keywords": [
-        "#농생태학",
-        "#식량주권",
-        "#상품화비판"
+        "#에너지주권",
+        "#참여디자인",
+        "#사회기술시스템"
       ]
     }
   ]
